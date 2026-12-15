@@ -5,11 +5,24 @@ Usage:
     python -m pipeline.audio "<youtube url>" --clip 120   # also cut the first 120 seconds
 """
 import argparse
+import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 AUDIO_DIR = Path("data/audio")
+
+
+def ffmpeg_exe() -> str:
+    """Use ffmpeg from PATH if there is one, else the copy bundled with `imageio-ffmpeg`.
+
+    The bundled copy means nobody has to install ffmpeg or fix their PATH by hand.
+    """
+    found = shutil.which("ffmpeg")
+    if found:
+        return found
+    import imageio_ffmpeg
+    return imageio_ffmpeg.get_ffmpeg_exe()
 
 
 def download_audio(url: str, out_dir: Path = AUDIO_DIR) -> Path:
@@ -23,7 +36,8 @@ def download_audio(url: str, out_dir: Path = AUDIO_DIR) -> Path:
     if out_path.exists():
         return out_path
     subprocess.run(
-        ytdlp + ["-x", "--audio-format", "wav", "-o", str(out_dir / "%(id)s.%(ext)s"), url],
+        ytdlp + ["--ffmpeg-location", ffmpeg_exe(), "-x", "--audio-format", "wav",
+                 "-o", str(out_dir / "%(id)s.%(ext)s"), url],
         check=True,
     )
     return out_path
@@ -34,7 +48,7 @@ def make_clip(src: Path, start: float = 0, duration: float = 120, dst: Path | No
     src = Path(src)
     dst = Path(dst) if dst else src.with_name(f"{src.stem}_clip{int(duration)}s.wav")
     subprocess.run(
-        ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(start), "-t", str(duration),
+        [ffmpeg_exe(), "-y", "-loglevel", "error", "-ss", str(start), "-t", str(duration),
          "-i", str(src), "-ac", "1", "-ar", "16000", str(dst)],
         check=True,
     )
