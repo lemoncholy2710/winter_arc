@@ -1,1 +1,6 @@
 streamlit
+faster-whisper
+av>=15,<19
+yt-dlp
+jiwer
+imageio-ffmpeg

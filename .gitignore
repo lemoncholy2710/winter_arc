@@ -1,2 +1,6 @@
 .venv/
 lectures.db
+data/audio/
+__pycache__/
+*.pyc
+.env
