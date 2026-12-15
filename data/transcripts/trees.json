@@ -1,0 +1,1767 @@
+{
+  "lecture_id": "trees",
+  "title": "Lecture - 6 Trees",
+  "url": "https://youtu.be/tORLeHHtazM",
+  "segments": [
+    {
+      "start": 73.52,
+      "end": 78.42,
+      "text": "In the last class, we discussed hashing, we saw a few collision resolution techniques,"
+    },
+    {
+      "start": 78.42,
+      "end": 83.02,
+      "text": "so we first saw chaining, then in the last class, we saw double hashing, linear proof."
+    },
+    {
+      "start": 83.02,
+      "end": 87.74,
+      "text": "We also did a little bit of analysis of these collision resolution techniques."
+    },
+    {
+      "start": 87.74,
+      "end": 92.14,
+      "text": "In today, we are going to talk about trees, after we are also going to look at binary trees"
+    },
+    {
+      "start": 92.14,
+      "end": 96.72,
+      "text": "and see some data structures for trees."
+    },
+    {
+      "start": 96.72,
+      "end": 97.72,
+      "text": "So what is a tree?"
+    },
+    {
+      "start": 97.72,
+      "end": 103.4,
+      "text": "Many of you might have come across a tree before, except that this tree is going to be different"
+    },
+    {
+      "start": 103.4,
+      "end": 106.46,
+      "text": "from the ones that you came across before."
+    },
+    {
+      "start": 106.46,
+      "end": 112.74,
+      "text": "So here, the root will be at the top, most trees that you see around you, you do not see"
+    },
+    {
+      "start": 112.74,
+      "end": 113.74,
+      "text": "the root."
+    },
+    {
+      "start": 113.74,
+      "end": 118.5,
+      "text": "So, the root is going to be at the top of the tree."
+    },
+    {
+      "start": 118.5,
+      "end": 126.7,
+      "text": "So in this tree, a is the root, there is a notion of parent and children."
+    },
+    {
+      "start": 126.7,
+      "end": 138.02,
+      "text": "So the node b is the parent of node d and e, by the same argument a is the parent of b and"
+    },
+    {
+      "start": 138.02,
+      "end": 150.33,
+      "text": "c, c is the parent of f, g and h, a is the parent of b, which in turn is the parent of"
+    },
+    {
+      "start": 150.33,
+      "end": 151.33,
+      "text": "d and e."
+    },
+    {
+      "start": 151.33,
+      "end": 163.37,
+      "text": "So, a is an ancestor of d and e, a is also an ancestor of f, g and h, a is also an ancestor"
+    },
+    {
+      "start": 163.37,
+      "end": 170.77,
+      "text": "of i, a is the grant parent, sometimes we use the term grant parent, a is the grant parent"
+    },
+    {
+      "start": 170.77,
+      "end": 179.16,
+      "text": "of d, e, f, g and h, you understand what the difference between ancestor and grant parent"
+    },
+    {
+      "start": 179.16,
+      "end": 181.89,
+      "text": "is."
+    },
+    {
+      "start": 181.89,
+      "end": 200.22,
+      "text": "d and e are descendants of a, in fact b, c, d, e, f, g, h, i are all descendants of a, c"
+    },
+    {
+      "start": 200.22,
+      "end": 207.08,
+      "text": "and b are siblings, because they have the same parent, b is the sibling of c, c is the"
+    },
+    {
+      "start": 207.08,
+      "end": 223.25,
+      "text": "sibling of b, g and e are not siblings, g and e are not siblings, f, g and h are siblings,"
+    },
+    {
+      "start": 223.25,
+      "end": 235.05,
+      "text": "d and e are the children of node b, so a is the parent of b, b is the parent of d and e,"
+    },
+    {
+      "start": 235.05,
+      "end": 242.97,
+      "text": "d and e are children of b, b and c are children of a, all of these are descendants of a, as"
+    },
+    {
+      "start": 243.01,
+      "end": 254.78,
+      "text": "are all of these, i has three ancestors, h, c and a, h is the parent, c is the grant parent,"
+    },
+    {
+      "start": 254.78,
+      "end": 258.5,
+      "text": "and a is the great grant parent, although we do not use the term, and we just call it an"
+    },
+    {
+      "start": 258.5,
+      "end": 263.17,
+      "text": "ancestor."
+    },
+    {
+      "start": 263.17,
+      "end": 268.47,
+      "text": "So, what we had, the terms we had defined till now were more in the nature of a family tree,"
+    },
+    {
+      "start": 268.47,
+      "end": 275.15,
+      "text": "so now we will come to real trees, and then d, e, f, g, i are called the leaves of the tree,"
+    },
+    {
+      "start": 275.15,
+      "end": 278.75,
+      "text": "so this is the root, so if you just turn it upside down, then this should be the"
+    },
+    {
+      "start": 278.75,
+      "end": 285.39,
+      "text": "leaves, the extremities, so what is the leaf, a leaf is a, so these are also called"
+    },
+    {
+      "start": 285.39,
+      "end": 292.19,
+      "text": "the generic term for these are also nodes of a tree, so a leaf is a node, which has no"
+    },
+    {
+      "start": 292.19,
+      "end": 300.15,
+      "text": "children, if a node has no children it is a leaf, so h is not a leaf, h has a child, but"
+    },
+    {
+      "start": 300.15,
+      "end": 308.35,
+      "text": "i, f, g, e and d are nodes, which do not have any children, and so they are leaves, more"
+    },
+    {
+      "start": 308.35,
+      "end": 316.83,
+      "text": "definitions, a, b, c and h are called internal nodes, a node which is not a leaf is called"
+    },
+    {
+      "start": 316.83,
+      "end": 326.9,
+      "text": "an internal node, now we associate a notion of level with each node, the root is at level"
+    },
+    {
+      "start": 326.9,
+      "end": 338.32,
+      "text": "0, children of the root are at level 1, the children of those nodes which are at level"
+    },
+    {
+      "start": 338.32,
+      "end": 347.32,
+      "text": "1 are at level 2, so d, e, f, g, h are all at level 2, it is not just that h is at level"
+    },
+    {
+      "start": 347.44,
+      "end": 354.31,
+      "text": "2, all of these are at level 2, and this is at level 3, sometimes we also use the term"
+    },
+    {
+      "start": 354.31,
+      "end": 365.64,
+      "text": "depth, so depth and level are the same thing, so this is depth 0, depth 1, depth 2, depth 3,"
+    },
+    {
+      "start": 365.64,
+      "end": 372.96,
+      "text": "the height of the tree is the maximum level of any node in the tree, so what is the maximum"
+    },
+    {
+      "start": 372.96,
+      "end": 385.51,
+      "text": "level of any node, it is 3, so the height of this tree is 3, any questions to this point,"
+    },
+    {
+      "start": 385.51,
+      "end": 394.93,
+      "text": "the degree of a node is the number of children it has, b has degree 2, c has degree 3, h has"
+    },
+    {
+      "start": 394.93,
+      "end": 404.51,
+      "text": "degree 1, the leaves have degree 0, because they have no children, so basically basic terminology"
+    },
+    {
+      "start": 404.51,
+      "end": 415.7,
+      "text": "quite intuitive also, any questions, no, so what a tree is used for, they can represent"
+    },
+    {
+      "start": 415.7,
+      "end": 421.5,
+      "text": "the hierarchy in an organization, so for instance there is a company let us call electronics,"
+    },
+    {
+      "start": 422.26,
+      "end": 429.26,
+      "text": "are used, which has some divisions, R and D is one division, sales is another purchasing"
+    },
+    {
+      "start": 429.26,
+      "end": 436.26,
+      "text": "is another manufacturing is a fourth division, sales there is let say domestic sales is one"
+    },
+    {
+      "start": 436.26,
+      "end": 441.46,
+      "text": "subdivision of this division, and international is another one, so on and on, so you could represent"
+    },
+    {
+      "start": 441.46,
+      "end": 451.29,
+      "text": "the organizational structure through a tree, you could also use a tree to represent the"
+    },
+    {
+      "start": 451.45,
+      "end": 458.45,
+      "text": "table of contents in a book, so you have let us say a book called student guide, which has"
+    },
+    {
+      "start": 458.45,
+      "end": 466.45,
+      "text": "chapters on overview, grading, environment, programming, support code, this then has maybe"
+    },
+    {
+      "start": 466.45,
+      "end": 473.25,
+      "text": "this chapter has some sections called exams, homeworks, programs whatever, they could have"
+    },
+    {
+      "start": 473.25,
+      "end": 480.86,
+      "text": "some sub-subsections and so on, so that would just build up the tree, your file system"
+    },
+    {
+      "start": 480.94,
+      "end": 486.46,
+      "text": "in, if you use the unique environment or even the windows environment is also organized"
+    },
+    {
+      "start": 486.46,
+      "end": 493.46,
+      "text": "as a tree, so this is the let say one root directory or a certain directory, these are"
+    },
+    {
+      "start": 495.38,
+      "end": 501.58,
+      "text": "two sub-directories in that, and then within the sub-directorie I have some other sub-directories"
+    },
+    {
+      "start": 501.58,
+      "end": 508.21,
+      "text": "and within them I have some homeworks and assignments and whatever, so your file system"
+    },
+    {
+      "start": 508.21,
+      "end": 518.64,
+      "text": "is also organized like a tree, so more definitions, so much of your of today's class would be"
+    },
+    {
+      "start": 518.64,
+      "end": 524.64,
+      "text": "about definitions and then we will start using these definitions in later classes, but you"
+    },
+    {
+      "start": 524.64,
+      "end": 530.92,
+      "text": "should understand them and if there is any doubt of any kind please ask, and ordered tree"
+    },
+    {
+      "start": 531.08,
+      "end": 538.08,
+      "text": "is one in which the children of each node are ordered, so what does that mean, that means"
+    },
+    {
+      "start": 538.08,
+      "end": 547.83,
+      "text": "that this is, we will call this the, there is a notion, we would like to put this child"
+    },
+    {
+      "start": 549.63,
+      "end": 556.63,
+      "text": "to the left of this child, suppose you want to draw a family tree, in a family tree maybe"
+    },
+    {
+      "start": 556.63,
+      "end": 563.63,
+      "text": "you want to draw the eldest child to the left and the younger child as you move from left"
+    },
+    {
+      "start": 563.63,
+      "end": 569.13,
+      "text": "to right, so there is a notion of order there and sometimes you want to reflect that order"
+    },
+    {
+      "start": 569.25,
+      "end": 574.25,
+      "text": "in your tree, but there would be no notion of order, let us say in your, this example,"
+    },
+    {
+      "start": 574.25,
+      "end": 580.05,
+      "text": "well this is the directory, there are two sub-directories here, now whether I place this to the left"
+    },
+    {
+      "start": 580.05,
+      "end": 584.17,
+      "text": "of this or to the right of this, it does not really make a difference as far as the picture"
+    },
+    {
+      "start": 584.17,
+      "end": 589.57,
+      "text": "is concerned, and it does not convey any additional information, but sometimes you might have the"
+    },
+    {
+      "start": 589.57,
+      "end": 599.16,
+      "text": "notion of an order between the children, such a tree is then called an ordered tree, a binary"
+    },
+    {
+      "start": 600.16,
+      "end": 606.16,
+      "text": "tree is an ordered tree, so there is a notion of a left child and a right child, actually"
+    },
+    {
+      "start": 607.42,
+      "end": 613.42,
+      "text": "it is an ordered tree in which every node has at most two children, so this is an example"
+    },
+    {
+      "start": 613.42,
+      "end": 619.42,
+      "text": "of a binary tree, this is two children, this is only one child, this is only one child, this"
+    },
+    {
+      "start": 619.42,
+      "end": 626.42,
+      "text": "has no children, these are leaves, so we have 1, 2, 3, 4, 5 leaves which have no children,"
+    },
+    {
+      "start": 626.82,
+      "end": 632.22,
+      "text": "this node also has only one child, one child and these are ordered, so there is a notion"
+    },
+    {
+      "start": 632.22,
+      "end": 638.9,
+      "text": "of a left in a right, if I were to change this, if I were to draw this on the left and this"
+    },
+    {
+      "start": 638.9,
+      "end": 648.04,
+      "text": "on the right then I get a different binary tree, it is not the same binary tree, that would"
+    },
+    {
+      "start": 648.04,
+      "end": 652.48,
+      "text": "still be a binary tree, but it would be different from this binary tree, but once we have defined"
+    },
+    {
+      "start": 652.5,
+      "end": 659.02,
+      "text": "the notion of some order, once we interchanged the top two nodes, so how will it still remain"
+    },
+    {
+      "start": 659.02,
+      "end": 664.02,
+      "text": "ordered, would not the order be distorted then?"
+    },
+    {
+      "start": 664.02,
+      "end": 670.02,
+      "text": "No, so this is 1 binary tree, all we are saying is this is 1 binary tree and if I were to"
+    },
+    {
+      "start": 670.02,
+      "end": 675.74,
+      "text": "draw it in a slightly different manner, which means I put this, I move this entire piece"
+    },
+    {
+      "start": 675.74,
+      "end": 680.74,
+      "text": "to the left and this entire piece to the right then I get a different binary tree, there"
+    },
+    {
+      "start": 681.74,
+      "end": 683.74,
+      "text": "is a different binary tree, that is all we are saying."
+    },
+    {
+      "start": 683.74,
+      "end": 689.74,
+      "text": "So, different, even if it took the file system example, if we change the top two subfolders"
+    },
+    {
+      "start": 689.74,
+      "end": 695.74,
+      "text": "which we had for the root, if we flip them across then also we will get different, so is"
+    },
+    {
+      "start": 695.74,
+      "end": 698.74,
+      "text": "it necessarily that it depends upon the situation which we are using?"
+    },
+    {
+      "start": 698.74,
+      "end": 702.74,
+      "text": "Yeah, all of this is dependent upon what application you have, this is just a way of representing"
+    },
+    {
+      "start": 702.74,
+      "end": 709.74,
+      "text": "information right, sometimes the order is material, it has meaning to it, sometimes it"
+    },
+    {
+      "start": 709.74,
+      "end": 713.74,
+      "text": "has no meaning to it, when it has some meaning to it then we would rather use an ordered"
+    },
+    {
+      "start": 713.74,
+      "end": 719.02,
+      "text": "binary tree and when therefore, if you were to change the order then you are representing"
+    },
+    {
+      "start": 719.02,
+      "end": 724.02,
+      "text": "something different, because then you have changed the order, we will see more examples"
+    },
+    {
+      "start": 724.02,
+      "end": 727.1,
+      "text": "of this and then things should become clear at times."
+    },
+    {
+      "start": 727.1,
+      "end": 732.5,
+      "text": "I can also define a binary tree in a recursive form as follows, a binary tree I could say"
+    },
+    {
+      "start": 732.5,
+      "end": 739.5,
+      "text": "a binary tree is just either a single node, a leaf or it is an internal node which is"
+    },
+    {
+      "start": 740.1,
+      "end": 746.1,
+      "text": "the root to which I have attached two trees, two binary trees, this part is called the"
+    },
+    {
+      "start": 746.1,
+      "end": 751.58,
+      "text": "left sub tree and this is called the right sub tree, so I can construct any binary tree"
+    },
+    {
+      "start": 751.58,
+      "end": 758.58,
+      "text": "in this manner, I take a node and I attach a left sub tree and a right sub tree, how"
+    },
+    {
+      "start": 758.66,
+      "end": 762.94,
+      "text": "do I get the left sub tree and the right sub tree, recursively that itself is obtained"
+    },
+    {
+      "start": 762.94,
+      "end": 769.62,
+      "text": "by taking a node and attaching two left and right sub trees, I have said and or or which"
+    },
+    {
+      "start": 769.62,
+      "end": 776.12,
+      "text": "means I might this left sub tree might be null, I might not attach anything here or I might"
+    },
+    {
+      "start": 776.12,
+      "end": 782.12,
+      "text": "not attach anything to the right or I might attach both, so remember this term we have introduced"
+    },
+    {
+      "start": 782.2,
+      "end": 787.2,
+      "text": "to other terms left sub tree and right sub tree, this is called the left sub tree of this"
+    },
+    {
+      "start": 787.2,
+      "end": 796.25,
+      "text": "node and this is called the right sub tree of this node, what is the left sub tree of this"
+    },
+    {
+      "start": 796.25,
+      "end": 803.25,
+      "text": "node, it would be this piece, this piece here, that would be the left sub tree of this node,"
+    },
+    {
+      "start": 803.25,
+      "end": 812.81,
+      "text": "more examples of binary trees arithmetic expressions, I have an arithmetic expression which"
+    },
+    {
+      "start": 812.81,
+      "end": 819.81,
+      "text": "looks like this, I can represent this as a binary tree, what does that mean, well this"
+    },
+    {
+      "start": 824.45,
+      "end": 830.97,
+      "text": "is so let us look at a parenthesization of this expression and so I suppose I have parenthesized"
+    },
+    {
+      "start": 830.97,
+      "end": 837.97,
+      "text": "it in this manner, so we have 4 plus 6, so the numbers here will be the leaves of my binary"
+    },
+    {
+      "start": 838.11,
+      "end": 844.79,
+      "text": "and the internal nodes would correspond to the operations, so in fact this is one way you"
+    },
+    {
+      "start": 844.79,
+      "end": 850.79,
+      "text": "could evaluate this expression also, you would take this thing 4 and 6, you would sum that"
+    },
+    {
+      "start": 850.79,
+      "end": 857.79,
+      "text": "right, so you would draw a tree which has one internal node and it is whose two children"
+    },
+    {
+      "start": 858.49,
+      "end": 864.69,
+      "text": "are 4 and 6 and this internal node would have the plus operator in it and whatever is the"
+    },
+    {
+      "start": 864.77,
+      "end": 871.61,
+      "text": "resulting value, we are adding that to 1, so I draw a tree whose root is a plus operator,"
+    },
+    {
+      "start": 871.61,
+      "end": 877.81,
+      "text": "whose one child is 1 and the other child is the sub tree that I obtained from this operation"
+    },
+    {
+      "start": 877.81,
+      "end": 884.01,
+      "text": "and so on and I could build this tree, so this is just a way of representing, another way"
+    },
+    {
+      "start": 884.01,
+      "end": 895.41,
+      "text": "of representing this arithmetic expression, decision trees are another example of binary"
+    },
+    {
+      "start": 895.89,
+      "end": 902.89,
+      "text": "trees, so this is an example that I taken from a book, so much of it would not make much"
+    },
+    {
+      "start": 902.89,
+      "end": 907.65,
+      "text": "sense, maybe Starbucks and Cafe Paragon, you have not come across them, but nevertheless"
+    },
+    {
+      "start": 907.65,
+      "end": 914.65,
+      "text": "suppose you know what is a decision tree, where each node on the each node in the decision"
+    },
+    {
+      "start": 914.89,
+      "end": 920.89,
+      "text": "tree corresponds to some decision you have to make, so whether you want, so you come to"
+    },
+    {
+      "start": 920.89,
+      "end": 927.89,
+      "text": "the top root node and you ask whether you want to fast me, if the answer is yes, then"
+    },
+    {
+      "start": 928.95,
+      "end": 933.69,
+      "text": "you come to this node whether you want a coffee or not, if the answer is yes you go to Starbucks"
+    },
+    {
+      "start": 933.69,
+      "end": 940.69,
+      "text": "if the answer is no, you may be go to some other place and so on and on, so decision trees"
+    },
+    {
+      "start": 943.67,
+      "end": 949.81,
+      "text": "are another example of binary, it is by binary because typically it is yes and no, so you would"
+    },
+    {
+      "start": 949.93,
+      "end": 960.1,
+      "text": "follow this decision tree and get to a particular, so this was just more of terminology and examples,"
+    },
+    {
+      "start": 960.1,
+      "end": 967.1,
+      "text": "so let us get to some more complete stuff, let us define a complete binary tree, so we"
+    },
+    {
+      "start": 968.28,
+      "end": 974.78,
+      "text": "still at binary trees, so as you can see every node in this tree has less than or equal to"
+    },
+    {
+      "start": 974.78,
+      "end": 981.78,
+      "text": "two children, at most two children, but I will call such a tree a complete binary tree, why"
+    },
+    {
+      "start": 981.78,
+      "end": 990.64,
+      "text": "is it a complete, so we call a tree a complete binary tree, if at the ith level there are"
+    },
+    {
+      "start": 991.24,
+      "end": 1001.24,
+      "text": "two to the I nodes, in some sense it is full and every node has two children, no, no, no,"
+    },
+    {
+      "start": 1004.28,
+      "end": 1011.28,
+      "text": "that is not equivalent, every node has two children, saying that every node has two children,"
+    },
+    {
+      "start": 1011.28,
+      "end": 1020.17,
+      "text": "you are complete binary tree, let us see if I can quickly show you why not, let us see"
+    },
+    {
+      "start": 1020.65,
+      "end": 1027.65,
+      "text": "this, does every node have two children, every internal node have two children in this tree,"
+    },
+    {
+      "start": 1027.65,
+      "end": 1034.65,
+      "text": "every node has two children, then a tree has to have leaves, so it cannot be the case that"
+    },
+    {
+      "start": 1034.65,
+      "end": 1042.64,
+      "text": "every node has two children, some nodes have to have no children, so just the requirement"
+    },
+    {
+      "start": 1042.7,
+      "end": 1047.2,
+      "text": "that every node has two children, every node other than the leaf, that means every internal"
+    },
+    {
+      "start": 1047.2,
+      "end": 1051.0,
+      "text": "node has two children, does not imply it is a complete binary tree, and this is a counter"
+    },
+    {
+      "start": 1051.0,
+      "end": 1056.0,
+      "text": "example to that, every internal node here is two children, but this is not a complete"
+    },
+    {
+      "start": 1056.0,
+      "end": 1068.19,
+      "text": "binary tree, so here is an example of a complete binary tree, so we want to say at level I there"
+    },
+    {
+      "start": 1068.19,
+      "end": 1073.19,
+      "text": "are two to the I nodes, so this was level 0, one node, level 1, two nodes, level 2, 4,"
+    },
+    {
+      "start": 1073.19,
+      "end": 1081.76,
+      "text": "level 3, 8, okay, now if h is the height of this tree, this example what is the height"
+    },
+    {
+      "start": 1082.38,
+      "end": 1088.88,
+      "text": "of this tree, 3, recall height was the maximum level number, so do not count this as 4, count"
+    },
+    {
+      "start": 1088.88,
+      "end": 1096.88,
+      "text": "it as 1, 2, 3, yeah, if h is the, if h is the height of the tree, then that means all"
+    },
+    {
+      "start": 1096.88,
+      "end": 1106.64,
+      "text": "the leaves are at level h, yeah, if the leaves are all at level h, then in the definition"
+    },
+    {
+      "start": 1106.72,
+      "end": 1109.84,
+      "text": "of a binary tree, we have said that level I has two to the I nodes, so that means that"
+    },
+    {
+      "start": 1109.84,
+      "end": 1116.34,
+      "text": "there are two to the h leaves, so the number of leaves in a complete binary tree of height"
+    },
+    {
+      "start": 1116.34,
+      "end": 1124.66,
+      "text": "h is just two to the h, right, what is the number of internal nodes that we have, well at level"
+    },
+    {
+      "start": 1124.66,
+      "end": 1130.16,
+      "text": "0 we have one node, level 1 we have two nodes and so on, so this is the sum 1 plus 2 plus"
+    },
+    {
+      "start": 1130.16,
+      "end": 1137.16,
+      "text": "2 squared, all the way up to two to the h minus 1, right, because at level h all the nodes"
+    },
+    {
+      "start": 1137.44,
+      "end": 1153.84,
+      "text": "are leaf nodes, so it is this sum which is 2 to the h minus 1, right, okay, so this is"
+    },
+    {
+      "start": 1154.88,
+      "end": 1159.08,
+      "text": "the number of internal nodes and the number of leaves is 2 to the h, so the number of internal"
+    },
+    {
+      "start": 1159.08,
+      "end": 1170.4,
+      "text": "nodes is the number of leaves minus 1, this is for this complete binary tree, for a complete"
+    },
+    {
+      "start": 1170.4,
+      "end": 1175.64,
+      "text": "binary tree, number of internal nodes is number of leaves minus 1, and so what is the total"
+    },
+    {
+      "start": 1175.72,
+      "end": 1181.4,
+      "text": "number of nodes in this tree, it is 2 to the h which is the number of leaves plus 2 to"
+    },
+    {
+      "start": 1181.4,
+      "end": 1188.4,
+      "text": "the h minus 1, which is the number of internal nodes, so it becomes 2 to the h plus 1 minus"
+    },
+    {
+      "start": 1188.4,
+      "end": 1197.71,
+      "text": "1, right, let us call this number n, so if I have a tree of n nodes, if I have a complete"
+    },
+    {
+      "start": 1197.71,
+      "end": 1205.21,
+      "text": "binary tree of n nodes, then what is the height of this tree, or let us go one step at a time,"
+    },
+    {
+      "start": 1205.21,
+      "end": 1212.45,
+      "text": "what is the number of leaves in this tree, if this is n, so the number of leaves was 2"
+    },
+    {
+      "start": 1212.45,
+      "end": 1220.73,
+      "text": "to the h, so 2 to the h equals n plus 1 by 2, right, just from this expression, so the number"
+    },
+    {
+      "start": 1220.73,
+      "end": 1228.21,
+      "text": "of leaves in a complete binary tree on n nodes is n plus 1 by 2, so if I have a complete binary"
+    },
+    {
+      "start": 1228.21,
+      "end": 1234.21,
+      "text": "tree on n nodes, half, roughly half the nodes are leaves, and the remaining half are internal"
+    },
+    {
+      "start": 1234.21,
+      "end": 1239.25,
+      "text": "nodes, and similarly I can say that if I have a tree on n nodes, then the height of the"
+    },
+    {
+      "start": 1239.33,
+      "end": 1244.85,
+      "text": "tree is log of the number of leaves, why I can evaluate h from here, its h will be n plus"
+    },
+    {
+      "start": 1244.85,
+      "end": 1251.85,
+      "text": "1 by n plus 1 log of n plus 1 by 2, and so it is just log of the number of leaves, right,"
+    },
+    {
+      "start": 1254.85,
+      "end": 1262.65,
+      "text": "or you can go directly from here, number of leaves is 2 to the h, and so h is log of n, log"
+    },
+    {
+      "start": 1262.65,
+      "end": 1270.32,
+      "text": "of the number of leaves, sorry, any questions on this, so just some simple counting that"
+    },
+    {
+      "start": 1270.32,
+      "end": 1276.44,
+      "text": "if you are doing this, so you but you should be able to say that if I give you a tree"
+    },
+    {
+      "start": 1276.44,
+      "end": 1281.08,
+      "text": "of height h, what is the number of a complete binary tree of height h, what is the number"
+    },
+    {
+      "start": 1281.08,
+      "end": 1285.08,
+      "text": "of leaves it is going to have, what is the number of internal nodes it has, if I give you"
+    },
+    {
+      "start": 1285.08,
+      "end": 1289.6,
+      "text": "a complete binary tree on n nodes, then what is it height and so on and on, so if you have"
+    },
+    {
+      "start": 1289.6,
+      "end": 1296.6,
+      "text": "a tree on n nodes, then its height is log of n plus 1 by 2, right, that is the height of"
+    },
+    {
+      "start": 1296.68,
+      "end": 1304.52,
+      "text": "this tree, and the other thing that you have to keep in mind is that in such a tree the"
+    },
+    {
+      "start": 1304.52,
+      "end": 1312.4,
+      "text": "number of leaves is very large, it is roughly half the total number of nodes, so it is a very"
+    },
+    {
+      "start": 1312.4,
+      "end": 1321.73,
+      "text": "leafy kind of a tree, now what is a binary tree, so that was a complete binary tree, but"
+    },
+    {
+      "start": 1321.73,
+      "end": 1327.29,
+      "text": "a binary tree we said is any tree in which every node has at most 2 children, so what you"
+    },
+    {
+      "start": 1327.29,
+      "end": 1332.77,
+      "text": "can do is you can take a complete binary tree or to get any binary tree, you can start"
+    },
+    {
+      "start": 1332.85,
+      "end": 1339.05,
+      "text": "with a suitable, suitably large complete binary tree and just cut it off, right, so for"
+    },
+    {
+      "start": 1339.05,
+      "end": 1346.37,
+      "text": "instance here if I were to cut off this piece and this piece, then I would get such a binary"
+    },
+    {
+      "start": 1346.37,
+      "end": 1355.43,
+      "text": "tree, right, and I can always do it, no matter what tree I wanted, right, if I had any,"
+    },
+    {
+      "start": 1355.43,
+      "end": 1361.87,
+      "text": "if there was, if you said take this binary tree of height 3, then I would start with this"
+    },
+    {
+      "start": 1361.95,
+      "end": 1367.95,
+      "text": "complete binary tree of height 3 and just cut off some pieces to get this, I can always"
+    },
+    {
+      "start": 1367.95,
+      "end": 1377.06,
+      "text": "do that, right, and this picture is a proof, so every minute may, so let us use this fact"
+    },
+    {
+      "start": 1383.08,
+      "end": 1388.32,
+      "text": "that you can obtain any binary tree by just pruning of a complete binary tree, take a complete"
+    },
+    {
+      "start": 1388.32,
+      "end": 1393.6,
+      "text": "binary tree, cut off some pieces, cut off some branches and you will get a binary tree,"
+    },
+    {
+      "start": 1393.6,
+      "end": 1401.94,
+      "text": "so if I have a binary tree of height h, then in a complete binary tree at level i, they"
+    },
+    {
+      "start": 1401.94,
+      "end": 1408.3,
+      "text": "were at most, they were exactly 2 to the i, so in a binary tree at level i, there will be"
+    },
+    {
+      "start": 1408.3,
+      "end": 1412.26,
+      "text": "at most 2 to the i nodes, they cannot be more than 2 to the i nodes because the binary tree"
+    },
+    {
+      "start": 1412.26,
+      "end": 1418.06,
+      "text": "was obtained from a complete binary tree by pruning, this is an important fact, at most 2 to the"
+    },
+    {
+      "start": 1418.06,
+      "end": 1423.78,
+      "text": "i nodes at level i, and if there are at most 2 to the i nodes at level i, then this implies"
+    },
+    {
+      "start": 1423.9,
+      "end": 1429.14,
+      "text": "that the total number of nodes in your complete binary tree, in your binary tree of height"
+    },
+    {
+      "start": 1429.14,
+      "end": 1436.14,
+      "text": "h is at most this, 1 plus 2 plus 2 square which is this, it is height h, so the last level"
+    },
+    {
+      "start": 1438.9,
+      "end": 1447.15,
+      "text": "is h, at level 0 there will be 1 node, but at level 1 there is at most 2 nodes, at level 2"
+    },
+    {
+      "start": 1448.59,
+      "end": 1454.19,
+      "text": "there are at most 4 nodes and so on, so this is the maximum number of nodes that a binary"
+    },
+    {
+      "start": 1454.27,
+      "end": 1463.17,
+      "text": "tree can have, so let us rewrite this, suppose I told you that the tree has n nodes, so then"
+    },
+    {
+      "start": 1463.45,
+      "end": 1468.85,
+      "text": "n is less than or equal to this quantity, so n is less than or equal to this which means"
+    },
+    {
+      "start": 1468.85,
+      "end": 1479.18,
+      "text": "that the height of the tree, I just rearrange this is greater than log of n plus 1 by 2,"
+    },
+    {
+      "start": 1479.18,
+      "end": 1486.18,
+      "text": "if I give you a binary tree with n nodes in it, its height is at least log of n plus 1"
+    },
+    {
+      "start": 1489.21,
+      "end": 1493.71,
+      "text": "and there is a particular binary tree which achieves this equality and that is the complete"
+    },
+    {
+      "start": 1493.71,
+      "end": 1500.71,
+      "text": "binary tree, so think of the complete binary tree as the tree which it requires the smallest"
+    },
+    {
+      "start": 1502.31,
+      "end": 1508.51,
+      "text": "height, so if I create binary trees with a certain number of nodes, the one which has the shortest"
+    },
+    {
+      "start": 1508.51,
+      "end": 1513.75,
+      "text": "height will be a complete binary tree, because there you are packing all the nodes as close"
+    },
+    {
+      "start": 1513.85,
+      "end": 1521.99,
+      "text": "to the root as possible by filling up all the levels to the maximum, so that is the minimum"
+    },
+    {
+      "start": 1521.99,
+      "end": 1527.99,
+      "text": "height of a binary tree, I give you a binary tree on n nodes, its minimum possible height"
+    },
+    {
+      "start": 1527.99,
+      "end": 1535.5,
+      "text": "is this quantity, roughly log of n, what is the maximum height that a binary tree on n nodes"
+    },
+    {
+      "start": 1535.5,
+      "end": 1542.5,
+      "text": "can have, so binary tree on n nodes has height at most n minus 1 and this is obtained when"
+    },
+    {
+      "start": 1542.58,
+      "end": 1546.38,
+      "text": "a binary tree on n nodes has height at most n minus 1 and this is obtained when every"
+    },
+    {
+      "start": 1546.38,
+      "end": 1551.38,
+      "text": "node has exactly 1 child and this would be a picture of it."
+    },
+    {
+      "start": 1551.38,
+      "end": 1558.38,
+      "text": "So every node has exactly 1 child and this could be zigzagged in any manner and the height"
+    },
+    {
+      "start": 1558.38,
+      "end": 1565.38,
+      "text": "here is 1, 2, 3, 4, 5, 6, 7, 8, there are 9 nodes here and its height is 8, so that is the"
+    },
+    {
+      "start": 1565.38,
+      "end": 1574.9,
+      "text": "maximum height of a binary tree, so binary tree on n nodes minimum height is log of n,"
+    },
+    {
+      "start": 1578.7,
+      "end": 1584.7,
+      "text": "log of n plus 1 by 2 whatever, but let us just say log of n, maximum height is n minus 1,"
+    },
+    {
+      "start": 1584.7,
+      "end": 1589.18,
+      "text": "that is a mistake many people make, they always assume that binary tree means height is"
+    },
+    {
+      "start": 1589.18,
+      "end": 1602.13,
+      "text": "log n, no it could be anywhere between log n and n, how many leaves does the binary tree"
+    },
+    {
+      "start": 1602.55,
+      "end": 1607.55,
+      "text": "have right what is the minimum number of leaves it can have and what is the maximum number"
+    },
+    {
+      "start": 1607.55,
+      "end": 1613.9,
+      "text": "of leaves it can have, let us figure that out. We will prove that the number of leaves in"
+    },
+    {
+      "start": 1613.9,
+      "end": 1624.38,
+      "text": "a tree is less than or equal to 1 plus the number of internal nodes, in any binary tree"
+    },
+    {
+      "start": 1624.38,
+      "end": 1630.86,
+      "text": "the number of leaves this is a useful inequality, number of leaves is less than 1, plus the number"
+    },
+    {
+      "start": 1630.86,
+      "end": 1637.2,
+      "text": "of internal nodes. Or at most the number of leaves in a tree can be one more that number"
+    },
+    {
+      "start": 1637.2,
+      "end": 1644.22,
+      "text": "internal nodes, how will we prove this? We will prove it by induction, induction on the"
+    },
+    {
+      "start": 1644.22,
+      "end": 1653.96,
+      "text": "number of internal nodes. So, base case consider a tree with only one node. If a tree"
+    },
+    {
+      "start": 1653.96,
+      "end": 1658.12,
+      "text": "has only one node, how many internal nodes does it have? Zero, because that one node"
+    },
+    {
+      "start": 1658.12,
+      "end": 1663.04,
+      "text": "does not have any child, so that is a leaf. So, base case is when number of internal nodes"
+    },
+    {
+      "start": 1663.04,
+      "end": 1668.44,
+      "text": "is zero really, in which case the left hand side, the right hand side is one and number"
+    },
+    {
+      "start": 1668.44,
+      "end": 1674.44,
+      "text": "of leaves is one, so the inequality is satisfied. So, we will assume that the statement is true"
+    },
+    {
+      "start": 1674.44,
+      "end": 1685.92,
+      "text": "for all trees with less than or equal to k minus 1 internal nodes. So, this should"
+    },
+    {
+      "start": 1685.92,
+      "end": 1691.5,
+      "text": "actually read as statement is true for trees with at most k minus 1 internal nodes, not just"
+    },
+    {
+      "start": 1691.5,
+      "end": 1697.46,
+      "text": "k minus 1, but anything even less this statement is true. So, we will not prove it for a tree"
+    },
+    {
+      "start": 1697.54,
+      "end": 1702.74,
+      "text": "with k internal nodes. So, suppose I have a tree with k internal nodes, let us say on"
+    },
+    {
+      "start": 1702.74,
+      "end": 1708.74,
+      "text": "the left subtree, I have k 1 case of 1 internal nodes, then how many internal nodes do I have"
+    },
+    {
+      "start": 1708.74,
+      "end": 1717.26,
+      "text": "under in the right subtree? If in the left subtree, I have k sub 1 internal nodes, then how"
+    },
+    {
+      "start": 1717.26,
+      "end": 1723.26,
+      "text": "many nodes do I have internal nodes, I have in the right subtree, exactly k minus k 1 minus"
+    },
+    {
+      "start": 1723.26,
+      "end": 1729.76,
+      "text": "1, not at most any such thing, because all the internal nodes are either there in the left"
+    },
+    {
+      "start": 1729.76,
+      "end": 1734.04,
+      "text": "subtree or are in there in the right subtree or it is the root node. So, the minus 1 is"
+    },
+    {
+      "start": 1734.04,
+      "end": 1739.54,
+      "text": "because of the root node. So, this is the number of internal nodes in the right subtree, now"
+    },
+    {
+      "start": 1739.54,
+      "end": 1747.04,
+      "text": "let us reply a reduction hypothesis, k 1 is less than k less than or equal to k minus 1"
+    },
+    {
+      "start": 1747.04,
+      "end": 1753.32,
+      "text": "and this quantity is also less than or equal to k minus 1. So, we can use the induction"
+    },
+    {
+      "start": 1753.32,
+      "end": 1758.86,
+      "text": "hypothesis that the number of leaves in the left subtree, in the left subtree which has"
+    },
+    {
+      "start": 1758.94,
+      "end": 1764.02,
+      "text": "k 1 internal nodes, the number of leaves is less than or equal to k 1 plus 1. And in"
+    },
+    {
+      "start": 1764.02,
+      "end": 1769.62,
+      "text": "this subtree, the number of leaves is less than or equal to k minus k 1 minus 1 plus 1,"
+    },
+    {
+      "start": 1769.62,
+      "end": 1774.54,
+      "text": "which is k minus k 1. And the total number of leaves is just the sum of these two, all the"
+    },
+    {
+      "start": 1774.54,
+      "end": 1778.86,
+      "text": "leaves are either in the left subtree or in the right subtree, nowhere else. So, the total"
+    },
+    {
+      "start": 1778.86,
+      "end": 1783.38,
+      "text": "number of leaves is just the sum, which is k plus 1, which is what we wanted to prove,"
+    },
+    {
+      "start": 1783.38,
+      "end": 1787.22,
+      "text": "since we started off with the tree with k internal nodes. So, we have to show that the number"
+    },
+    {
+      "start": 1787.22,
+      "end": 1796.2,
+      "text": "of leaves is less than 1 plus k, is this proof, it is a simple proof, we show that the number"
+    },
+    {
+      "start": 1796.2,
+      "end": 1803.72,
+      "text": "of leaves is at most 1 plus the number of internal nodes, there was a tree we saw where the number"
+    },
+    {
+      "start": 1803.72,
+      "end": 1810.36,
+      "text": "of leaves was equal to the number of internal nodes plus 1, in a complete binary tree."
+    },
+    {
+      "start": 1810.36,
+      "end": 1816.36,
+      "text": "What was the number of leaves there? The number of leaves was 2 to the power h, if h was"
+    },
+    {
+      "start": 1816.44,
+      "end": 1821.16,
+      "text": "a height of the tree. And the number of internal nodes was 1 plus 2 plus 2 squared all the"
+    },
+    {
+      "start": 1821.16,
+      "end": 1826.8,
+      "text": "way to 2 to the h minus 1, which is 2 to the h minus 1. So, there was exactly a difference"
+    },
+    {
+      "start": 1826.8,
+      "end": 1831.8,
+      "text": "of 1 between the number of leaves and the number of internal nodes. So, the complete binary"
+    },
+    {
+      "start": 1831.8,
+      "end": 1840.09,
+      "text": "tree once again achieves this equality. For any other tree, the number of leaves will only"
+    },
+    {
+      "start": 1840.09,
+      "end": 1852.66,
+      "text": "be less than or equal to this sum. How small can it be? So, let us look at that. So, for"
+    },
+    {
+      "start": 1852.66,
+      "end": 1861.61,
+      "text": "binary tree on n nodes, the number of leaves plus the number of internal nodes is n, because"
+    },
+    {
+      "start": 1864.33,
+      "end": 1869.93,
+      "text": "every node is either a leaf or an internal node. And we also just saw that the number of"
+    },
+    {
+      "start": 1869.93,
+      "end": 1874.53,
+      "text": "leaves is less than or equal to the number of internal nodes plus 1. So, I will just rearrange"
+    },
+    {
+      "start": 1874.53,
+      "end": 1883.13,
+      "text": "this, this implies that the number of leaves is less than or equal to n plus 1 by 2. What"
+    },
+    {
+      "start": 1883.17,
+      "end": 1888.89,
+      "text": "have I done? I have just number of internal nodes is greater than or equal to number of"
+    },
+    {
+      "start": 1888.89,
+      "end": 1894.33,
+      "text": "leaves minus 1. So, I replace that here. And so, I get the number of leaves is less than"
+    },
+    {
+      "start": 1894.33,
+      "end": 1900.17,
+      "text": "or equal to n plus 1 by 2 for any binary tree. So, that is another thing to keep in mind."
+    },
+    {
+      "start": 1900.17,
+      "end": 1904.05,
+      "text": "In any binary tree, the number of leaves will never be more than half the number of nodes"
+    },
+    {
+      "start": 1904.05,
+      "end": 1912.75,
+      "text": "in the tree, never. And again, this equality was achieved for our complete binary tree."
+    },
+    {
+      "start": 1913.75,
+      "end": 1919.75,
+      "text": "That is the most leafy tree. All others are drier trees. And the minimum number of leaves"
+    },
+    {
+      "start": 1924.74,
+      "end": 1929.74,
+      "text": "that a tree might have is just 1. And what is the example for that? That same example"
+    },
+    {
+      "start": 1929.74,
+      "end": 1942.44,
+      "text": "I showed you before, that tree on 9 nodes had only one leaf in it. So, now, let us look"
+    },
+    {
+      "start": 1942.44,
+      "end": 1949.44,
+      "text": "at an abstract data type for trees. So, you would have generic methods in the tree."
+    },
+    {
+      "start": 1952.16,
+      "end": 1957.64,
+      "text": "Which you have seen for all the abstract data types till now. So, these are generic"
+    },
+    {
+      "start": 1957.64,
+      "end": 1962.2,
+      "text": "container methods. So, size, how many nodes are there in the tree? Whether the tree is"
+    },
+    {
+      "start": 1962.2,
+      "end": 1969.2,
+      "text": "empty or not? And elements is a method, which lists out all the elements of the tree."
+    },
+    {
+      "start": 1971.9,
+      "end": 1978.9,
+      "text": "You can have position based container methods. So, the kind we saw for the lists or the"
+    },
+    {
+      "start": 1978.9,
+      "end": 1985.9,
+      "text": "sequence data type. So, swap elements p and q as specified to positions p and q."
+    },
+    {
+      "start": 1985.9,
+      "end": 1991.9,
+      "text": "So, think of the positions as references into the tree, except that using the position data"
+    },
+    {
+      "start": 1991.9,
+      "end": 1996.9,
+      "text": "type, I am not able to access anything else, but the element sitting in that position."
+    },
+    {
+      "start": 1996.9,
+      "end": 2004.9,
+      "text": "So, what does positions do? It tells the data that the methods positions will specify all the"
+    },
+    {
+      "start": 2005.34,
+      "end": 2012.34,
+      "text": "positions in the tree. It will give you all the positions in the tree as a sequence. Just"
+    },
+    {
+      "start": 2017.14,
+      "end": 2027.56,
+      "text": "the position, the position objects, this positions method has no parameters. When you invoke"
+    },
+    {
+      "start": 2029.72,
+      "end": 2036.72,
+      "text": "it on a certain tree, it will just give you a sequence of all the positions in the tree."
+    },
+    {
+      "start": 2037.12,
+      "end": 2044.12,
+      "text": "References to all the nodes in the tree. Once you access a particular position, then"
+    },
+    {
+      "start": 2044.12,
+      "end": 2052.04,
+      "text": "you can using the element method on that position, access the element in that mode. Swap elements"
+    },
+    {
+      "start": 2052.04,
+      "end": 2059.04,
+      "text": "p comma q, given to positions p and q, you are swapping the elements at these two positions."
+    },
+    {
+      "start": 2059.64,
+      "end": 2064.44,
+      "text": "Replace element p comma e, which means that given a position p, you are replacing the element"
+    },
+    {
+      "start": 2064.52,
+      "end": 2075.33,
+      "text": "at that position with query methods. Given a particular position, is this the root of the tree?"
+    },
+    {
+      "start": 2075.33,
+      "end": 2083.74,
+      "text": "Given a particular position, is this an internal node? Given a particular position, is this external"
+    },
+    {
+      "start": 2085.5,
+      "end": 2091.5,
+      "text": "or leave? Sometimes you use the term external, sometimes you would say leave. Is this position,"
+    },
+    {
+      "start": 2091.5,
+      "end": 2102.14,
+      "text": "does this position correspond to a leave? Excessive methods, root, when I call root now, it will"
+    },
+    {
+      "start": 2102.14,
+      "end": 2109.14,
+      "text": "return to me a position of the root, an object of type position. So, what you understand"
+    },
+    {
+      "start": 2110.82,
+      "end": 2115.82,
+      "text": "the difference between this and this. Given a position, is it a root and this returns the"
+    },
+    {
+      "start": 2115.82,
+      "end": 2122.82,
+      "text": "root? The position of the root? The position of the root means reference to that particular node."
+    },
+    {
+      "start": 2123.34,
+      "end": 2126.94,
+      "text": "The position of the root means the reference to that particular node except that this is"
+    },
+    {
+      "start": 2126.94,
+      "end": 2133.7,
+      "text": "not a reference to the node, but it is a reference of type position. So, that you cannot"
+    },
+    {
+      "start": 2133.7,
+      "end": 2139.7,
+      "text": "access anything else, but the element in there. This was the same as the type casting"
+    },
+    {
+      "start": 2139.7,
+      "end": 2146.7,
+      "text": "bit early, yes. Parent p, given a particular position, return to me the parent node. Children"
+    },
+    {
+      "start": 2149.18,
+      "end": 2154.18,
+      "text": "p, given a particular position, return to me the children of this node."
+    },
+    {
+      "start": 2154.18,
+      "end": 2161.18,
+      "text": "Now, what will it return? If children, there could be many children of a certain node."
+    },
+    {
+      "start": 2161.58,
+      "end": 2168.58,
+      "text": "So, how will it return the various children as a sequence? It will return all the nodes,"
+    },
+    {
+      "start": 2168.58,
+      "end": 2173.1,
+      "text": "it will return a sequence, an object of type sequence, which will contain the positions of"
+    },
+    {
+      "start": 2173.1,
+      "end": 2183.04,
+      "text": "all the children. That can be involved on the position. Position has an element in the"
+    },
+    {
+      "start": 2187.12,
+      "end": 2192.64,
+      "text": "type method, which will like to access the data. The update methods are typically application"
+    },
+    {
+      "start": 2192.64,
+      "end": 2199.31,
+      "text": "specific, this would be the generic methods for it. Binary tree should really be treated"
+    },
+    {
+      "start": 2199.31,
+      "end": 2206.31,
+      "text": "as a subclass, as a derived class for my tree. So, all we need to do is to continue to have"
+    },
+    {
+      "start": 2206.31,
+      "end": 2210.55,
+      "text": "the same methods as we described for a tree, but have some additional methods. There would"
+    },
+    {
+      "start": 2210.55,
+      "end": 2215.03,
+      "text": "be a notion of a left child, given a position, given a left child, given a right child or"
+    },
+    {
+      "start": 2215.15,
+      "end": 2230.76,
+      "text": "given a sibling. We will come to these update methods when we see examples of these. So,"
+    },
+    {
+      "start": 2230.76,
+      "end": 2238.62,
+      "text": "I will skip that for now. What is the node structure in a binary tree? What are the kind of"
+    },
+    {
+      "start": 2238.62,
+      "end": 2244.62,
+      "text": "data that you would be keeping in an object corresponding to a node of the binary tree?"
+    },
+    {
+      "start": 2244.62,
+      "end": 2251.86,
+      "text": "You would have a reference to the left child, you would have a reference to the right child,"
+    },
+    {
+      "start": 2251.86,
+      "end": 2257.58,
+      "text": "you would have a reference to the parent, typically. And you would also have a reference"
+    },
+    {
+      "start": 2257.58,
+      "end": 2263.3,
+      "text": "to key or data associated with this node. Any element that is sitting in this node, you"
+    },
+    {
+      "start": 2263.3,
+      "end": 2265.82,
+      "text": "would have a reference to it. These would all sit in here."
+    },
+    {
+      "start": 2265.82,
+      "end": 2271.1,
+      "text": "So, where is the position of the node itself? It has the reference to the parent and the"
+    },
+    {
+      "start": 2271.1,
+      "end": 2276.9,
+      "text": "child. But where is the reference to itself stored? The reference to this node will not"
+    },
+    {
+      "start": 2276.98,
+      "end": 2284.84,
+      "text": "be stored in the node, that does not make any sense. So, for instance, if I accessed this"
+    },
+    {
+      "start": 2284.84,
+      "end": 2290.64,
+      "text": "node, suppose this was the root node and I used the root method to get a position to this"
+    },
+    {
+      "start": 2290.64,
+      "end": 2296.64,
+      "text": "node, then using that position, I can now access the left child by invoking the left child"
+    },
+    {
+      "start": 2296.64,
+      "end": 2302.84,
+      "text": "method. And in this manner, I can get the position of any node. And once I have the position"
+    },
+    {
+      "start": 2302.84,
+      "end": 2307.64,
+      "text": "of a node, I can then invoke element method or whatever I need to do to get the data associated"
+    },
+    {
+      "start": 2308.64,
+      "end": 2311.64,
+      "text": "with that. So, sir, a node is implementing the position interface."
+    },
+    {
+      "start": 2311.64,
+      "end": 2320.12,
+      "text": "A node in this case would definitely implement the position interface, exactly. So, this"
+    },
+    {
+      "start": 2320.12,
+      "end": 2325.82,
+      "text": "is what a binary tree would look like, if you look at the links and so on. This node, its"
+    },
+    {
+      "start": 2325.82,
+      "end": 2332.32,
+      "text": "parent link would be null, because it has no parent, it is the root node. And then, it would"
+    },
+    {
+      "start": 2332.32,
+      "end": 2336.82,
+      "text": "have a left child, that the left child would be referring to this node, the right child would"
+    },
+    {
+      "start": 2336.82,
+      "end": 2343.42,
+      "text": "be referring to this node and so on and on. This does not have any right child. So, its"
+    },
+    {
+      "start": 2343.42,
+      "end": 2357.15,
+      "text": "right child member would be referring to null. Any questions? Now, that was for a binary"
+    },
+    {
+      "start": 2357.15,
+      "end": 2364.45,
+      "text": "tree. Now, how do we take care of arbitrary trees? Let us say unbounded trees for now. So,"
+    },
+    {
+      "start": 2364.55,
+      "end": 2369.75,
+      "text": "this node has, let us say, three children. This node also has three children. So, are we"
+    },
+    {
+      "start": 2369.75,
+      "end": 2376.75,
+      "text": "going to have three different data members here for the two point to refer to the three children?"
+    },
+    {
+      "start": 2376.75,
+      "end": 2382.96,
+      "text": "So, that is not clear how to do it, because then if it had four children, then how would"
+    },
+    {
+      "start": 2382.96,
+      "end": 2392.46,
+      "text": "you create space for another member and so on and on. So, the way to do it is that you"
+    },
+    {
+      "start": 2392.46,
+      "end": 2402.56,
+      "text": "have a reference to one of the child, only. And then, all the children are in a link list."
+    },
+    {
+      "start": 2402.56,
+      "end": 2411.7,
+      "text": "And each children will have a reference to the parent. So, all of these children would be"
+    },
+    {
+      "start": 2411.7,
+      "end": 2417.2,
+      "text": "pointing to this node. This would be pointing to only one of them, which would be the head"
+    },
+    {
+      "start": 2417.2,
+      "end": 2426.39,
+      "text": "of this link list. So, from this node, if I want to refer to the children, I can just come"
+    },
+    {
+      "start": 2426.49,
+      "end": 2431.49,
+      "text": "here and essentially, return all the elements of this link list. How do I know, I have reached"
+    },
+    {
+      "start": 2431.49,
+      "end": 2437.49,
+      "text": "the last element of the link list when the next is empty? Why does the first field of this"
+    },
+    {
+      "start": 2437.49,
+      "end": 2444.49,
+      "text": "denote empty, because it does not have any children? So, every node now still has only three"
+    },
+    {
+      "start": 2444.49,
+      "end": 2452.49,
+      "text": "members, three data members, parent or three references, one for the parent, one for the left"
+    },
+    {
+      "start": 2452.89,
+      "end": 2459.89,
+      "text": "most child, and one for the sibling, for the right sibling. So, this would refer to"
+    },
+    {
+      "start": 2459.89,
+      "end": 2464.09,
+      "text": "only its left most child, not to all the children, because that we do not know how many"
+    },
+    {
+      "start": 2464.09,
+      "end": 2470.59,
+      "text": "there are. And it will have one more to refer to the right child, to the right sibling, because"
+    },
+    {
+      "start": 2470.59,
+      "end": 2485.28,
+      "text": "for this, it has to refer to the right sibling. Is there any question at this point? Some confusion,"
+    },
+    {
+      "start": 2485.28,
+      "end": 2500.7,
+      "text": "so you can do with only three references. This one? This one? This one? Yeah. So, this"
+    },
+    {
+      "start": 2502.5,
+      "end": 2507.5,
+      "text": "had only one child, right? It had only one child, so it is just pointing to that one child."
+    },
+    {
+      "start": 2507.5,
+      "end": 2514.27,
+      "text": "There is no sense of left and right here then. This is not a binary tree, left and right"
+    },
+    {
+      "start": 2514.27,
+      "end": 2519.77,
+      "text": "only makes sense in a binary tree, remember? So, actually, I should not have left written"
+    },
+    {
+      "start": 2519.77,
+      "end": 2526.77,
+      "text": "left child here, I should write first child or some such thing. Any one child, it just"
+    },
+    {
+      "start": 2529.37,
+      "end": 2534.67,
+      "text": "points to any one child, and that one child then lets you access its siblings through a"
+    },
+    {
+      "start": 2534.67,
+      "end": 2540.17,
+      "text": "linked list, right? So, from that first child, you will go to next child and to from there"
+    },
+    {
+      "start": 2540.17,
+      "end": 2543.97,
+      "text": "to next child and from there to next child and so on. So, you can step through all the various"
+    },
+    {
+      "start": 2543.97,
+      "end": 2552.95,
+      "text": "children through a linked list. Any questions in this? So, with that, we will end our discussion"
+    },
+    {
+      "start": 2553.51,
+      "end": 2560.51,
+      "text": "on binary trees today. In the next class, we are going to look at traversals of trees and"
+    },
+    {
+      "start": 2560.51,
+      "end": 2567.51,
+      "text": "that is all."
+    }
+  ]
+}
