@@ -28,5 +28,11 @@
     "lecture_id": "dna",
     "title": "Khan Academy - DNA",
     "url": "https://youtu.be/_-vZ_g7K6P0"
+  },
+  {
+    "lecture_id": "python_strings",
+    "title": "CodeWithHarry - Day 13: String Methods in Python",
+    "url": "https://youtu.be/0INvoK_T0cE"
   }
+
 ]
