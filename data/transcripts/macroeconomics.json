@@ -1,0 +1,1912 @@
+{
+  "lecture_id": "macroeconomics",
+  "title": "MIT OCW - Lecture 1: Introduction to 14.02 Principles of Macroeconomics",
+  "url": "https://youtu.be/heBErnN3ZPk",
+  "segments": [
+    {
+      "start": 16.3,
+      "end": 24.14,
+      "text": "Okay, let's let's start. So hello everyone and welcome to 1402"
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "Introduction to macroeconomics"
+    },
+    {
+      "start": 27.5,
+      "end": 29.5,
+      "text": "and"
+    },
+    {
+      "start": 29.5,
+      "end": 33.74,
+      "text": "I won't teach today. So that's a good news. I will start on Wednesday"
+    },
+    {
+      "start": 34.06,
+      "end": 39.82,
+      "text": "So what I want to do today is essentially tell you what macro is about macroeconomics is about and"
+    },
+    {
+      "start": 41.18,
+      "end": 43.18,
+      "text": "Also the rules of of the game"
+    },
+    {
+      "start": 43.74,
+      "end": 53.02,
+      "text": "So what a difference a single letter makes many of you must have taken 1401 in fact some of you may be taking it concurrently"
+    },
+    {
+      "start": 53.02,
+      "end": 55.02,
+      "text": "It's a lecture right before mine and"
+    },
+    {
+      "start": 56.14,
+      "end": 63.66,
+      "text": "You know that's microeconomics 1401. This is macroeconomics and it doesn't take a lot of imagination to"
+    },
+    {
+      "start": 64.3,
+      "end": 68.62,
+      "text": "Realize that this course is about big things. No, we don't look at small things"
+    },
+    {
+      "start": 68.94,
+      "end": 74.06,
+      "text": "That's what micro is about micro looks at a household at a firm at an industry"
+    },
+    {
+      "start": 74.62,
+      "end": 75.42,
+      "text": "Uh"
+    },
+    {
+      "start": 75.42,
+      "end": 81.58,
+      "text": "In macroeconomics, we don't do that. We look at the whole economy. We think about the US. We think about China"
+    },
+    {
+      "start": 82.78,
+      "end": 87.9,
+      "text": "We don't think about an individual price. We think about inflation. So the rate of change of all prices"
+    },
+    {
+      "start": 88.38,
+      "end": 91.66,
+      "text": "We don't think about whether a particular worker is employed or unemployed"
+    },
+    {
+      "start": 91.74,
+      "end": 95.82,
+      "text": "We think of whether the rate of unemployment is very high or low. Think so that kind"
+    },
+    {
+      "start": 96.3,
+      "end": 101.5,
+      "text": "Okay, when we look at two countries. We look at the exchange rate which is a relative price of two currencies"
+    },
+    {
+      "start": 101.5,
+      "end": 105.5,
+      "text": "Not two individual goods in two different countries, but the whole currency and so on"
+    },
+    {
+      "start": 105.9,
+      "end": 112.54,
+      "text": "So that's what macro is about now. You could think that macro is nothing else than the sum of lots of micros"
+    },
+    {
+      "start": 112.78,
+      "end": 115.26,
+      "text": "No after all that's what the economy is made of"
+    },
+    {
+      "start": 115.5,
+      "end": 121.18,
+      "text": "population a whole population is made of lots of individuals that can be analyzed with the tools of 1401 and"
+    },
+    {
+      "start": 121.9,
+      "end": 124.62,
+      "text": "And the sequence that follows the 1401"
+    },
+    {
+      "start": 125.42,
+      "end": 129.9,
+      "text": "But that doesn't work and there are parallels in physics about this and so on the way"
+    },
+    {
+      "start": 129.9,
+      "end": 135.1,
+      "text": "You want to study sort of big bodies is different from the way you want to understand the movements of small"
+    },
+    {
+      "start": 135.66,
+      "end": 138.06,
+      "text": "Elements and and that's the case in macro"
+    },
+    {
+      "start": 138.94,
+      "end": 140.46,
+      "text": "macro. There's a big"
+    },
+    {
+      "start": 141.42,
+      "end": 146.3,
+      "text": "line of research that has to do with the micro foundations of macroeconomics"
+    },
+    {
+      "start": 146.94,
+      "end": 149.82,
+      "text": "But even in that case, which is very close to micro"
+    },
+    {
+      "start": 150.22,
+      "end": 151.18,
+      "text": "uh"
+    },
+    {
+      "start": 151.18,
+      "end": 159.18,
+      "text": "Most of the action ended up happening in the non-micro part in the interactions and in the in the equilibrium aspects of the system"
+    },
+    {
+      "start": 159.18,
+      "end": 165.58,
+      "text": "So so it's a much more complicated object and if you were to build it from the micro it would get incredibly complicated object"
+    },
+    {
+      "start": 166.06,
+      "end": 170.22,
+      "text": "So one of the things we need to do in macroeconomics is take some shortcuts"
+    },
+    {
+      "start": 170.94,
+      "end": 177.9,
+      "text": "And and and that's what makes macro a lot of an art. It's not the science per say it's some sort of a science"
+    },
+    {
+      "start": 177.98,
+      "end": 179.5,
+      "text": "It has the tools of a science"
+    },
+    {
+      "start": 179.82,
+      "end": 185.02,
+      "text": "But it's a lot about shortcuts and tricks and so on to capture the essence of a problem that is very complex"
+    },
+    {
+      "start": 185.5,
+      "end": 188.3,
+      "text": "If you were to moisten in the all the gory details"
+    },
+    {
+      "start": 188.94,
+      "end": 190.14,
+      "text": "Okay, and"
+    },
+    {
+      "start": 191.5,
+      "end": 194.78,
+      "text": "And in this course we're going to exaggerate on that sense"
+    },
+    {
+      "start": 195.18,
+      "end": 200.38,
+      "text": "We're not going to do anything complicated. I promise you that some actually conceptually think we'll complicate it"
+    },
+    {
+      "start": 200.46,
+      "end": 202.46,
+      "text": "But the math will not be complicated"
+    },
+    {
+      "start": 202.62,
+      "end": 204.3,
+      "text": "Okay"
+    },
+    {
+      "start": 204.3,
+      "end": 210.94,
+      "text": "So we're going to keep things very very simple. I want to communicate the essence of the big macroeconomic relationships"
+    },
+    {
+      "start": 211.5,
+      "end": 217.5,
+      "text": "This is not a PhD course if you were to take a PhD course in macro it would be a very mathy type course"
+    },
+    {
+      "start": 218.22,
+      "end": 224.78,
+      "text": "In fact, most of the people that do applying micro in our PhD program complain against macro because they find it too"
+    },
+    {
+      "start": 224.78,
+      "end": 229.26,
+      "text": "Matthew and so on okay, but that's not going to be the case here. That's not what this course is about"
+    },
+    {
+      "start": 229.98,
+      "end": 231.5,
+      "text": "My goal"
+    },
+    {
+      "start": 232.78,
+      "end": 238.3,
+      "text": "So if this is a successful course is not that you come out being a researcher in macro of this"
+    },
+    {
+      "start": 238.38,
+      "end": 242.46,
+      "text": "Hopefully you'll have a career eventually and do all the next steps that you need to do that"
+    },
+    {
+      "start": 243.02,
+      "end": 246.62,
+      "text": "But I want you to be able to do is to read something like this"
+    },
+    {
+      "start": 246.86,
+      "end": 250.3,
+      "text": "This is a world economic outlook. It's a publication that the MF puts out"
+    },
+    {
+      "start": 251.02,
+      "end": 256.54,
+      "text": "Every six months in which it tells you what the how this is the world and where we're heading and so on"
+    },
+    {
+      "start": 257.02,
+      "end": 259.66,
+      "text": "No equations there lots of tables and stuff like that"
+    },
+    {
+      "start": 259.98,
+      "end": 263.66,
+      "text": "I like you to be able to read that kind of document very clearly"
+    },
+    {
+      "start": 264.14,
+      "end": 269.42,
+      "text": "I would like you to be able to read something say the Wall Street Journal and read it even critically"
+    },
+    {
+      "start": 269.5,
+      "end": 273.5,
+      "text": "Sometimes it's a green wood what is in there financial times the economy"
+    },
+    {
+      "start": 273.66,
+      "end": 277.1,
+      "text": "That's a goal of this course. It's not a lot more than that. It's just that"
+    },
+    {
+      "start": 277.66,
+      "end": 281.82,
+      "text": "If you do a summer interest in Wall Street and you're working a macro hedge fund or whatever"
+    },
+    {
+      "start": 282.62,
+      "end": 286.06,
+      "text": "This is going to be a good course for that. I mean, this is what traders really know"
+    },
+    {
+      "start": 286.7,
+      "end": 292.14,
+      "text": "A lot more than that many traders should know that they don't but this that's a level of knowledge. I'm not"
+    },
+    {
+      "start": 293.02,
+      "end": 297.34,
+      "text": "If it gets to be very complicated and failing. It does not what I want to hear"
+    },
+    {
+      "start": 299.02,
+      "end": 303.74,
+      "text": "The typical lecture again, this is not a lecture the next the first lecture will be on Wednesday"
+    },
+    {
+      "start": 304.38,
+      "end": 310.54,
+      "text": "The typical lecture and not in the first part of the course because you're not going to have the tools the definitions and so on to it"
+    },
+    {
+      "start": 311.18,
+      "end": 313.18,
+      "text": "what I want to do is"
+    },
+    {
+      "start": 313.18,
+      "end": 315.18,
+      "text": "is"
+    },
+    {
+      "start": 315.18,
+      "end": 318.86,
+      "text": "Spend five to ten minutes early on again the first part of the course"
+    },
+    {
+      "start": 318.86,
+      "end": 321.5,
+      "text": "We can do that because you don't have a still the knowledge to that"
+    },
+    {
+      "start": 322.38,
+      "end": 324.38,
+      "text": "But as as we start building tools"
+    },
+    {
+      "start": 325.1,
+      "end": 327.1,
+      "text": "I want to be able to sort of"
+    },
+    {
+      "start": 327.18,
+      "end": 331.58,
+      "text": "Talk about current events something that is happening out there that's fine. I find interesting"
+    },
+    {
+      "start": 332.14,
+      "end": 334.86,
+      "text": "Or something I receive that morning may even"
+    },
+    {
+      "start": 335.82,
+      "end": 341.5,
+      "text": "The morning of the lecture in which I could take funny interesting and if I think you already have the tools to begin to understand it"
+    },
+    {
+      "start": 341.9,
+      "end": 346.14,
+      "text": "I'm going to be repetitive. I'm going to sort of come back to three four times to the same topic"
+    },
+    {
+      "start": 346.38,
+      "end": 350.7,
+      "text": "Hopefully you'll be know you'll be more advanced in your knowledge in the later stages"
+    },
+    {
+      "start": 350.7,
+      "end": 352.7,
+      "text": "So you'll be able to understand it more and more"
+    },
+    {
+      "start": 352.7,
+      "end": 357.34,
+      "text": "Okay, so the typical lecture will have five to ten minutes in which we'll talk about some facts"
+    },
+    {
+      "start": 357.98,
+      "end": 359.5,
+      "text": "Something that is going on"
+    },
+    {
+      "start": 359.5,
+      "end": 365.82,
+      "text": "For example a picture like this. This is I received this morning. I think this came from Goldman. I think Goldman Sachs"
+    },
+    {
+      "start": 366.94,
+      "end": 370.54,
+      "text": "And when you have in that picture again, don't worry about details today"
+    },
+    {
+      "start": 371.1,
+      "end": 374.86,
+      "text": "Is you have two lines one of them is a measure of"
+    },
+    {
+      "start": 377.26,
+      "end": 378.62,
+      "text": "wages"
+    },
+    {
+      "start": 378.62,
+      "end": 386.46,
+      "text": "wage growth compensation to workers and another one is a measure of inflation again all those definitions will come in the next lecture"
+    },
+    {
+      "start": 387.42,
+      "end": 391.34,
+      "text": "And inflation so it's a rate that's which you know you must have heard about inflation"
+    },
+    {
+      "start": 391.42,
+      "end": 392.94,
+      "text": "It's something prices are rising"
+    },
+    {
+      "start": 392.94,
+      "end": 397.58,
+      "text": "You know and what that picture shows you is that these two series are very highly correlated"
+    },
+    {
+      "start": 397.9,
+      "end": 400.86,
+      "text": "Okay, so when wage growth is high"
+    },
+    {
+      "start": 401.82,
+      "end": 403.66,
+      "text": "inflation tends to be high"
+    },
+    {
+      "start": 403.66,
+      "end": 407.5,
+      "text": "Okay, and that's a big issue on this day. There's a lot of concern about this stuff"
+    },
+    {
+      "start": 410.13,
+      "end": 414.69,
+      "text": "So let me let me try to explain a little bit what is a concern on this days again"
+    },
+    {
+      "start": 415.89,
+      "end": 417.57,
+      "text": "If you don't understand anything that's a matter"
+    },
+    {
+      "start": 418.53,
+      "end": 422.53,
+      "text": "If you don't understand anything I'm saying right now in the last lecture then it matters"
+    },
+    {
+      "start": 422.85,
+      "end": 427.57,
+      "text": "But now it doesn't matter, you know, I'm just trying to give you a flavor of the kind of things we'll be talking about"
+    },
+    {
+      "start": 427.73,
+      "end": 429.73,
+      "text": "That picture there"
+    },
+    {
+      "start": 430.37,
+      "end": 434.61,
+      "text": "Again a variable that we'll define in the next lecture not now shows you the unemployment rate"
+    },
+    {
+      "start": 434.85,
+      "end": 436.85,
+      "text": "You don't need any specific definition"
+    },
+    {
+      "start": 437.49,
+      "end": 443.33,
+      "text": "To know that to feel at least get a sense that well if an employment is high workers aren't very happy"
+    },
+    {
+      "start": 443.73,
+      "end": 445.73,
+      "text": "It's not a good thing to have lots of unemployment"
+    },
+    {
+      "start": 446.13,
+      "end": 449.97,
+      "text": "And what that series shows you the shade areas are recessions in the US"
+    },
+    {
+      "start": 450.77,
+      "end": 454.85,
+      "text": "What that series shows you is that typical in recessions an employment goes up"
+    },
+    {
+      "start": 455.01,
+      "end": 458.93,
+      "text": "So that's one of the features one of the main features of our recession is that an employment is high"
+    },
+    {
+      "start": 460.37,
+      "end": 462.61,
+      "text": "this episode here"
+    },
+    {
+      "start": 462.61,
+      "end": 469.01,
+      "text": "It's it's called the great recession as a parallel for the great depression the US of the great depression in the 30s"
+    },
+    {
+      "start": 469.57,
+      "end": 476.21,
+      "text": "This is the great recession the biggest sort of recession outside of the great depression in the US and it's also known"
+    },
+    {
+      "start": 477.01,
+      "end": 483.89,
+      "text": "As the global financial crisis because this was a recession all around the world and what you can see is that an employment went very high"
+    },
+    {
+      "start": 484.93,
+      "end": 488.61,
+      "text": "That's a very feature at the hotel sign of a of a big recession"
+    },
+    {
+      "start": 489.09,
+      "end": 492.45,
+      "text": "And then it took a long time this was in sort of recovering"
+    },
+    {
+      "start": 493.17,
+      "end": 499.25,
+      "text": "Covid was a massive shock to the labor market so not surprisingly an employment rate is pike there"
+    },
+    {
+      "start": 499.81,
+      "end": 503.01,
+      "text": "But they need also recover a lot faster than it recovered from that"
+    },
+    {
+      "start": 503.73,
+      "end": 507.65,
+      "text": "And today we have an employment rates that are at historically low levels"
+    },
+    {
+      "start": 508.13,
+      "end": 509.97,
+      "text": "And that's a big issue"
+    },
+    {
+      "start": 510.05,
+      "end": 517.25,
+      "text": "The rate of unemployment in the US is at historically low levels, okay, way below what is normal"
+    },
+    {
+      "start": 518.45,
+      "end": 522.29,
+      "text": "Forget recessions obviously way below what is if it happens in recession"
+    },
+    {
+      "start": 522.69,
+      "end": 525.89,
+      "text": "But even way below what is normal what happens during normal times"
+    },
+    {
+      "start": 526.77,
+      "end": 531.84,
+      "text": "Okay closely related to that is wage growth"
+    },
+    {
+      "start": 533.36,
+      "end": 538.56,
+      "text": "I have just one measure of wages there is a wage is a series of wages that is"
+    },
+    {
+      "start": 539.12,
+      "end": 543.2,
+      "text": "That is particularly that what I'm about to say is particularly sharp"
+    },
+    {
+      "start": 543.76,
+      "end": 547.76,
+      "text": "Which is the wages of in the accommodation and food service sectors"
+    },
+    {
+      "start": 548.0,
+      "end": 554.56,
+      "text": "So wages have been rising very steadily and very fast recently everywhere particularly in sectors like this"
+    },
+    {
+      "start": 555.28,
+      "end": 559.2,
+      "text": "Where we have some problems what we call labor supply, but we'll I'll get back to that"
+    },
+    {
+      "start": 559.76,
+      "end": 563.04,
+      "text": "Okay, so those are two facts. We have an employment at extremely low levels"
+    },
+    {
+      "start": 563.6,
+      "end": 567.12,
+      "text": "And we have wage growth at a very high a fast pace"
+    },
+    {
+      "start": 567.84,
+      "end": 572.64,
+      "text": "Now that sounds wonderful. No, I mean, what else do you want an economy which is few people and employees"
+    },
+    {
+      "start": 573.28,
+      "end": 579.68,
+      "text": "And and the wages are growing a lot. I mean, this was micro. This was fantastic"
+    },
+    {
+      "start": 580.08,
+      "end": 583.92,
+      "text": "Okay, look guys employed and it's getting a high wage. This is great"
+    },
+    {
+      "start": 585.36,
+      "end": 587.36,
+      "text": "Well, not so fast for macro"
+    },
+    {
+      "start": 588.64,
+      "end": 590.16,
+      "text": "Not so fast"
+    },
+    {
+      "start": 590.16,
+      "end": 595.6,
+      "text": "Because I already showed you in the first picture that I said you to both of you there is a connection between wage growth and inflation"
+    },
+    {
+      "start": 596.56,
+      "end": 602.0,
+      "text": "And that's what we're experiencing the normal level of inflation for an economy like the US is around 2%"
+    },
+    {
+      "start": 602.4,
+      "end": 607.6,
+      "text": "That's normal. That's what central banks target in an economy like the US in the euro area"
+    },
+    {
+      "start": 608.16,
+      "end": 613.36,
+      "text": "A Japan has been dreaming with 2% but he hasn't been able for decades to get it but although"
+    },
+    {
+      "start": 614.24,
+      "end": 617.76,
+      "text": "Now they are but but they weren't for a couple of decades to get to 2%"
+    },
+    {
+      "start": 618.0,
+      "end": 624.64,
+      "text": "But that's about and we'll discuss later in the course why 2% is about right for economies of the size of the US and so on"
+    },
+    {
+      "start": 626.24,
+      "end": 631.84,
+      "text": "Obviously in recessions this things can go low and that's what you know the in the covid recessions"
+    },
+    {
+      "start": 632.48,
+      "end": 634.48,
+      "text": "inflation went to zero essentially"
+    },
+    {
+      "start": 635.04,
+      "end": 641.44,
+      "text": "But then he began to pick up and it's now at levels which are and heard of in the US since the 80s"
+    },
+    {
+      "start": 642.08,
+      "end": 649.68,
+      "text": "Okay, so depending on the particular measure you use of inflation is around 6.5% to 8% that's a level of inflation"
+    },
+    {
+      "start": 649.68,
+      "end": 651.92,
+      "text": "We have which is way way above"
+    },
+    {
+      "start": 652.48,
+      "end": 657.76,
+      "text": "What is considered a normal a reasonable target for the central bank for the inflation?"
+    },
+    {
+      "start": 658.0,
+      "end": 659.52,
+      "text": "Okay, so that's a problem"
+    },
+    {
+      "start": 659.52,
+      "end": 663.84,
+      "text": "We have had some good news recently in that inflation clearly picked already"
+    },
+    {
+      "start": 664.88,
+      "end": 668.64,
+      "text": "Again definition of inflation formal definition inflation happens in the next lecture"
+    },
+    {
+      "start": 669.04,
+      "end": 675.2,
+      "text": "But it already picked and it's declining but it's still a very very high level and that's a problem"
+    },
+    {
+      "start": 675.2,
+      "end": 677.04,
+      "text": "That's a big macroconomic problem"
+    },
+    {
+      "start": 677.04,
+      "end": 680.8,
+      "text": "And one of the things we want to understand in this course is well what to do about it"
+    },
+    {
+      "start": 680.88,
+      "end": 686.8,
+      "text": "How do you do how do you deal with that? What do central banks need to do in order to deal with that now?"
+    },
+    {
+      "start": 687.68,
+      "end": 691.44,
+      "text": "I've been talking about the US, but this is not specific to the US"
+    },
+    {
+      "start": 693.28,
+      "end": 697.04,
+      "text": "This is episode this recovery from covid is"
+    },
+    {
+      "start": 697.6,
+      "end": 702.08,
+      "text": "Is incredibly common across different regions of the world? I mean you see it everywhere"
+    },
+    {
+      "start": 702.24,
+      "end": 705.84,
+      "text": "We have few exceptions and I'm going to talk about one major exception in a minute"
+    },
+    {
+      "start": 706.48,
+      "end": 713.92,
+      "text": "But but it's it's it's it's why the spread is a great phenomenon that you know we had high unemployment then we had sort of very high"
+    },
+    {
+      "start": 716.48,
+      "end": 722.08,
+      "text": "Well, I haven't told you that part yet, but then we had sort of low inflation then inflation pick up enormously"
+    },
+    {
+      "start": 722.32,
+      "end": 725.12,
+      "text": "And now we're worried about this very high levels of inflation"
+    },
+    {
+      "start": 725.68,
+      "end": 727.2,
+      "text": "in fact"
+    },
+    {
+      "start": 728.0,
+      "end": 732.08,
+      "text": "If you look at sort of what happened between the great recession and the covid recession"
+    },
+    {
+      "start": 732.48,
+      "end": 739.68,
+      "text": "It was pretty normal to have 70 to 80 percent of the economies in the world have an inflation levels at or below 2 percent"
+    },
+    {
+      "start": 740.08,
+      "end": 744.24,
+      "text": "So that's a norm you if they throw you into a country is a drop you into a country"
+    },
+    {
+      "start": 744.64,
+      "end": 748.08,
+      "text": "The normal thing would be well, it's about 2 percent that's a level of inflation"
+    },
+    {
+      "start": 748.16,
+      "end": 751.2,
+      "text": "Obviously if I drop you in Argentina you're going to find a much bigger number"
+    },
+    {
+      "start": 752.4,
+      "end": 756.88,
+      "text": "10,000 percent but but but the bulk of the countries were around"
+    },
+    {
+      "start": 757.44,
+      "end": 759.44,
+      "text": "a 2 percent or so"
+    },
+    {
+      "start": 759.44,
+      "end": 763.12,
+      "text": "Today you don't find any country with inflation below 2 percent"
+    },
+    {
+      "start": 764.08,
+      "end": 768.72,
+      "text": "Okay, not even japan that for years wearing deflation and trying to get sort of"
+    },
+    {
+      "start": 769.76,
+      "end": 771.76,
+      "text": "Above zero that's what they all they want"
+    },
+    {
+      "start": 772.56,
+      "end": 775.28,
+      "text": "Not even in japan you have inflation below 2 percent today"
+    },
+    {
+      "start": 775.52,
+      "end": 779.36,
+      "text": "So this thing I show you and for more or less the same reasons"
+    },
+    {
+      "start": 780.24,
+      "end": 782.24,
+      "text": "It's happening everywhere"
+    },
+    {
+      "start": 782.4,
+      "end": 786.96,
+      "text": "Not exactly the same factors is the same episode in for example in"
+    },
+    {
+      "start": 788.0,
+      "end": 789.92,
+      "text": "And then with differences"
+    },
+    {
+      "start": 789.92,
+      "end": 795.84,
+      "text": "Depending on the structure of the economy or in additional shocks in Europe for example. They have very high inflation"
+    },
+    {
+      "start": 796.64,
+      "end": 804.0,
+      "text": "Uh, but the problem is not the origin of the problem the the the the bulk of the or the problem is the same as in the US"
+    },
+    {
+      "start": 804.64,
+      "end": 809.92,
+      "text": "But the but at the margin they're different in in Europe the big driver of inflation the big"
+    },
+    {
+      "start": 810.48,
+      "end": 812.48,
+      "text": "recent driver of inflation"
+    },
+    {
+      "start": 812.48,
+      "end": 818.4,
+      "text": "Is unlike the US in which it's aggregate demand a consequence and later is essentially the war in Ukraine"
+    },
+    {
+      "start": 818.8,
+      "end": 823.04,
+      "text": "That has increased the price of energy and the price of energy has led to lots of inflation"
+    },
+    {
+      "start": 823.12,
+      "end": 829.2,
+      "text": "So there are different reasons but all of them are sort of different reasons that you add on top of what is a common story"
+    },
+    {
+      "start": 829.68,
+      "end": 833.44,
+      "text": "Which is that we overheated coming out of the covid inflate a covid"
+    },
+    {
+      "start": 834.4,
+      "end": 837.12,
+      "text": "Episodes and and and now we're"
+    },
+    {
+      "start": 837.84,
+      "end": 843.04,
+      "text": "We're struggling struggling with that now the main tool and we're going to talk a lot about this in this course"
+    },
+    {
+      "start": 843.12,
+      "end": 847.52,
+      "text": "The main tool that central banks have to deal with inflation is the interest rate"
+    },
+    {
+      "start": 848.16,
+      "end": 850.8,
+      "text": "Okay, so for reasons you'll understand later"
+    },
+    {
+      "start": 851.84,
+      "end": 854.4,
+      "text": "Although you may have intuition about some of those now"
+    },
+    {
+      "start": 855.2,
+      "end": 860.56,
+      "text": "Obviously when the central bank lowers the interest rates then that helps the economy to expand"
+    },
+    {
+      "start": 861.52,
+      "end": 866.56,
+      "text": "Eh and will it Chris's interest rate then it does the opposite rice and interest rate makes more"
+    },
+    {
+      "start": 866.56,
+      "end": 869.84,
+      "text": "Gages more expensive may everything more expensive so people tend to consume less"
+    },
+    {
+      "start": 870.4,
+      "end": 873.68,
+      "text": "firms tend to invest less and so on because it's more expensive to"
+    },
+    {
+      "start": 874.24,
+      "end": 878.96,
+      "text": "Invest to borrow to do something, okay? And the and they are"
+    },
+    {
+      "start": 879.68,
+      "end": 885.68,
+      "text": "They are you see it. I mean this was the level of the interest rate in the US before covid when covid came"
+    },
+    {
+      "start": 885.84,
+      "end": 887.84,
+      "text": "They brought it all the way down"
+    },
+    {
+      "start": 887.92,
+      "end": 893.44,
+      "text": "It happens that you cannot bring the interest rate a lot lower than zero as a reason to stay close to zero there"
+    },
+    {
+      "start": 893.44,
+      "end": 895.44,
+      "text": "We're going to talk about that later on"
+    },
+    {
+      "start": 895.68,
+      "end": 900.72,
+      "text": "But then eventually they realized that we're behind the curve inflation had picked up a lot and the central banks were"
+    },
+    {
+      "start": 901.2,
+      "end": 903.6,
+      "text": "Behind behind the curve so they began to hike rates"
+    },
+    {
+      "start": 904.32,
+      "end": 907.84,
+      "text": "In hurry, okay, and that's what we have been experiencing for the last"
+    },
+    {
+      "start": 909.6,
+      "end": 913.52,
+      "text": "Year or so, okay, very fast increase in the interest rate"
+    },
+    {
+      "start": 914.08,
+      "end": 918.96,
+      "text": "Now this is a course about macro economics, but I happen to do a lot of research between macro and finance"
+    },
+    {
+      "start": 919.36,
+      "end": 925.84,
+      "text": "So I'm going to put a little bit more of a component of finance into in the in the I think I'm going to do most of that"
+    },
+    {
+      "start": 926.56,
+      "end": 928.56,
+      "text": "And the last third of the course"
+    },
+    {
+      "start": 928.64,
+      "end": 937.52,
+      "text": "But monetary policy has lots of implications for for for for finance for equity values for the stock market and stuff like that"
+    },
+    {
+      "start": 938.24,
+      "end": 940.64,
+      "text": "So when you see here is the"
+    },
+    {
+      "start": 941.44,
+      "end": 947.6,
+      "text": "The this line here is the is the s is xpx 500. It's the index the main"
+    },
+    {
+      "start": 948.8,
+      "end": 953.36,
+      "text": "Index of equity in the US of shares, okay, and there are several indices NASDAQ"
+    },
+    {
+      "start": 954.08,
+      "end": 959.2,
+      "text": "S&P down and so on. This is the main index the most comprehensive. They want to take the largest"
+    },
+    {
+      "start": 960.0,
+      "end": 962.64,
+      "text": "The largest companies and so on and so forth"
+    },
+    {
+      "start": 963.68,
+      "end": 967.2,
+      "text": "And when you can see what happens here is that when covid happened the"
+    },
+    {
+      "start": 967.68,
+      "end": 970.56,
+      "text": "The surprise that we had really a pandemia"
+    },
+    {
+      "start": 971.2,
+      "end": 975.76,
+      "text": "Then the stock market crash the client like 30% or something like that at the time"
+    },
+    {
+      "start": 976.4,
+      "end": 982.8,
+      "text": "That's interesting of assets. I mean, that's one of one characteristic of equity that I like a lot"
+    },
+    {
+      "start": 983.2,
+      "end": 989.12,
+      "text": "Other risky assets as well, but but but they like a lot that they anticipate what happens what happened there is"
+    },
+    {
+      "start": 989.92,
+      "end": 995.84,
+      "text": "The stock market the shareholders realized that something big was negative and big was happening in front of that"
+    },
+    {
+      "start": 996.32,
+      "end": 999.44,
+      "text": "So it was time to sell you know, and so the equity market collapse"
+    },
+    {
+      "start": 1000.48,
+      "end": 1004.32,
+      "text": "What happens next is even more interesting for a macro economies, which is this"
+    },
+    {
+      "start": 1005.2,
+      "end": 1007.2,
+      "text": "This big boom here"
+    },
+    {
+      "start": 1007.28,
+      "end": 1012.72,
+      "text": "It's an enormous boom the economy here still was at levels of activity below but it had before covid"
+    },
+    {
+      "start": 1013.28,
+      "end": 1018.16,
+      "text": "But the stock market the value in the stock market had way exceeded the level we had before"
+    },
+    {
+      "start": 1018.96,
+      "end": 1020.96,
+      "text": "The pandemia, okay?"
+    },
+    {
+      "start": 1021.36,
+      "end": 1025.76,
+      "text": "And the main driver of that I've shown that in some papers the main driver of that"
+    },
+    {
+      "start": 1026.16,
+      "end": 1030.64,
+      "text": "It's not I mean people tell lots of stories, you know, you know, Amazon and so on"
+    },
+    {
+      "start": 1031.04,
+      "end": 1038.16,
+      "text": "taste blah blah if you look at the aggregate the main reason for that rise was monetary policy was you can explain"
+    },
+    {
+      "start": 1038.96,
+      "end": 1045.76,
+      "text": "All that increase in the equity value in the US of the index not individual shares of the index by the fact of interest"
+    },
+    {
+      "start": 1046.16,
+      "end": 1052.96,
+      "text": "Okay, so monetary policy plays a big role if you care about finance was replace a huge role in the value of assets"
+    },
+    {
+      "start": 1053.28,
+      "end": 1057.6,
+      "text": "But monetary policy very loose that tends to increase the the value of assets"
+    },
+    {
+      "start": 1057.6,
+      "end": 1060.56,
+      "text": "And that's one of the mechanism the central banks use"
+    },
+    {
+      "start": 1061.12,
+      "end": 1063.6,
+      "text": "To expand aggregate demand when they want to expand aggregate demand"
+    },
+    {
+      "start": 1063.68,
+      "end": 1068.8,
+      "text": "They want people to feel if you had an arrecession you want people to feel richer so they spend more and so on and so forth"
+    },
+    {
+      "start": 1070.4,
+      "end": 1071.84,
+      "text": "What happened here?"
+    },
+    {
+      "start": 1071.84,
+      "end": 1075.92,
+      "text": "This decline you can also frame it fully with their hiking interests remember"
+    },
+    {
+      "start": 1075.92,
+      "end": 1079.12,
+      "text": "I show you that the industry began to rise very rapidly here"
+    },
+    {
+      "start": 1079.84,
+      "end": 1086.72,
+      "text": "Well, last year the equity market in the US and most major equity markets around the world declined by 20% or more"
+    },
+    {
+      "start": 1087.36,
+      "end": 1090.96,
+      "text": "You can explain all that decline simply by increasing the interest rate"
+    },
+    {
+      "start": 1090.96,
+      "end": 1097.44,
+      "text": "So it's another thing we need to understand is why is that the interest why is the interest matter so much for something like equity"
+    },
+    {
+      "start": 1097.52,
+      "end": 1101.04,
+      "text": "So we're going to value assets and want to see what is the effect of the interest rate"
+    },
+    {
+      "start": 1101.6,
+      "end": 1107.52,
+      "text": "And then we're going to think about well, why would the central bank worry or not worry about these things and so on so forth"
+    },
+    {
+      "start": 1107.76,
+      "end": 1111.68,
+      "text": "But the truth is that financial markets and the central banks"
+    },
+    {
+      "start": 1112.56,
+      "end": 1114.56,
+      "text": "Interact all the time. I mean"
+    },
+    {
+      "start": 1114.56,
+      "end": 1118.4,
+      "text": "It's a different if you are again in in towards the type thing"
+    },
+    {
+      "start": 1118.88,
+      "end": 1124.56,
+      "text": "You're going to be watching every day every time that the monetary minutes the minutes of the central banks are released"
+    },
+    {
+      "start": 1124.64,
+      "end": 1127.28,
+      "text": "You're going to be watching because it has a big implication"
+    },
+    {
+      "start": 1128.16,
+      "end": 1130.16,
+      "text": "For the value of your equity"
+    },
+    {
+      "start": 1131.28,
+      "end": 1135.12,
+      "text": "Actually something very interesting of this nature happened last week on Friday"
+    },
+    {
+      "start": 1135.28,
+      "end": 1137.28,
+      "text": "And"
+    },
+    {
+      "start": 1139.52,
+      "end": 1146.48,
+      "text": "There was a release of payroll numbers so it's an employment index. Okay, employment numbers and"
+    },
+    {
+      "start": 1148.24,
+      "end": 1150.24,
+      "text": "People expected"
+    },
+    {
+      "start": 1150.64,
+      "end": 1160.0,
+      "text": "And the payroll to increase so to add non-farm payroll we'll talk about this later by about 190,000 workers"
+    },
+    {
+      "start": 1160.96,
+      "end": 1162.88,
+      "text": "At a 30 well and this"
+    },
+    {
+      "start": 1163.68,
+      "end": 1168.0,
+      "text": "You're seeing here is the behavior of the same index I show you before but the futures"
+    },
+    {
+      "start": 1168.08,
+      "end": 1173.44,
+      "text": "So it's in things you can trade before the market actually opens the market in the US opens at 9 30 a.m"
+    },
+    {
+      "start": 1173.68,
+      "end": 1177.44,
+      "text": "But you can trade futures since Asia times, okay"
+    },
+    {
+      "start": 1178.16,
+      "end": 1183.76,
+      "text": "Anyway, so this is the path. It's all very quiet and cool. Everyone is waiting the release of this news at 8 30 a.m"
+    },
+    {
+      "start": 1184.56,
+      "end": 1186.56,
+      "text": "At 8 30 a.m"
+    },
+    {
+      "start": 1186.72,
+      "end": 1188.72,
+      "text": "Great news for the labor market"
+    },
+    {
+      "start": 1189.2,
+      "end": 1191.2,
+      "text": "Not only"
+    },
+    {
+      "start": 1192.0,
+      "end": 1194.32,
+      "text": "The actual change in the payroll was not"
+    },
+    {
+      "start": 1194.88,
+      "end": 1200.16,
+      "text": "190k it was over a 500,000k so enormous addition of jobs"
+    },
+    {
+      "start": 1200.96,
+      "end": 1202.56,
+      "text": "To the economy"
+    },
+    {
+      "start": 1202.56,
+      "end": 1204.48,
+      "text": "I look at it happens to equity market boom"
+    },
+    {
+      "start": 1205.28,
+      "end": 1210.08,
+      "text": "It imploded immediately. So this is wonderful news. No for the economy lots of jobs"
+    },
+    {
+      "start": 1210.64,
+      "end": 1213.28,
+      "text": "The equity market imploded as a result"
+    },
+    {
+      "start": 1214.72,
+      "end": 1218.08,
+      "text": "Why do you think that happened?"
+    },
+    {
+      "start": 1218.32,
+      "end": 1220.64,
+      "text": "Are you already giving you a little bit of the ingredients for why"
+    },
+    {
+      "start": 1221.6,
+      "end": 1224.72,
+      "text": "For an answer in in in in the previous slides"
+    },
+    {
+      "start": 1226.48,
+      "end": 1231.2,
+      "text": "The reason I'm showing you this is because it's a in in one in 15 minutes"
+    },
+    {
+      "start": 1231.36,
+      "end": 1234.16,
+      "text": "It summarizes all that I was talking about in the previous 30 minutes"
+    },
+    {
+      "start": 1236.86,
+      "end": 1238.62,
+      "text": "Why do you think that happened?"
+    },
+    {
+      "start": 1238.7,
+      "end": 1240.7,
+      "text": "This is wonderful news"
+    },
+    {
+      "start": 1240.7,
+      "end": 1245.74,
+      "text": "Why the so-called market should crash like 2% from top to bottom as a result of that"
+    },
+    {
+      "start": 1250.22,
+      "end": 1255.18,
+      "text": "Labor because that gives a lot more supply of"
+    },
+    {
+      "start": 1256.38,
+      "end": 1261.02,
+      "text": "On that thing and thus it uses place because I supply"
+    },
+    {
+      "start": 1262.46,
+      "end": 1265.26,
+      "text": "No, but uh, okay, that's an interesting"
+    },
+    {
+      "start": 1266.62,
+      "end": 1270.46,
+      "text": "Okay, that that's an interesting explanation is not the one I have in mind"
+    },
+    {
+      "start": 1271.42,
+      "end": 1279.18,
+      "text": "It's a there's plenty says look that means firms hire lots of people so the price that means they're gonna be lots of"
+    },
+    {
+      "start": 1279.18,
+      "end": 1285.1,
+      "text": "Supply of whatever goods they're producing the price of those goods going to decline. That's gonna be about for profits. That's a story you had in mind"
+    },
+    {
+      "start": 1288.06,
+      "end": 1291.58,
+      "text": "Maybe they some of that, but I I'm willing to bet that it's not the main thing"
+    },
+    {
+      "start": 1295.52,
+      "end": 1300.16,
+      "text": "So the only clue I give you is that I already talk about these things five minutes ago"
+    },
+    {
+      "start": 1304.62,
+      "end": 1306.62,
+      "text": "Employment is very"
+    },
+    {
+      "start": 1306.86,
+      "end": 1308.86,
+      "text": "Related to"
+    },
+    {
+      "start": 1314.78,
+      "end": 1317.98,
+      "text": "Okay, you're very close one step more. Yes"
+    },
+    {
+      "start": 1318.94,
+      "end": 1321.26,
+      "text": "That that means that that means that"
+    },
+    {
+      "start": 1323.82,
+      "end": 1326.54,
+      "text": "Okay, there you are. So what happens?"
+    },
+    {
+      "start": 1327.26,
+      "end": 1334.14,
+      "text": "The bank they said the shareholders wouldn't have done anything if they thought that the Fed would not be able to see this data"
+    },
+    {
+      "start": 1335.02,
+      "end": 1337.82,
+      "text": "But they know that the Fed also sees this data. I said whoa"
+    },
+    {
+      "start": 1337.9,
+      "end": 1340.94,
+      "text": "These guys are gonna be worried because the economy is gonna keep overheating"
+    },
+    {
+      "start": 1340.94,
+      "end": 1345.26,
+      "text": "They're gonna have to hike interest rates even more in order to cool down this economy"
+    },
+    {
+      "start": 1345.74,
+      "end": 1351.02,
+      "text": "Okay, I already show you that what happens in the labor market is very connected to what happens in with inflation"
+    },
+    {
+      "start": 1351.5,
+      "end": 1357.74,
+      "text": "The central bank knows that and now you get this big surprise and means they're not really being able to they're not"
+    },
+    {
+      "start": 1357.98,
+      "end": 1361.42,
+      "text": "being successful and really slowing down one of the main drivers of inflation"
+    },
+    {
+      "start": 1362.22,
+      "end": 1363.58,
+      "text": "And so"
+    },
+    {
+      "start": 1363.58,
+      "end": 1368.22,
+      "text": "Financial markets are very forward-looking. They're like, oh, this is coming. This is only means that not gonna"
+    },
+    {
+      "start": 1368.94,
+      "end": 1370.94,
+      "text": "Financial markets were betting"
+    },
+    {
+      "start": 1370.94,
+      "end": 1373.74,
+      "text": "That that the Fed was going to begin to cut interest rate"
+    },
+    {
+      "start": 1374.86,
+      "end": 1376.78,
+      "text": "In four months more or so"
+    },
+    {
+      "start": 1377.5,
+      "end": 1383.02,
+      "text": "And if you look at what the four words did are there. So the what the market you can extract what the market thinks"
+    },
+    {
+      "start": 1383.42,
+      "end": 1388.38,
+      "text": "Right after this is only got immediately push out to the end of of the year, okay?"
+    },
+    {
+      "start": 1388.86,
+      "end": 1394.06,
+      "text": "So it's precisely the anticipation that the central bank will have to do something and so I thought it was"
+    },
+    {
+      "start": 1394.94,
+      "end": 1396.94,
+      "text": "very interesting for that point"
+    },
+    {
+      "start": 1399.23,
+      "end": 1400.83,
+      "text": "Recessions well"
+    },
+    {
+      "start": 1400.83,
+      "end": 1402.83,
+      "text": "Look and these are all very good news"
+    },
+    {
+      "start": 1403.79,
+      "end": 1404.83,
+      "text": "But"
+    },
+    {
+      "start": 1404.83,
+      "end": 1407.71,
+      "text": "Everyone knows that the Fed needs to cool off the economy"
+    },
+    {
+      "start": 1408.51,
+      "end": 1411.07,
+      "text": "So despite the fact that we're getting good news now"
+    },
+    {
+      "start": 1412.11,
+      "end": 1417.63,
+      "text": "A people expect the majority of people expect a recession in the US for this year"
+    },
+    {
+      "start": 1418.19,
+      "end": 1425.55,
+      "text": "I'm not gonna explain this bar graphic here, but these are forecastes. These are professional forecastes and and more than half of them"
+    },
+    {
+      "start": 1427.07,
+      "end": 1433.31,
+      "text": "So the median of them thinks that it's a 65% probability that there is a recession in the US this year"
+    },
+    {
+      "start": 1435.44,
+      "end": 1441.36,
+      "text": "I'm a leader well, we're gonna talk a lot about this and probably we're gonna be getting news about this while we're taking the course"
+    },
+    {
+      "start": 1441.36,
+      "end": 1443.76,
+      "text": "So this is gonna be a sort of picture that we're gonna discuss"
+    },
+    {
+      "start": 1444.48,
+      "end": 1445.76,
+      "text": "Extensively"
+    },
+    {
+      "start": 1446.72,
+      "end": 1450.72,
+      "text": "And the reason for that recession is nothing else than the reason"
+    },
+    {
+      "start": 1451.2,
+      "end": 1455.36,
+      "text": "You ask it is forecasted. Why do you think we may have a recession? Well because the Fed"
+    },
+    {
+      "start": 1456.16,
+      "end": 1461.2,
+      "text": "Is trying to fight inflation is gonna keep hiking interest rate and at some point it may break something"
+    },
+    {
+      "start": 1462.08,
+      "end": 1467.6,
+      "text": "Okay, and and and that's that's the reason but we're gonna all these things you are gonna be able to understand"
+    },
+    {
+      "start": 1468.16,
+      "end": 1470.16,
+      "text": "Very clearly hope through most"
+    },
+    {
+      "start": 1471.04,
+      "end": 1473.04,
+      "text": "The last thing I want to say before"
+    },
+    {
+      "start": 1473.6,
+      "end": 1474.64,
+      "text": "Uh"
+    },
+    {
+      "start": 1474.64,
+      "end": 1476.64,
+      "text": "Telling you a little bit the rules of the game"
+    },
+    {
+      "start": 1477.36,
+      "end": 1484.16,
+      "text": "Is that I said before that the story I told you about the US is more or less what it's happened all around, you know, I was in Chile"
+    },
+    {
+      "start": 1485.04,
+      "end": 1486.24,
+      "text": "uh"
+    },
+    {
+      "start": 1486.24,
+      "end": 1491.12,
+      "text": "A month ago I'm Chilean and they have the same story they start hiking interest rate a little earlier"
+    },
+    {
+      "start": 1491.36,
+      "end": 1495.2,
+      "text": "Because they have more inflation than the US, but they're going through the same site"
+    },
+    {
+      "start": 1495.92,
+      "end": 1497.92,
+      "text": "uh"
+    },
+    {
+      "start": 1498.0,
+      "end": 1502.56,
+      "text": "There's one big economy the second largest economy in the world that has not been part of this"
+    },
+    {
+      "start": 1503.2,
+      "end": 1505.2,
+      "text": "Which is China"
+    },
+    {
+      "start": 1505.28,
+      "end": 1510.56,
+      "text": "China was very aggressive in the COVID uh policy, you know, so zero COVID policy"
+    },
+    {
+      "start": 1511.04,
+      "end": 1513.68,
+      "text": "So they really slow down the economy that's a consequence"
+    },
+    {
+      "start": 1513.68,
+      "end": 1516.8,
+      "text": "They didn't want to do that, but as a result of a very strict COVID policy"
+    },
+    {
+      "start": 1517.28,
+      "end": 1520.72,
+      "text": "They essentially shut down big parts of the economy for a long time"
+    },
+    {
+      "start": 1521.36,
+      "end": 1523.36,
+      "text": "That by the way had big"
+    },
+    {
+      "start": 1523.36,
+      "end": 1528.32,
+      "text": "Impact in the rest of the world through the network of production the chains of production and stuff like that"
+    },
+    {
+      "start": 1528.64,
+      "end": 1531.92,
+      "text": "That was inflationary in itself that part is dissipating"
+    },
+    {
+      "start": 1532.56,
+      "end": 1538.24,
+      "text": "But but for the their own economy for the domestic economy that really slowed down China"
+    },
+    {
+      "start": 1538.64,
+      "end": 1543.44,
+      "text": "An economy that you know grew typically at five and a half to six percent a lot higher"
+    },
+    {
+      "start": 1544.0,
+      "end": 1546.64,
+      "text": "15 years ago, but we want to try to understand why later on"
+    },
+    {
+      "start": 1547.36,
+      "end": 1550.56,
+      "text": "But last year, I don't know it was three percent or or left"
+    },
+    {
+      "start": 1551.36,
+      "end": 1554.16,
+      "text": "Numbers in China are very difficult to"
+    },
+    {
+      "start": 1555.84,
+      "end": 1559.44,
+      "text": "To figure out they are not equally transparent to other numbers"
+    },
+    {
+      "start": 1560.32,
+      "end": 1563.52,
+      "text": "But but in any event, but it's very clear that China slowed down a lot"
+    },
+    {
+      "start": 1564.56,
+      "end": 1566.56,
+      "text": "And that policy recently changed"
+    },
+    {
+      "start": 1566.88,
+      "end": 1568.56,
+      "text": "Okay, the zero-covid"
+    },
+    {
+      "start": 1568.56,
+      "end": 1570.08,
+      "text": "policy change"
+    },
+    {
+      "start": 1570.08,
+      "end": 1574.0,
+      "text": "And so this great expectation that now there's going to be a big boom in China"
+    },
+    {
+      "start": 1574.08,
+      "end": 1578.96,
+      "text": "Because they're lagging behind I mean in in the US when COVID began to dissipate"
+    },
+    {
+      "start": 1578.96,
+      "end": 1584.32,
+      "text": "We've got a huge boost to growth and that's part of the reason we've got all this inflation is because we had lots of growth"
+    },
+    {
+      "start": 1585.04,
+      "end": 1587.44,
+      "text": "Coming out of the recession that will happen in COVID"
+    },
+    {
+      "start": 1587.92,
+      "end": 1590.08,
+      "text": "And the more or less the same is expected in China"
+    },
+    {
+      "start": 1590.64,
+      "end": 1595.52,
+      "text": "And one of the big reasons behind those big bounce backs is well people are desperate"
+    },
+    {
+      "start": 1595.52,
+      "end": 1599.2,
+      "text": "They want to spend on something they want to go to restaurants and cinemas and stuff like that"
+    },
+    {
+      "start": 1599.84,
+      "end": 1603.84,
+      "text": "And the other one is they have the means to do it because they couldn't spend on anything for a while"
+    },
+    {
+      "start": 1604.16,
+      "end": 1606.16,
+      "text": "No, and so they can travel and"
+    },
+    {
+      "start": 1606.96,
+      "end": 1614.08,
+      "text": "And so so people expect and this is a may very large economy that suddenly sort of wakes up"
+    },
+    {
+      "start": 1615.04,
+      "end": 1619.6,
+      "text": "No, that's a big thing for China, but it's also a big thing for the world"
+    },
+    {
+      "start": 1620.16,
+      "end": 1623.92,
+      "text": "You know what what happens in China doesn't stay in China. It's a big giant"
+    },
+    {
+      "start": 1624.0,
+      "end": 1627.12,
+      "text": "So it moves and for some countries is very very important"
+    },
+    {
+      "start": 1627.44,
+      "end": 1633.92,
+      "text": "This picture here shows you what is the impact on different regions of the world on the growth rate and different regions of the world"
+    },
+    {
+      "start": 1634.48,
+      "end": 1638.24,
+      "text": "Of an increase in by one percent in the rate of growth of China"
+    },
+    {
+      "start": 1639.36,
+      "end": 1641.36,
+      "text": "one of the most"
+    },
+    {
+      "start": 1642.08,
+      "end": 1644.72,
+      "text": "Obviously all the neighbors are benefit a lot"
+    },
+    {
+      "start": 1645.12,
+      "end": 1647.12,
+      "text": "But Latin America benefits even more"
+    },
+    {
+      "start": 1647.76,
+      "end": 1652.56,
+      "text": "Why is that well because Latin America produces lots of commodities and China"
+    },
+    {
+      "start": 1652.8,
+      "end": 1655.84,
+      "text": "Consume lots of commodity when it's building and and stuff like that"
+    },
+    {
+      "start": 1656.24,
+      "end": 1658.88,
+      "text": "And so that's reason big impact on Latin America. So this is a"
+    },
+    {
+      "start": 1660.0,
+      "end": 1663.92,
+      "text": "Piece of good news for the world in the sense that activity will go up"
+    },
+    {
+      "start": 1664.8,
+      "end": 1666.32,
+      "text": "but"
+    },
+    {
+      "start": 1666.56,
+      "end": 1668.16,
+      "text": "It's good news and on average"
+    },
+    {
+      "start": 1669.12,
+      "end": 1671.36,
+      "text": "But it may be too much of a good thing as well"
+    },
+    {
+      "start": 1672.0,
+      "end": 1676.96,
+      "text": "Why because many economies are going through what we described before they're trying to bring down inflation"
+    },
+    {
+      "start": 1676.96,
+      "end": 1683.2,
+      "text": "They don't want more demand they want less for now because we're going to understand the connection later on how demand connects to"
+    },
+    {
+      "start": 1683.6,
+      "end": 1688.8,
+      "text": "Inflation but but you want less and now you're going to get this in this impulse from China"
+    },
+    {
+      "start": 1689.36,
+      "end": 1693.6,
+      "text": "Which it's going to fuel more inflation. It's okay for China because they don't have an inflation problem"
+    },
+    {
+      "start": 1694.08,
+      "end": 1696.72,
+      "text": "But it may be a problem for many of the countries that are trying to"
+    },
+    {
+      "start": 1697.68,
+      "end": 1699.68,
+      "text": "And do"
+    },
+    {
+      "start": 1699.76,
+      "end": 1701.44,
+      "text": "the inflationary"
+    },
+    {
+      "start": 1701.44,
+      "end": 1704.96,
+      "text": "Consequences of the previous expansion the expansion that followed covid"
+    },
+    {
+      "start": 1706.0,
+      "end": 1708.8,
+      "text": "Okay, anyways, but this is the kind of things we're going to be talking about"
+    },
+    {
+      "start": 1709.84,
+      "end": 1714.08,
+      "text": "The I said the course is not going to be muddy, but it's going to be all about moles"
+    },
+    {
+      "start": 1714.56,
+      "end": 1716.72,
+      "text": "The next lecture is the most boring lecture of the course"
+    },
+    {
+      "start": 1717.28,
+      "end": 1721.12,
+      "text": "I tell you not once because it's definitions. I need to go through definition at least I get bored"
+    },
+    {
+      "start": 1721.84,
+      "end": 1726.4,
+      "text": "But but the rest there's always a little more but simple moles, okay?"
+    },
+    {
+      "start": 1726.56,
+      "end": 1730.56,
+      "text": "But the moles are going to try to explain the kind of things I"
+    },
+    {
+      "start": 1730.8,
+      "end": 1733.92,
+      "text": "Discuss today. So that's what this course is about is is is"
+    },
+    {
+      "start": 1734.72,
+      "end": 1740.0,
+      "text": "Is ideally if we're successful you're going to be able to read something like the war economic outlook"
+    },
+    {
+      "start": 1740.4,
+      "end": 1742.4,
+      "text": "Which will have lots of pictures like this"
+    },
+    {
+      "start": 1743.04,
+      "end": 1749.44,
+      "text": "And you're going to be able to write a little equation very simple on the side to try to understand what is going on there and to catch the mistakes as well"
+    },
+    {
+      "start": 1750.16,
+      "end": 1754.72,
+      "text": "Okay, the wheel has less mistakes than the world's general, but but you will catch mistakes"
+    },
+    {
+      "start": 1754.72,
+      "end": 1757.2,
+      "text": "You'll see you'll be proud"
+    }
+  ]
+}
