@@ -1,0 +1,102 @@
+{
+  "clip_id": "trees_1300s",
+  "lecture_id": "trees",
+  "model": "base",
+  "start": 1300,
+  "duration": 120,
+  "seconds_to_transcribe": 14.59,
+  "speed_x_realtime": 8.22,
+  "text": "And, the other thing that you have to keep in mind is that in such a tree the number of leaves is very large, it is roughly half the total number of nodes, so it is a very leafy kind of a tree. Now, what is a binary tree, so that was a complete binary tree, but a binary tree we said is any tree in which every node has at most two children, so what you can do is you can take a complete binary tree or to get any binary tree, you can start with a suitable, suitably large complete binary tree and just cut it off. So, for instance here if I were to cut off this piece and this piece, then I would get such a binary tree and I can always do it no matter what tree I wanted, if I had any if there was if you said take this binary tree of height 3, then I would start with this complete binary tree of height 3 and just cut off some pieces to get this, I can always do that and this picture is a proof. So, everyone with me, so let us use this fact that you can obtain any binary tree by just pruning of a complete binary tree, take a complete binary tree, cut off some pieces, cut off some branches and you will get a binary tree. So, if I have a binary tree of height h, then in a complete binary tree at level i, they were at most, they were exactly 2 to the i. So, in a binary tree at level i, there will be at most 2 to the i nodes, they cannot be more than 2 to the i nodes because the binary tree was obtained from a complete binary tree by pruning. This is an important fact, at most 2 to the i nodes at level i.",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 4.78,
+      "text": "And, the other thing that you have to keep in mind is that in such a tree the number"
+    },
+    {
+      "start": 4.78,
+      "end": 12.14,
+      "text": "of leaves is very large, it is roughly half the total number of nodes, so it is a very"
+    },
+    {
+      "start": 12.14,
+      "end": 13.94,
+      "text": "leafy kind of a tree."
+    },
+    {
+      "start": 13.94,
+      "end": 22.75,
+      "text": "Now, what is a binary tree, so that was a complete binary tree, but a binary tree we said is"
+    },
+    {
+      "start": 22.75,
+      "end": 28.27,
+      "text": "any tree in which every node has at most two children, so what you can do is you can take"
+    },
+    {
+      "start": 28.27,
+      "end": 34.27,
+      "text": "a complete binary tree or to get any binary tree, you can start with a suitable, suitably"
+    },
+    {
+      "start": 34.35,
+      "end": 41.27,
+      "text": "large complete binary tree and just cut it off. So, for instance here if I were to cut off"
+    },
+    {
+      "start": 42.51,
+      "end": 51.17,
+      "text": "this piece and this piece, then I would get such a binary tree and I can always do it"
+    },
+    {
+      "start": 51.17,
+      "end": 58.17,
+      "text": "no matter what tree I wanted, if I had any if there was if you said take this binary tree"
+    },
+    {
+      "start": 58.69,
+      "end": 65.01,
+      "text": "of height 3, then I would start with this complete binary tree of height 3 and just cut off"
+    },
+    {
+      "start": 65.09,
+      "end": 74.12,
+      "text": "some pieces to get this, I can always do that and this picture is a proof. So, everyone"
+    },
+    {
+      "start": 77.64,
+      "end": 85.58,
+      "text": "with me, so let us use this fact that you can obtain any binary tree by just pruning of"
+    },
+    {
+      "start": 85.58,
+      "end": 90.58,
+      "text": "a complete binary tree, take a complete binary tree, cut off some pieces, cut off some branches"
+    },
+    {
+      "start": 90.58,
+      "end": 98.76,
+      "text": "and you will get a binary tree. So, if I have a binary tree of height h, then in a complete"
+    },
+    {
+      "start": 98.76,
+      "end": 105.76,
+      "text": "binary tree at level i, they were at most, they were exactly 2 to the i. So, in a binary"
+    },
+    {
+      "start": 106.76,
+      "end": 111.0,
+      "text": "tree at level i, there will be at most 2 to the i nodes, they cannot be more than 2 to the"
+    },
+    {
+      "start": 111.0,
+      "end": 116.0,
+      "text": "i nodes because the binary tree was obtained from a complete binary tree by pruning. This"
+    },
+    {
+      "start": 116.0,
+      "end": 121.0,
+      "text": "is an important fact, at most 2 to the i nodes at level i."
+    }
+  ]
+}
