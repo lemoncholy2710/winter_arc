@@ -1,4 +1,37 @@
 import streamlit as st
 
+from search import build_index, load_segments, mmss, search
+
+
+@st.cache_resource
+def get_index():
+    rows = load_segments()
+    return rows, build_index(rows)
+
+
 st.title("Lecture Navigator")
-st.video("https://www.youtube.com/watch?v=tORLeHHtazM", start_time=90)
+
+rows, index = get_index()
+
+if "now_playing" not in st.session_state:
+    st.session_state.now_playing = None
+
+query = st.text_input("Search the lectures", placeholder="e.g. binary tree")
+
+player = st.container()
+
+if query:
+    results = search(query, rows, index, k=10)
+    if not results:
+        st.info("No matches.")
+    for n, (score, (lecture_id, title, url, start, text)) in enumerate(results):
+        st.markdown(f"**{title}** · {mmss(start)}")
+        st.write(text)
+        if st.button(f"Play from {mmss(start)}", key=f"play-{n}"):
+            st.session_state.now_playing = (title, url, int(start))
+
+with player:
+    if st.session_state.now_playing:
+        title, url, start = st.session_state.now_playing
+        st.caption(f"{title} from {mmss(start)}")
+        st.video(url, start_time=start)
