@@ -1,0 +1,102 @@
+{
+  "clip_id": "gcd_600s",
+  "lecture_id": "gcd",
+  "model": "base",
+  "start": 600,
+  "duration": 120,
+  "seconds_to_transcribe": 16.25,
+  "speed_x_realtime": 7.39,
+  "text": "possibilities as factors we don't have to look at any number bigger than m because it cannot go into m even so all we need to do to compute the factors of m is to test every number in the range 1 to m and if it divides m without a remainder then we add it to the list of factors so we start with an empty list of factors and we consider in turn 1, 2, 3, 4 up to m and for each such number we check whether if we divide m by this number we get a remainder of 0 we get a remainder of 0 we add it to the list so let us look at a concrete example let us try to compute the gct of 14 and 63 so the first step in our algorithm says to compute the factors of 14 so by our observation above the factors of 14 must lie between 1 and 14 nothing bigger than 14 can be a factor so we start by listing out all the possible factors between 1 and 14 and testing them right so we know of course that one will always divide in this case 2 divides 14 because 14 divided 2 is 7 with no remainder now 3 does not divide 4 does not divide 5 does not divide 6 does not divide but 7 does because if we divide 14 by 7 we get a remainder of 0 then again 8 does not divide 9 does not divide and so on and finally we find that the only other factor left is 14 itself right so for every number m 1 and m will be factors and then there may be factors in between so having done this we have now identified the factors of 14 and these factors are precisely 1 2 7 and 14 so the next step in computing the gct of 14 and 63 is to compute the factors of 63 so in the same way we write on all the numbers from 1 to 63 and we check which ones divide so again we will find that 1 divides here 2 does not divide because 63 is not even 3 does divide then we will find a bunch of",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.32,
+      "text": "possibilities as factors we don't have to look at any number bigger than m because it cannot go into"
+    },
+    {
+      "start": 4.32,
+      "end": 12.0,
+      "text": "m even so all we need to do to compute the factors of m is to test every number in the range 1 to m"
+    },
+    {
+      "start": 12.8,
+      "end": 18.08,
+      "text": "and if it divides m without a remainder then we add it to the list of factors so we start with an"
+    },
+    {
+      "start": 18.08,
+      "end": 24.64,
+      "text": "empty list of factors and we consider in turn 1, 2, 3, 4 up to m and for each such number we check"
+    },
+    {
+      "start": 24.64,
+      "end": 30.16,
+      "text": "whether if we divide m by this number we get a remainder of 0 we get a remainder of 0 we add it to the"
+    },
+    {
+      "start": 30.16,
+      "end": 39.6,
+      "text": "list so let us look at a concrete example let us try to compute the gct of 14 and 63 so the first step in"
+    },
+    {
+      "start": 39.6,
+      "end": 46.64,
+      "text": "our algorithm says to compute the factors of 14 so by our observation above the factors of 14"
+    },
+    {
+      "start": 46.64,
+      "end": 51.68,
+      "text": "must lie between 1 and 14 nothing bigger than 14 can be a factor so we start by listing out all the"
+    },
+    {
+      "start": 51.68,
+      "end": 57.28,
+      "text": "possible factors between 1 and 14 and testing them right so we know of course that one will always"
+    },
+    {
+      "start": 57.28,
+      "end": 64.4,
+      "text": "divide in this case 2 divides 14 because 14 divided 2 is 7 with no remainder now 3 does not divide"
+    },
+    {
+      "start": 65.28,
+      "end": 72.88,
+      "text": "4 does not divide 5 does not divide 6 does not divide but 7 does because if we divide 14 by 7"
+    },
+    {
+      "start": 73.76,
+      "end": 81.44,
+      "text": "we get a remainder of 0 then again 8 does not divide 9 does not divide and so on and finally we find"
+    },
+    {
+      "start": 81.44,
+      "end": 86.88,
+      "text": "that the only other factor left is 14 itself right so for every number m 1 and m will be factors"
+    },
+    {
+      "start": 86.88,
+      "end": 93.28,
+      "text": "and then there may be factors in between so having done this we have now identified the factors of 14"
+    },
+    {
+      "start": 93.28,
+      "end": 104.1,
+      "text": "and these factors are precisely 1 2 7 and 14 so the next step in computing the gct of 14 and 63 is to"
+    },
+    {
+      "start": 104.1,
+      "end": 110.18,
+      "text": "compute the factors of 63 so in the same way we write on all the numbers from 1 to 63 and we check"
+    },
+    {
+      "start": 110.18,
+      "end": 116.18,
+      "text": "which ones divide so again we will find that 1 divides here 2 does not divide because 63 is not even"
+    },
+    {
+      "start": 116.18,
+      "end": 119.7,
+      "text": "3 does divide then we will find a bunch of"
+    }
+  ]
+}
