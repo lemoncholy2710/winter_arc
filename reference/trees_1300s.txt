@@ -1,0 +1,18 @@
+Right? And the other thing that you have to keep in mind is that in such a tree the
+number of leaves is very large. It is roughly half the total number of nodes. Yeah, so it is a very
+leafy kind of a tree. Okay, now what's a binary tree? So that was a complete binary tree, right, but
+a binary tree we said is any tree in which every node has at most 2 children. So what you
+can do is you can take a complete binary tree or to get any binary tree, you can start
+with a suitable, suitably large complete binary tree and just cut it off. Right? So for
+instance here if I were to cut off this piece and this piece, then I would get such a binary
+tree. Right, and I can always do it, no matter what tree I wanted, right? If I had any,
+if there was, if you said take this binary tree of height 3, then I would start with this
+complete binary tree of height 3 and just cut off some pieces to get this. I can always
+do that. Right? And this picture is a proof. So everyone with me? So let's use this fact
+that you can obtain any binary tree by just pruning of a complete binary tree. Take a complete
+binary tree, cut off some pieces, cut off some branches and you will get a binary tree.
+So if I have a binary tree of height h, then in a complete binary tree at level i, they
+were at most, they were exactly 2 to the i. So in a binary tree at level i, there will be
+at most 2 to the i nodes, there cannot be more than 2 to the i nodes because the binary tree
+was obtained from a complete binary tree by pruning. This is an important fact, at most 2 to the
+i nodes at level i.

@@ -1,0 +1,17 @@
+different possibilities as factors, we don't have to look at any number bigger than m because it cannot go into m evenly.
+So all we need to do to compute the factors of m is to test every number in the range 1 to m.
+And if it divides m without a remainder, then we add it to the list of factors. So we start with an empty list of factors and we consider in turn 1, 2, 3, 4 up to m.
+And for each such number, we check whether if we divide m by this number, we get a remainder of 0. We get a remainder of 0, we add it to the list.
+So let us look at a concrete example. Let us try to compute the GCD of 14 and 63.
+So the first step in our algorithm says to compute the factors of 14.
+So by our observation above, the factors of 14 must lie between 1 and 14. Nothing bigger than 14 can be a factor.
+So we start by listing out all the possible factors between 1 and 14 and testing them.
+Right? So we know of course that 1 will always divide. In this case, 2 divides 14 because 14 divided by 2 is 7 with no remainder.
+Now 3 does not divide. 4 does not divide. 5 does not divide. 6 does not divide.
+But 7 does because if we divide 14 by 7, we get a remainder of 0. Then again 8 does not divide. 9 does not divide and so on.
+And finally, we find that the only other factor left is 14 itself. Right? So for every number m, 1 and m will be factors and then there may be factors in between.
+So having done this, we have now identified the factors of 14 and these factors are precisely 1, 2, 7 and 14.
+So the next step in computing the GCD of 14 and 63 is to compute the factors of 63.
+So in the same way, we write down all the numbers from 1 to 63 and we check which ones divide.
+So again, we will find that 1 divides. Here 2 does not divide because 63 is not even. 3 does divide.
+Then we will find a bunch of numbers here which don't
