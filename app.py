@@ -1,4 +1,5 @@
 import streamlit as st
+import streamlit.components.v1 as components
 
 from search import build_index, load_segments, mmss, search
 
@@ -7,6 +8,15 @@ from search import build_index, load_segments, mmss, search
 def get_index():
     rows = load_segments()
     return rows, build_index(rows)
+
+
+def embed_src(url, start):
+    """Turn a YouTube link into an embed address that starts at the given second."""
+    if "v=" in url:
+        video_id = url.split("v=")[1].split("&")[0]
+    else:
+        video_id = url.split("?")[0].rstrip("/").split("/")[-1]
+    return f"https://www.youtube.com/embed/{video_id}?start={start}&autoplay=1&rel=0"
 
 
 st.title("Lecture Navigator")
@@ -34,4 +44,9 @@ with player:
     if st.session_state.now_playing:
         title, url, start = st.session_state.now_playing
         st.caption(f"{title} from {mmss(start)}")
-        st.video(url, start_time=start)
+        components.html(
+            f'<iframe width="100%" height="400" src="{embed_src(url, start)}" '
+            'title="Lecture video" frameborder="0" '
+            'allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>',
+            height=410,
+        )
