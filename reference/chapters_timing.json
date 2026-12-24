@@ -1,0 +1,14 @@
+{
+  "lecture_id": "timing",
+  "chapters": [
+    {"start": 0, "title": "Intro: switching to efficiency"},
+    {"start": 63, "title": "Correctness vs efficiency, time/space trade-off"},
+    {"start": 340, "title": "Measuring time with the time module"},
+    {"start": 421, "title": "The three example functions"},
+    {"start": 600, "title": "Time wrapper and results"},
+    {"start": 901, "title": "Problems with timing"},
+    {"start": 1081, "title": "Counting operations"},
+    {"start": 1620, "title": "Order of growth, ignoring constants"},
+    {"start": 1894, "title": "Wrap-up and next lecture"}
+  ]
+}
