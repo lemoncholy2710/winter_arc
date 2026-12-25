@@ -1,0 +1,149 @@
+clip_id,model,error_type,reference_words,whisper_words
+trees_1300s,tiny,delete,right,
+trees_1300s,tiny,delete,yeah,
+trees_1300s,tiny,substitute,okay now whats,now what is
+trees_1300s,tiny,delete,right,
+trees_1300s,tiny,insert,,a
+trees_1300s,tiny,substitute,any,need
+trees_1300s,tiny,substitute,a,this
+trees_1300s,tiny,delete,right,
+trees_1300s,tiny,delete,right,
+trees_1300s,tiny,delete,right,
+trees_1300s,tiny,insert,,thing
+trees_1300s,tiny,delete,right,
+trees_1300s,tiny,substitute,with me so lets,agree so let us
+trees_1300s,tiny,substitute,of,off
+trees_1300s,tiny,delete,pieces cut off some,
+trees_1300s,tiny,substitute,they,there
+trees_1300s,tiny,substitute,they,there
+trees_1300s,tiny,delete,2,
+trees_1300s,tiny,substitute,i,height
+trees_1300s,tiny,substitute,i,height
+trees_1300s,tiny,delete,nodes,
+trees_1300s,tiny,substitute,i,height
+trees_1300s,tiny,delete,nodes,
+trees_1300s,tiny,substitute,i,height
+trees_1300s,tiny,delete,nodes,
+timing_600s,tiny,substitute,i,and
+timing_600s,tiny,insert,,want
+timing_600s,tiny,substitute,wanna,to
+timing_600s,tiny,substitute,l_n,ln
+timing_600s,tiny,insert,,my
+timing_600s,tiny,substitute,mysum,sum
+timing_600s,tiny,delete,grab,
+timing_600s,tiny,substitute,1000 10000 and so on,1 10 1 10 1
+timing_600s,tiny,delete,okay,
+timing_600s,tiny,delete,you know,
+timing_600s,tiny,delete,how,
+timing_600s,tiny,substitute,you,tend
+timing_600s,tiny,delete,know 10,
+timing_600s,tiny,delete,its,
+timing_600s,tiny,substitute,okay,ok
+timing_600s,tiny,insert,,my
+timing_600s,tiny,substitute,mysum,sum
+timing_600s,tiny,insert,,my
+timing_600s,tiny,substitute,mysum,sum
+timing_600s,tiny,substitute,we,with
+timing_600s,tiny,delete,actually had to wait,
+gcd_600s,tiny,delete,different,
+gcd_600s,tiny,substitute,bigger than,because an
+gcd_600s,tiny,substitute,m evenly,an evening
+gcd_600s,tiny,substitute,in,return
+gcd_600s,tiny,delete,turn,
+gcd_600s,tiny,delete,get a remainder of 0 we,
+gcd_600s,tiny,substitute,gcd,gct
+gcd_600s,tiny,substitute,14,40
+gcd_600s,tiny,delete,right,
+gcd_600s,tiny,substitute,by,to
+gcd_600s,tiny,delete,2 is,
+gcd_600s,tiny,substitute,factor,factors
+gcd_600s,tiny,delete,right,
+gcd_600s,tiny,substitute,gcd,gct
+gcd_600s,tiny,substitute,down,on
+gcd_600s,tiny,substitute,we,well
+gcd_600s,tiny,delete,will,
+gcd_600s,tiny,substitute,we,well
+gcd_600s,tiny,delete,will,
+gcd_600s,tiny,delete,numbers here which dont,
+trees_1300s,base,delete,right,
+trees_1300s,base,delete,yeah,
+trees_1300s,base,substitute,okay now whats,now what is
+trees_1300s,base,delete,right,
+trees_1300s,base,delete,right,
+trees_1300s,base,delete,right,
+trees_1300s,base,delete,right,
+trees_1300s,base,delete,right,
+trees_1300s,base,insert,,let
+trees_1300s,base,substitute,lets,us
+trees_1300s,base,substitute,there,they
+timing_600s,base,delete,i,
+timing_600s,base,insert,,want
+timing_600s,base,substitute,wanna,to
+timing_600s,base,delete,the name,
+timing_600s,base,substitute,l_n,ln
+timing_600s,base,insert,,my
+timing_600s,base,substitute,mysum,sum
+timing_600s,base,delete,grab,
+timing_600s,base,delete,and,
+timing_600s,base,delete,okay,
+timing_600s,base,delete,you know,
+timing_600s,base,delete,how,
+timing_600s,base,delete,you know,
+timing_600s,base,delete,its,
+timing_600s,base,substitute,okay,ok
+timing_600s,base,insert,,my
+timing_600s,base,substitute,mysum,sum
+timing_600s,base,insert,,my
+timing_600s,base,substitute,mysum,sum
+timing_600s,base,delete,we actually had to wait,
+gcd_600s,base,delete,different,
+gcd_600s,base,substitute,evenly,even
+gcd_600s,base,substitute,gcd,gct
+gcd_600s,base,delete,by,
+gcd_600s,base,substitute,gcd,gct
+gcd_600s,base,substitute,down,on
+gcd_600s,base,delete,numbers here which dont,
+trees_1300s,small,delete,right and,
+trees_1300s,small,delete,yeah,
+trees_1300s,small,substitute,okay now whats,now what is
+trees_1300s,small,delete,right,
+trees_1300s,small,delete,suitable,
+trees_1300s,small,delete,right,
+trees_1300s,small,delete,right,
+trees_1300s,small,delete,right,
+trees_1300s,small,delete,right,
+trees_1300s,small,delete,so,
+trees_1300s,small,insert,,let
+trees_1300s,small,substitute,lets,us
+trees_1300s,small,substitute,of,off
+trees_1300s,small,delete,at most they were,
+trees_1300s,small,insert,,nodes
+trees_1300s,small,substitute,there,they
+timing_600s,small,delete,i,
+timing_600s,small,insert,,want
+timing_600s,small,substitute,wanna,to
+timing_600s,small,substitute,l_n,ln
+timing_600s,small,delete,a,
+timing_600s,small,insert,,my
+timing_600s,small,substitute,mysum,sum
+timing_600s,small,delete,grab,
+timing_600s,small,delete,and,
+timing_600s,small,delete,okay,
+timing_600s,small,delete,you know,
+timing_600s,small,delete,how,
+timing_600s,small,delete,you know,
+timing_600s,small,substitute,okay,ok
+timing_600s,small,insert,,my
+timing_600s,small,substitute,mysum,sum
+timing_600s,small,insert,,my
+timing_600s,small,substitute,mysum,sum
+timing_600s,small,delete,right,
+timing_600s,small,delete,we actually had to wait,
+gcd_600s,small,insert,,do
+gcd_600s,small,substitute,dont,not
+gcd_600s,small,substitute,evenly,even
+gcd_600s,small,substitute,gcd,gct
+gcd_600s,small,delete,right,
+gcd_600s,small,delete,right,
+gcd_600s,small,substitute,gcd,gct
+gcd_600s,small,delete,numbers here which dont,
