@@ -1,0 +1,15 @@
+{
+  "lecture_id": "intro-python-gcd",
+  "chapters": [
+    {"start": 0, "title": "Course introduction"},
+    {"start": 34, "title": "What is an algorithm?"},
+    {"start": 217, "title": "Computation beyond arithmetic"},
+    {"start": 333, "title": "Greatest common divisor (GCD)"},
+    {"start": 483, "title": "Turning the GCD definition into an algorithm"},
+    {"start": 631, "title": "Worked example: GCD of 14 and 63"},
+    {"start": 874, "title": "Refining the algorithm with lists"},
+    {"start": 1025, "title": "Writing the GCD program in Python"},
+    {"start": 1325, "title": "Names, values and assignment"},
+    {"start": 1562, "title": "Repetition and conclusion"}
+  ]
+}
