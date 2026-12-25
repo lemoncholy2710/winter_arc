@@ -1,0 +1,247 @@
+{
+  "lecture_id": "gcd",
+  "title": "NPTEL - Lecture 1: Algorithms and Programming - Simple GCD",
+  "url": "https://youtu.be/9MmC_uGjBsM",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "window_seconds": 45.0,
+  "windows": [
+    {
+      "window_id": 0,
+      "start": 0.88,
+      "end": 48.65,
+      "n_segments": 6,
+      "text": "Welcome to the first lecture on the course on programming data structures and algorithms in Python. Let's start with the basic definition of what we mean by an algorithm and what programming is. As most of you probably know, an algorithm is a description of how to systematically perform some task. So an algorithm consists of a sequence of steps which we can think of as a recipe in order to achieve something. So the word recipe of course comes from cooking where we have a list of ingredients and then a sequence of steps to prepare a dish. So in the same way an algorithm is a way to prepare something or to achieve a given task."
+    },
+    {
+      "window_id": 1,
+      "start": 48.65,
+      "end": 93.94,
+      "n_segments": 4,
+      "text": "So in the context of our thing a recipe will what we call a program and we write down a program using a programming language. So the goal of a programming language is to be able to describe the sequence of steps that are required and to also describe how we might pursue different sequences of steps if different things happen in between. So the notion of a step is something that can be performed by whatever is executing the algorithm. Now a program need not be executed by a machine although that will be the typical context of computer programming where we expect a computer to execute our steps."
+    },
+    {
+      "window_id": 2,
+      "start": 93.94,
+      "end": 141.94,
+      "n_segments": 7,
+      "text": "A program could also be executed by a person. For instance, supposing the task at hand is to prepare a haul for a function. So this will consist of different steps such as cleaning the room, preparing the stage, making sure the decorations are up, arranging the chairs and so on. This will be executed by a team of people. Now depending on the expertise and the experience of this group of people, you can describe this algorithm at different levels of detail. For instance, an instruction such as arrange the chairs would make sense if the people involved know exactly what is expected. On the other hand, if this is a new group of people who have never done this before, you might need to describe the step in more detail."
+    },
+    {
+      "window_id": 3,
+      "start": 141.94,
+      "end": 191.54,
+      "n_segments": 6,
+      "text": "For instance, you might want to say that arrange the chairs in eight rows and put 10 chairs in each row. So the notion of a step is subjective. It depends on what we expect of the person or the machine which is executing the algorithm. And in terms of that capability, we describe the algorithm itself. Our focus in this course is going to be on computer algorithms and typically these algorithms manipulate information. The most basic kind of algorithm that all of us are familiar with from high school is an algorithm that computes numerical functions. For instance, we could have an algorithm which takes two numbers x and y and computes x to the power y."
+    },
+    {
+      "window_id": 4,
+      "start": 191.54,
+      "end": 243.02,
+      "n_segments": 7,
+      "text": "So we have seen any number of such functions in school, for example, to compute square root of x. What we do in school is we have a complicated way to compute square root of x or we might have x divided by y where we do this long division and so on. So these are all algorithms which compute values given one or more numbers, they compute the output of this function. But all of us who have used computers know that many other things also fall within the realm of computation. Because if we use a spreadsheet to arrange information and then we want to sort a column. So this involves rearranging the items in the column in some order, either an ascending order or a descending order. So reorganizing information is also a computational task and we need to know how to do this algorithmically."
+    },
+    {
+      "window_id": 5,
+      "start": 243.02,
+      "end": 293.5,
+      "n_segments": 7,
+      "text": "We also see computations around us in our day-to-day lives. For instance, when we go to a travel booking site and we try to book a flight from one city to another city, it will offer to arrange the flights in terms of the minimum time or the minimum cost. So these are optimization problems. This involves also arranging information in a particular way and then computing some quantity that we desire. In this case, we want to know a that we can get from a to b and be among all the different ways we can get from a to b. We want the optimum one. And of course, there are very, very many more things that we see day-to-day which are executed by computer programs. We can play games, for instance, we can solve Sudoku or we can play chess against a program."
+    },
+    {
+      "window_id": 6,
+      "start": 293.5,
+      "end": 344.67,
+      "n_segments": 6,
+      "text": "When we use a word processor to type a document or even when we use our cell phones to type SMS messages, the computer suggests corrections in our spelling. So we will look at some of these things in this course, but the point is to note that a program in our context is anything that looks at information and manipulates it to a given requirement. So it's not only a question of taking a number in and putting a number out. It could involve rearranging things. It could involve computing more complicated things. It could involve organizing the information in a particular way so these computations become more practical and that is what we call a data structure. So to illustrate this, let us look at a function which most of us have seen and try to understand it algorithmically."
+    },
+    {
+      "window_id": 7,
+      "start": 344.67,
+      "end": 392.82,
+      "n_segments": 7,
+      "text": "So the property that I want to compute is the greatest common divisor of two positive integer M and M. So as we know, a divisor is a number that divides. So K is a divisor of M if I can divide M by K and get no remainder. So the greatest common divisor of M and M must be something which is a common divisor. So common means it must divide both and it must be the largest of these. So the largest K such that K divides M and K also divides M. For instance, if we look at the numbers 8 and 12, then we can see that 4 is a factor of 8, 4 is a divisor of 8, 4 is also a divisor of 12. Another divisor of 12 is 6, but 6 is not a divisor of 8."
+    },
+    {
+      "window_id": 8,
+      "start": 392.82,
+      "end": 440.46,
+      "n_segments": 7,
+      "text": "So if we go through the divisors of 8 and 12, it's easy to check that the largest number that divides both 8 and 12 is 4. So GCD of 8 and 12 is 4. What about 18 and 25? 25 is 5 by 5. So it has only one divisor other than 1 and 25, which is 5 and 5 is not a divisor of 18. But fortunately, one is a divisor of 18. So we can say that GCD of 18 and 25 is 1. There is no number bigger than 1 that divides both 18 and 25. Since one divides every number, as we saw in the case of 18 and 25, there will always be at least one common divisor among the two numbers. So the GCD will always be well defined. It will never be that we cannot find a common divisor."
+    },
+    {
+      "window_id": 9,
+      "start": 440.46,
+      "end": 493.34,
+      "n_segments": 6,
+      "text": "And because all the common divisors will be numbers, we can arrange them from smallest to largest and pick the largest one as the greatest common divisor. So given any pair of positive numbers, M and M, we can definitely compute the GCD of these two numbers. So how would one go about computing GCD of M and M? So this is where we come to the algorithmic bit. We want to describe a uniform way of systematically computing GCD of M and M for any M and N. So here is a very simple procedure. It's not the most efficient. We will see better ones as we go along. But if we just look at the definition of GCD, it says, look at all the factors of N, look at all the factors of N and find the largest one which is a factor of both."
+    },
+    {
+      "window_id": 10,
+      "start": 493.34,
+      "end": 540.34,
+      "n_segments": 5,
+      "text": "So the naive way to do this would be to first list out all the factors of the first number N, then list out all the factors of the second number N. And then among these two lists, report the largest number that appears in both lists. This is almost literally the definition of GCD. Now, question is, does this constitute an algorithm? Well, at a high level of detail, if we think of list out factors as a single step, what we want from an algorithm are two things. One is that the description of what to do must be written down in a finite way. In the sense that I should be able to write down the instructions regardless of the values of M and N in such a way that you can read it and comprehend it once and for all."
+    },
+    {
+      "window_id": 11,
+      "start": 540.34,
+      "end": 587.41,
+      "n_segments": 5,
+      "text": "And here it's very clear we have exactly three steps. So we have three steps that constitute the algorithm. So it's certainly presented in a finite way. The other requirement of an algorithm is that we must get the answer after a finite number of steps of this finite number of steps may be different for different values of M and N. You can imagine that if we have a very small number for N, there are not many factors. You have a very large number for N. You might have many factors. So the process of listing out the factors of M and N may take a long time. However, we want to be guaranteed that this process will always end. And then having done this, we will always be able to find the largest number that appears in both lists."
+    },
+    {
+      "window_id": 12,
+      "start": 587.41,
+      "end": 637.69,
+      "n_segments": 6,
+      "text": "So to argue that this process is well defined, all we need to realize is that the factors of M must be between one and M. In other words, we, although there are infinitely many different possibilities as factors, we don't have to look at any number bigger than M because it cannot go into M even. So all we need to do to compute the factors of M is to test every number in the range 1 to M. And if it divides M without a remainder, then we add it to the list of factors. So we start with an empty list of factors and we consider in turn 1, 2, 3, 4 up to M. And for each such number, we check whether if we divide M by this number, we get a remainder of 0. We get a remainder of 0. We added to the list. So let us look at a concrete example. Let us try to compute the GCT of 14 and 63."
+    },
+    {
+      "window_id": 13,
+      "start": 637.69,
+      "end": 689.69,
+      "n_segments": 7,
+      "text": "So the first step in our algorithm says to compute the factors of 14. So by our observation above, the factors of 14 must lie between 1 and 14. Nothing bigger than 14 can be a factor. So we start by listing out all the possible factors between 1 and 14 and testing them. So we know of course that 1 will always divide. In this case, 2 divides 14 because 14 divided 2 is 7 with no remainder. Now 3 does not divide. 4 does not divide. 5 does not divide. 6 does not divide. But 7 does because if we divide 14 by 7, we get a remainder of 0. Then again 8 does not divide. 9 does not divide and so on. And finally, we find that the only other factors left is 14 itself. So for every number M, 1 and M will be factors and then there may be factors in between."
+    },
+    {
+      "window_id": 14,
+      "start": 689.69,
+      "end": 735.7,
+      "n_segments": 6,
+      "text": "So having done this, we have now identified the factors of 14 and these factors are precisely 1, 2, 7 and 14. So the next step in computing the GCT of 14 and 63 is to compute the factors of 63. So in the same way, we write on all the numbers from 1 to 63 and we check which ones divide. So again, we will find that 1 divides. Here 2 does not divide because 63 is not even. 3 does divide. Then we will find a bunch of numbers here which do not divide and then we will find that 7 divides because 7 9 is 63. Then again 8 does not divide but 9 does. Then again, there are a large gap of numbers which do not divide and then 21 does divide because 21 3 is 63."
+    },
+    {
+      "window_id": 15,
+      "start": 735.7,
+      "end": 787.7,
+      "n_segments": 6,
+      "text": "And then finally, we find that the last factor that we have is 63. So if we go through this systematically from 1 to 63 crossing out each number which is not a factor, we end up with the list 1, 3, 7, 9, 21 and 63. Having computed the factors of the 2 numbers 14 and 63, the next step in our algorithm says that we must find the largest factor that appears in both lists. So how do we do this? How do we construct a list of common factors? Now there are more clever ways to do this but here is a very simple way. We just go through one of the lists, say the list of factors of 14 and for each item in the list, we check if it is a factor of 63. So we start with 1 and we say does 1 appear as a factor of 63. It does. So we add it to the list of common factors."
+    },
+    {
+      "window_id": 16,
+      "start": 787.7,
+      "end": 836.7,
+      "n_segments": 7,
+      "text": "Then we look at 2 and then we ask does it appear it does not appear so we skip it. Then we look at 3 and look at 7 rather and we find that 7 does appear so we add 7. Then finally we look at 14 and find that 14 does not appear so we skip it. So in this way we have systematically gone through 1, 2, 7 and 14 and concluded that of these only 1 and 7 appear in both lists. And now having done this we have a list of all the common factors. We computed them from smallest to biggest because we went through the factors of 14 in ascending order. So this list will also be in ascending order. So returning the largest factor just returns the right most factor in this list namely 7."
+    },
+    {
+      "window_id": 17,
+      "start": 836.7,
+      "end": 882.34,
+      "n_segments": 7,
+      "text": "So this is the output of our function. So we have computed the factors of 14. Computed the factors of 63 systematically checked for every factor of 14 whether it's also a factor of 63 and computed this list of common factors here. And then from this list we have extracted the largest one and this in fact is our GCT. So this is an example of how this algorithm would execute. So if you were to write it down in little more detail then we could say that we need to notice that we need to remember these lists and then come back to them. So we need to compute the factors of 14 keep it aside. We need to write it down somewhere. We need to compute the factors of 63 write it down somewhere and then compare these 2 lists."
+    },
+    {
+      "window_id": 18,
+      "start": 882.34,
+      "end": 930.34,
+      "n_segments": 6,
+      "text": "So in other words we need to assign some names to store these. So let us call fm for factors of n and fn for factors of n as the names of these lists. So what we do is that we run through the numbers 1 to m and for each i in this list 1 to m we check whether i divides n, whether m divided by i as remainder 0. And if so we added to the list factors of n or fm. Similarly for each j from 1 to n we check whether j divides n and if so we added to the list fm. Now we have 2 lists fm and fm which are the factors of n and the factors of n. Now we want to compute the list of common factors which we will call cf."
+    },
+    {
+      "window_id": 19,
+      "start": 930.34,
+      "end": 978.34,
+      "n_segments": 8,
+      "text": "So what we do is for every f that is a factor of the first number remember in our case it was 14 for each f. So we ran through 1 to 7 and 14 in our case. So for each f in this list we add f to the list of common factors if it also appears in the other list. So in the other list if you remember it was 1, 3, 7, 9, 21 and 63. So we compare f with this list and if we find it we add it to cf. And having done this now we want to return the largest value of in this list of common factors. Remember that one will always be a common factor so the list cf will not be empty. So there will be at least one value but since we add them in ascending order since the list fm and fn were constructed from 1 to m and 1 to n."
+    },
+    {
+      "window_id": 20,
+      "start": 978.34,
+      "end": 1025.6,
+      "n_segments": 7,
+      "text": "The largest value will also be the rightmost value. So this gives us a slightly more detailed algorithm for gcd. It is more or less the same as the previous one except it spells out a little more detail how to compute the list of factors of fm, how to compute the list of factors of n and how to compute the largest common factor between these two lists. So earlier we add 3 abstract statements now we are expanding it out into 6 slightly more detailed statements. So this already gives us enough information to write our first python program. Of course we will need to learn a little more before we know how to write it but we can certainly figure out how to read it. So what this python program is doing is exactly what we described in formerly in the previous step."
+    },
+    {
+      "window_id": 21,
+      "start": 1025.6,
+      "end": 1071.28,
+      "n_segments": 9,
+      "text": "So the first thing in the python program is a line which defines the function. So we are defining a function gcd of m comma n. So m and n are the two arguments which could be any number like any function. It's like you write f of x, y in mathematics. It means x and y are arbitrary values and for every x and y do something depending on the values that you call the function with. So this says that this is a definition. So death for definition of a function gcd mn. So now the first step is to compute the list of factors of m. In python we write a list using square brackets."
+    },
+    {
+      "window_id": 22,
+      "start": 1071.28,
+      "end": 1120.48,
+      "n_segments": 11,
+      "text": "So this is written as x, y, z and so on. So the empty list is just an open bracket and a square close bracket. So we start off with an empty list of factors. So this equality means assign a value. So we assign fm the list of factors of m to be the empty list. Now we need to test every value in the range 1 to n. Now python has a built in function called range. But because of we shall see it because of a peculiarity of python this returns not. The range you expect but one less. So if I say give me the numbers in the range 1 to n plus 1. It gives me numbers in the range 1 to m 1 up to the upper limit but not including the upper limit."
+    },
+    {
+      "window_id": 23,
+      "start": 1120.48,
+      "end": 1165.72,
+      "n_segments": 11,
+      "text": "So this will say that if takes the values 1, 2, 3 up to m for each of these values of i. We check whether this is true. Now percentage is the remainder operation. So it checks whether remainder of m divided by i is 0. If the remainder of m divided by 0 then we will append i to the list fm. We will add it to the right. Append is the English word which just means add to the end of the list. So we append i to m. So in this step we have computed fm. This is exactly what we wrote informally in the previous example. We just said that for each i from 1 to m add i to fm if i divide n."
+    },
+    {
+      "window_id": 24,
+      "start": 1165.72,
+      "end": 1210.72,
+      "n_segments": 12,
+      "text": "And now we have done it in python syntax. So we have defined an empty list of factors and for each number in that range we have checked if it is a divisor and then added it. And now here we do the exactly the same thing for m. So we start with the empty list of factors of n for every j in this range. If it divides we append it. And now at this point we have two lists fm and fm. And now we want to compute the list of common factors. So we use cf to denote the list of common factors. Initially there are no common factors. Now for every factor in the first list. If the factor appears in the second list then we append it to cf. So the same function append is being used throughout."
+    },
+    {
+      "window_id": 25,
+      "start": 1210.72,
+      "end": 1256.56,
+      "n_segments": 11,
+      "text": "It says take a list and add a value. Which value we add the value that we are looking at now provided it satisfies a condition. So earlier we were adding it provided the divisor was 0. The remainder was 0. Now we are adding it provided appears in both lists. For every f in the first list if it appears in the second list added. So after this we have computed fm. And now we want the rightmost element. So this is just some python syntax if you will see. Which says that instead of if we start counting from the left then the numbers the positions in the list are numbered 0, 1, 2, 3, 4. But python has a shortcut which says if we want to count from the right then we count the numbers as minus 1 minus 2 and so on."
+    },
+    {
+      "window_id": 26,
+      "start": 1256.56,
+      "end": 1308.9,
+      "n_segments": 9,
+      "text": "So it says return the minus 1 element of cf which in python jargon means return the rightmost element. So this is the rightmost element. So at this point it is enough to understand that we can actually try and decode this code this program. Even though we may not understand exactly why we are using colons in some places and why we are pushing some things. You notice that there are other syntactic things here. So there are for example you have these punctuation marks which are a bit odd like these colons. Then you have the fact that this line is indented with respect to this line. This line is indented to respect to this line. So these are all features that make python programs a little easier to read and write than programs and other languages."
+    },
+    {
+      "window_id": 27,
+      "start": 1308.9,
+      "end": 1356.42,
+      "n_segments": 7,
+      "text": "So we will come to these when we learn python syntax more formally. But at this point you should be able to convince yourself that this set of python steps is a very faithful rendering of the informal algorithm that we wrote in the previous slide. So let's note some points that we can already deduce from this particular example. So the first important point is that we need a way to keep track of intermediate values. So we have two names to begin with the names of our arguments n and n. Then we use these three names to compute these lists of factors and common factors. And we use other names like i, j and f in order to run through these."
+    },
+    {
+      "window_id": 28,
+      "start": 1356.42,
+      "end": 1405.42,
+      "n_segments": 17,
+      "text": "We need i to run from one to n. We need j to run from one to n. Of course we could reuse i but it's okay. We use f to run through all the factors in cn. So these are all ways of keeping track of intermediate values. The second point to note is that a value can be a single item. For example, n n are numbers. Similarly, i, j and f at each step are numbers. So these could be single values or there could be collections. So there are lists. So FM is a list. So it's a single name denoting a collection of values. In this case a list a sequence. It has a first position, an exposition and a last position. So these are lists of numbers. One can imagine other collections and we will see them as we go along. So collections are important because it would be very difficult to write a program"
+    },
+    {
+      "window_id": 29,
+      "start": 1405.42,
+      "end": 1450.62,
+      "n_segments": 11,
+      "text": "if we had to keep producing a name for every factor of m separately. We need a name collectively for all the factors of m regardless of how big m is. So these names can denote single values or collections of values. And a collection of values with a particular structure is precisely what we call a data structure. So these are more generally called data structures. So in this case, the data structure that we have is a list. So what can we do with these names and values? Well, one thing is we can assign a value to a name. So for instance, when we write FM is equal to the empty list, we are explicitly setting the value of fn to be the empty list. This tells two things."
+    },
+    {
+      "window_id": 30,
+      "start": 1450.62,
+      "end": 1497.34,
+      "n_segments": 12,
+      "text": "It says the value is an empty list. It also tells Python that fn denotes a list. But there are two steps going on here as we will see. And the other part is that when we write something like for each f in the list cf, this is implicitly saying that take every value in cf and assign it one by one to the value f to the name f. So though we don't have this equality sign explicitly, implicitly this is assigning a new value for f as we step through the list cf. So the main thing that we do in a Python program is to assign values to names. And having assigned a value, we can then modify the value. For instance, every time we find a new factor of n, we don't want to throw away the old factor. We want to take the existing list fn and we want to add it."
+    },
+    {
+      "window_id": 31,
+      "start": 1497.34,
+      "end": 1543.34,
+      "n_segments": 15,
+      "text": "So this function append, for instance, modifies the value of the name fn to a new name, which takes the old name and sticks an eye at the end of it. So more generally, we could have a number and we could want to replace it by two times the number. So we might have something like i is equal to two times i. So star stands for multiplication. This does not mean that i is equal to two times i arithmetically, because obviously unless i is zero, i cannot be equal to two times itself. What this means is take the current value of i, multiply it by two and assign it by two. So we will see this as we go along, but assignment can either assign a completely new value, or it could update the value using the old value. So here we are taking the old value of the function of the list fn,"
+    },
+    {
+      "window_id": 32,
+      "start": 1543.34,
+      "end": 1591.19,
+      "n_segments": 13,
+      "text": "and we are appending a value to it and getting a new value over that. The other part that we need to note is how we execute steps. So as we set up the beginning of today's lecture, a program is a sequence of steps, but we don't just execute a sequence of steps from beginning to end blindly. Sometimes we have to do the same thing again and again. For instance, we have to check for every possible factor from one to m if it divides m and then put it in the list. So some steps are repeated. We do something for example here for each item in a list. And some steps are executed only if the value that we are looking at meets a particular condition. So when we say something like if m%i is zero,"
+    },
+    {
+      "window_id": 33,
+      "start": 1591.19,
+      "end": 1645.14,
+      "n_segments": 12,
+      "text": "if the remainder of m divided by zero then append. So the step append i to fm, the factors of m. This happens only if i matches the condition that it's a factor of m. So we have repeated steps, they are same thing done again and again. And we have conditional steps, something which is done only if a particular condition holds. So we will stop here. So this example should show you that programs are not very different from what we know intuitively. It's only a question of writing them down correctly. And making sure that we keep track of all the intermediate values and steps that we need as we go along. So that we don't lose things. We will look at this example in more detail as we go along and try to find other ways of writing it and examine other features. But essentially this is a good way of illustrating programs."
+    }
+  ]
+}

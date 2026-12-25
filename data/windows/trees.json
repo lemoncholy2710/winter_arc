@@ -1,0 +1,359 @@
+{
+  "lecture_id": "trees",
+  "title": "Lecture - 6 Trees",
+  "url": "https://youtu.be/tORLeHHtazM",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "window_seconds": 45.0,
+  "windows": [
+    {
+      "window_id": 0,
+      "start": 73.52,
+      "end": 127.1,
+      "n_segments": 11,
+      "text": "In the last class we discussed hashing, we saw a few collision resolution techniques, so we first saw chaining, then in the last class we saw double hashing, linear proof. We also did a little bit of analysis of these collision resolution techniques, right. In today we are going to talk about trees, after we are also going to look at binary trees and see some data structures for trees. So what is a tree, many of you might have come across a tree before, except that this tree is going to be different from the ones that you came across before, right. So here the root will be at the top, most trees that you see around you, you do not see the root. So the root is going to be at the top of the tree. So in this tree A is the root, there is a notion of parent and children, so the node"
+    },
+    {
+      "window_id": 1,
+      "start": 127.1,
+      "end": 178.84,
+      "n_segments": 5,
+      "text": "B is the parent of node D and E, by the same argument A is the parent of B and C, C is the parent of F, G and H, A is the parent of B, which in turn is the parent of D and E. So A is an ancestor of D and E, A is also an ancestor of F, G and H, A is also an ancestor of I, A is a grand parent, sometimes we use the term grand parent, A is a grand parent of D, E, F, G and H, you understand what the difference between ancestor and grand parent"
+    },
+    {
+      "window_id": 2,
+      "start": 178.84,
+      "end": 235.23,
+      "n_segments": 5,
+      "text": "is. D and E are descendants of A, in fact B, C, D, E, F, G, H, I are all descendants of A, C and B are siblings, because they have the same parent, B is the sibling of C, C is the sibling of B, G and E are not siblings, G and E are not siblings, F, G and H are siblings, D and E are the children of node B. So A is a parent of B, B is a parent of D and E, D"
+    },
+    {
+      "window_id": 3,
+      "start": 235.31,
+      "end": 285.53,
+      "n_segments": 8,
+      "text": "and E are children of B, B and C are children of A. All of these are descendants of A, as are all of these, I has three ancestors, H, C and A, H is the parent, C is the grand parent and A is the great grand parent, although we do not use the term and we just call it an ancestor. What we had, the terms we had defined till now were more in the nature of a family tree, so now we will come to real trees, and then D, E, F, G, I are called the leaves of the tree. So this is the root, so if you just turn it upside down, then this should be the leaves, the extremities. So what is a leaf, a leaf is a, so these are also called the"
+    },
+    {
+      "window_id": 4,
+      "start": 285.53,
+      "end": 331.89,
+      "n_segments": 5,
+      "text": "generic term for these are also nodes of a tree, so a leaf is a node which has no children, it is a leaf, so H is not a leaf, H has a child, but I, F, G, E and D are nodes which do not have any children and so they are leaves. More definitions, A, B, C and H are called internal nodes, a node which is not a leaf is called an internal node. Now we associate a notion of level with each node, the root is at level 0, children of the root are at"
+    },
+    {
+      "window_id": 5,
+      "start": 331.89,
+      "end": 385.57,
+      "n_segments": 6,
+      "text": "level 1, the children of those nodes which are at level 1 are at level 2, so D, E, F, G, H are all at level 2, it is not just that H is at level 2, all of these are at level 2, and this is at level 3. Sometimes we also use the term depth, so depth and level the same thing, so this is depth 0, depth 1, depth 2, depth 3, the height of the tree is the maximum level of any node in the tree, so what is the maximum level of any node, it is 3, so the height of this tree is 3, any questions to this point? The degree of"
+    },
+    {
+      "window_id": 6,
+      "start": 386.09,
+      "end": 435.7,
+      "n_segments": 6,
+      "text": "a node is the number of children it has, B has degree 2, C has degree 3, H has degree 1, the leaves have degree 0 because they have no children, so basically basic terminology, quite intuitive also, any questions? No, so what a tree is used for, they can represent the hierarchy in an organization, so for instance there is a company, let us call electronics, electronics are used, which has some divisions, R and D is one division, sales is another manufacturing is a fourth division, sales there is, let us say domestic sales is one"
+    },
+    {
+      "window_id": 7,
+      "start": 436.14,
+      "end": 485.42,
+      "n_segments": 7,
+      "text": "subdivision of this division, and international is another one, so on and on, so you could represent the organizational structure through a tree, you could also use a tree to represent the table of contents in a book, so you have, let us say a book called student guide, which has chapters on overview, grading, environment, programming, support code, this then has maybe, this chapter has some sections called exams, homeworks, programs, whatever, they could have some sub-subsections and so on, so that would just build up the tree, your file system in, if you use the unix environment or even the windows environment"
+    },
+    {
+      "window_id": 8,
+      "start": 485.5,
+      "end": 533.28,
+      "n_segments": 7,
+      "text": "is also organized as a tree, so this is the, let us say one root directory or a certain directory, these are two sub-directories in that, and then within the sub-directorie I have some other sub-directories and within them I have some homeworks and assignments and whatever, so your file system is also organized like a tree, so more definitions, so much of your, of today's class would be about definitions and then we will start using these definitions in later, in later classes, but you should understand them and if there is any doubt of any kind please ask, an ordered tree is one in which the children of each"
+    },
+    {
+      "window_id": 9,
+      "start": 533.28,
+      "end": 578.99,
+      "n_segments": 7,
+      "text": "node are ordered, so what does that mean, that means that this is, we will call this, this is, we will call this, the, there is a notion, we would like to put this child to the left of this child, suppose you want to draw a family tree, in a family tree maybe you want to draw the eldest child to the left, and the younger child as you move from left to right, so there is a notion of order there and sometimes you want to reflect that order in your tree, but there would be no notion of order, let us say in your, this example, well this is the directory, there are two sub-directories here, now whether I"
+    },
+    {
+      "window_id": 10,
+      "start": 578.99,
+      "end": 629.06,
+      "n_segments": 8,
+      "text": "place this to the left of this or to the right of this, it does not really make a difference as far as the picture is concerned, and it does not convey any additional information, but sometimes you might have the notion of an order between the children, such a tree is then called an ordered tree, a binary tree is an ordered tree, so there is a notion of a left child and a right child, actually it is an ordered tree in which every node has at most two children, so this is an example of a binary tree, this is two children, this is only one child, this is only one child, this is no children, these are leaves, so we have 1, 2, 3, 4, 5 leaves, which have no children, this node also has only one child,"
+    },
+    {
+      "window_id": 11,
+      "start": 630.82,
+      "end": 678.28,
+      "n_segments": 8,
+      "text": "and these are ordered, so there is a notion of a left in a right, if I were to change this, if I were to draw this on the left and this on the right, then I get a different binary tree, it is not the same binary tree, that would still be a binary tree, but it would be different from this binary tree, but once we have defined the notion of some order, once we interchanged the top two nodes, so how will it still remain ordered, won't the order be distorted then? No, so this is one binary tree, all we are saying is this is one binary tree, and if I were to draw it in a slightly different manner, which means I put this, I move this entire piece to the left and this entire piece to the right,"
+    },
+    {
+      "window_id": 12,
+      "start": 678.28,
+      "end": 727.28,
+      "n_segments": 10,
+      "text": "then I get a different binary tree, there are 2 different binary trees, that is all you are saying. So, different if we, even if we took the file system example, if we change the top two subfolders, which we had for the root, if we flip them across, then also we will get different, so is it necessarily that it depends upon the situation which we are using? Yeah, all of this is dependent upon what application you have, this is just a way of representing information, sometimes the order is material, has meaning to it, sometimes it has no meaning to it, when it has some meaning to it, then we would rather use an ordered binary tree, and when therefore, if you were to change the order, then you are representing something different, because then you have changed the order, yeah, we will see more examples of this, and then things would become clear."
+    },
+    {
+      "window_id": 13,
+      "start": 727.28,
+      "end": 774.28,
+      "n_segments": 8,
+      "text": "I can also define a binary tree in a recursive form as follows, right, a binary tree I could say a binary tree is just either a single node, a leaf, or it is an internal node, which is the root, to which I have attached 2 trees, 2 binary trees, this part is called the left sub tree, and this is called the right sub tree, so I can construct any binary tree in this manner, yeah, I take a node and I attach a left sub tree and a right sub tree, how do I get the left sub tree and the right sub tree recursively, that itself is obtained by taking a node and attaching 2 left and right sub trees, right, I have said and or or, which means I might, this left sub tree might be null, I might not attach anything here,"
+    },
+    {
+      "window_id": 14,
+      "start": 774.28,
+      "end": 825.21,
+      "n_segments": 7,
+      "text": "or I might not attach anything to the right, or I might attach both, right, so remember this term, we have introduced 2 other terms, left sub tree and right sub tree, this is called the left sub tree of this node, yeah, and this is called the right sub tree of this node, what is the left sub tree of this node, it would be this piece, this piece here, that would be the left sub tree of this node, okay, more examples of, so examples of binary trees, arithmetic expressions, right, I have an arithmetic expression which looks like this, I can represent this as a binary tree, what does that mean, well, this is, so let"
+    },
+    {
+      "window_id": 15,
+      "start": 825.21,
+      "end": 870.21,
+      "n_segments": 7,
+      "text": "us look at a parenthesization of this expression and so, suppose I have parenthesized it in this manner, so we have 4 plus 6, so the numbers here will be the leaves of my binary tree and the internal nodes would correspond to the operations, right, so in fact, this is one way you could evaluate this expression also, right, you would take this thing 4 and 6, you would sum that, right, so you would draw a tree which has one internal node and it is whose 2 children are 4 and 6 and this internal node would have the plus operator in it and whatever is the resulting value, we are adding that to 1, so I draw a tree whose"
+    },
+    {
+      "window_id": 16,
+      "start": 870.21,
+      "end": 916.61,
+      "n_segments": 7,
+      "text": "root is a plus operator whose one child is 1 and the other child is the subtree that I obtained from this operation and so on and I could build this tree, right, so this is just a way of representing, another way of representing this arithmetic expression, yeah, decision trees are another example of binary trees, right, so this is an example that I taken from a book, so much of it would not make much sense, maybe Starbucks and Paragon, you have not come across them but nevertheless, suppose you know what is a decision tree, where each node on the, each node in the decision tree corresponds to some"
+    },
+    {
+      "window_id": 17,
+      "start": 916.61,
+      "end": 963.14,
+      "n_segments": 7,
+      "text": "decision you have to make, right, so whether you want, so you come to the top root node and you ask whether you want to fast meal, if the answer is yes, then you come to this node, whether you want a coffee or not, if the answer is yes, you go to Starbucks, if the answer is no, you may be go to some other place, right and so on and on, so decision trees are another example of binary trees, by binary because typically it is yes and no, right, so you would follow this decision tree and get to a particular, okay, so this was just more of terminology and examples, right, so let us get to some more complete stuff,"
+    },
+    {
+      "window_id": 18,
+      "start": 963.14,
+      "end": 1010.0,
+      "n_segments": 6,
+      "text": "let us define a complete binary tree, right, so we are still at binary trees, so as you can see every node in this tree has less than or equal to two children, right, at most two children, but I will call such a tree a complete binary tree, why is it a complete, well, so we call it tree a complete binary tree, if at the ith level there are two to the nodes, right, in some sense it is full and every node has two children, no, no, no, no, that is not equivalent, right, every node has two children, saying that every node has"
+    },
+    {
+      "window_id": 19,
+      "start": 1010.0,
+      "end": 1063.55,
+      "n_segments": 8,
+      "text": "two children does not give you a complete binary tree, okay, let us see if I can quickly show you why not, let us see this, does every node have two children, every internal node have two children in this tree, every node has two children, then a tree has to have leaves, right, so it cannot be the case that every node has two children, some nodes have to have no children, so yeah, so just the requirement that every node has two children, every node other than the leaf, that means every internal node has two children does not imply it is a complete binary tree and this is a counter example to that, every internal node here has two children but this is not a complete binary tree, right, so here is an"
+    },
+    {
+      "window_id": 20,
+      "start": 1063.55,
+      "end": 1109.44,
+      "n_segments": 7,
+      "text": "example of a complete binary tree, so we want to say at level I there are two to the I nodes, so this was level 0, one node, level 1, two nodes, level 2, 4, level 3, 8, okay, now if h is the height of this tree, this example what is the height of this tree, 3, recall height was the maximum level number, so do not count this as 4, count it as 1, 2, 3, yeah, if h is the, if h is the height of the tree, then that means all the leaves are at level h, yeah, if the leaves are all at level h, then in the definition of a binary tree we have said that level I has two to the I nodes, so that means that there"
+    },
+    {
+      "window_id": 21,
+      "start": 1109.44,
+      "end": 1158.16,
+      "n_segments": 6,
+      "text": "are two to the h leaves, so the number of leaves in a complete binary tree of height h is just 2 to the h, right, what is the number of internal nodes that we have, well at level 0 we have one node, level 1 we have two nodes and so on, so if this is this sum 1 plus 2 plus 2 squared, although we have to 2 to the h minus 1, right, because at level h all the nodes are leaf nodes, so it is this sum which is 2 to the h minus 1, right, okay, so this is the number of internal nodes and the number of leaves is 2 to the h, so the number"
+    },
+    {
+      "window_id": 22,
+      "start": 1158.16,
+      "end": 1210.45,
+      "n_segments": 7,
+      "text": "of internal nodes is the number of leaves minus 1, this is for this complete binary tree, if you talk, for a complete binary tree, number of internal nodes is number of leaves minus 1, and so what is the total number of nodes in this tree, it is 2 to the h which is the number of leaves plus 2 to the h minus 1, yeah, which is the number of internal nodes, So, it becomes 2 to the h plus 1 minus 1, let us call this number n. So, if I have a tree of n nodes, if I have a complete binary tree of n nodes, then what is the height of this tree? Or let us go one step at a time, what is the number of leaves in this tree?"
+    },
+    {
+      "window_id": 23,
+      "start": 1210.45,
+      "end": 1257.49,
+      "n_segments": 7,
+      "text": "If this is n, so number of leaves was 2 to the h, so 2 to the h equals n plus 1 by 2, just from this expression. So, the number of leaves in a complete binary tree on n nodes is n plus 1 by 2. So, if I have a complete binary tree on n nodes, half roughly half the nodes are leads in the remaining half are internal nodes. And similarly, I can say that the if I have a tree on n nodes, then the height of the tree is log of the number of leaves, by I can evaluate h from here, its h will be n plus 1 by n plus 1 log of n plus 1 by 2 and so it is just a log of the number of leaves. You can go directly from here, number"
+    },
+    {
+      "window_id": 24,
+      "start": 1257.49,
+      "end": 1302.88,
+      "n_segments": 7,
+      "text": "of leaves is 2 to the h and so h is log of n, log of the number of leaves. So, any questions on this? So, just some simple counting that we are doing here. So, you but you should be able to say that if I give you a tree of height h, what is the number of a complete binary tree of height h, what is the number of leaves it is going to have, what is the number of internal nodes it has, if I give you a complete binary tree on n nodes, then what is it height and so on and on. So, if you have a tree on n nodes, then it it is height is log of n plus 1 by 2, that is the height of this tree. And the other thing that you"
+    },
+    {
+      "window_id": 25,
+      "start": 1302.88,
+      "end": 1351.03,
+      "n_segments": 7,
+      "text": "have to keep in mind is that in such a tree, the number of leaves is very large, it is roughly half the total number of nodes. So, it is a very leafy kind of a tree, now what is a binary tree? So, that was a complete binary tree, but a binary tree we said is any tree in which every node has at most 2 children. So, what you can do is you can take a complete binary tree or to get any binary tree, you can start with a suitable, suitably large complete binary tree and just cut it off. So, for instance here, if I were to cut off this piece and this piece, then I would get such a binary tree. And I can always do"
+    },
+    {
+      "window_id": 26,
+      "start": 1351.03,
+      "end": 1403.82,
+      "n_segments": 7,
+      "text": "it, no matter what tree I wanted, if I had any if there was if you said take this binary tree of height 3, then I would start with this complete binary tree of height 3 and just cut off some pieces to get this. I can always do that, and this picture is a proof. So, everyone will be, so let us use this fact that you can obtain any binary tree by just pruning off a complete binary tree, take a complete binary tree cut off some pieces, cut off some branches and you will get a binary tree. So, if I have a binary tree of height h, then in a complete binary tree at level i, they were at most they were exactly 2 to"
+    },
+    {
+      "window_id": 27,
+      "start": 1404.5,
+      "end": 1454.15,
+      "n_segments": 8,
+      "text": "the i. So, in a binary tree at level i, there will be at most 2 to the i nodes, they cannot be more than 2 to the i nodes, because the binary tree was obtained from a complete binary tree by pruning. This is an important fact, at most 2 to the i nodes at level i. And if there are at most 2 to the i nodes at level i, then this implies that the total number of nodes in your complete binary tree, in your binary tree of height h is at most this, 1 plus 2 plus 2 square, which is this, it is height h. So, the last level is h at level 0, there will be 1 node, but at level 1, there is at most 2 nodes, at level 2, there are at most 4 nodes and so on. So, this is the maximum number of nodes that a binary"
+    },
+    {
+      "window_id": 28,
+      "start": 1454.27,
+      "end": 1506.19,
+      "n_segments": 7,
+      "text": "tree can have. So, let us rewrite this, suppose I told you that the tree has n nodes, so then n is less than or equal to this quantity, so n is less than or equal to this, which means that the height of the tree, I just rearrange this, is greater than log of n plus 1 by 2. So, if I give you a binary tree with n nodes in it, its height is at least log of n plus 1 by 2, and there is a particular binary tree, which achieves this equality, and that is the complete binary tree. So, think of the complete binary tree as the tree, which it requires the smallest height. So, if I create binary trees with a certain number"
+    },
+    {
+      "window_id": 29,
+      "start": 1506.19,
+      "end": 1555.52,
+      "n_segments": 7,
+      "text": "of nodes, the one which has the shortest height will be a complete binary tree, because you are packing all the nodes as close to the root as possible by filling up all the levels to the maximum. So, that is the minimum height of a binary tree, I give you a binary tree on n nodes, its minimum possible height is this quantity, roughly log of n, what is the maximum height that a binary tree on n nodes can have. So, binary tree on n nodes has height at most n minus 1, and this is obtained when every node has exactly 1 child, and this would be a picture of it. So, every node has"
+    },
+    {
+      "window_id": 30,
+      "start": 1555.52,
+      "end": 1603.41,
+      "n_segments": 6,
+      "text": "exactly 1 child, and this could be zigzagged in any manner, and the height here is 1, 2, 3, 4, 5, 6, 7, 8, there are 9 nodes here, and its height is 8. So, that is the maximum height of a binary tree. So, binary tree on n nodes minimum height is log of n, log of n plus 1 by 2, whatever, but let us just say log of n. Maximum height is n minus 1, that is a mistake many people make. They always assume that binary tree means height is log n, no, it could be anywhere between log n and n, how many leaves does a binary tree have?"
+    },
+    {
+      "window_id": 31,
+      "start": 1603.41,
+      "end": 1651.0,
+      "n_segments": 7,
+      "text": "What is the minimum number of leaves it can have, what is the maximum number of leaves it can have, let us figure that out. We will prove that the number of leaves in a tree is less than or equal to 1 plus the number of internal nodes, in any binary tree the number of leaves, this is a useful inequality, number of leaves is less than 1 plus the number of internal nodes, or at most the number of leaves in a tree can be one more than the number of internal nodes, how will we prove this, we will prove it by induction, induction on the number of internal nodes. So, base case consider a tree with only one node, if"
+    },
+    {
+      "window_id": 32,
+      "start": 1653.66,
+      "end": 1702.74,
+      "n_segments": 8,
+      "text": "a tree has only one node how many internal nodes does it have, 0, because that one node does not have any child, so that is a leaf. So, base case is when number of internal nodes is 0 really, in which case the left hand side, the right hand side is 1 and number of leaves is 1, so the inequality is satisfied. So, we will assume that the statement is true for all trees with less than or equal to k minus 1 internal nodes, so this should actually read as statement is true for trees with at most k minus 1 internal nodes, not just k minus 1, but anything even less this statement is true. So, we will not prove it for a tree with k internal nodes, so suppose I have a tree with k internal nodes, let us say on"
+    },
+    {
+      "window_id": 33,
+      "start": 1702.74,
+      "end": 1753.36,
+      "n_segments": 8,
+      "text": "the left subtree I have k 1 case of 1 internal nodes, then how many internal nodes do I have on the in the right subtree, if in the left subtree I have case of 1 internal nodes, then how many nodes do you have internal nodes I have in the right subtree, exactly k minus 1 minus 1, not at most any such thing, because all the internal nodes are either there in the left subtree or in there in the right subtree or it is the root node, so the minus 1 is because of the root node, so this is the number of internal nodes in the right subtree, now let us reply a reduction hypothesis, k 1 is less than k less than or equal to k minus 1 and this quantity is also less than or equal to k minus 1, so we can use the induction"
+    },
+    {
+      "window_id": 34,
+      "start": 1753.36,
+      "end": 1803.38,
+      "n_segments": 9,
+      "text": "hypothesis that the number of leaves in the left subtree, in the left subtree which has k 1 internal nodes, the number of leaves is less than or equal to k 1 plus 1 and in this subtree the number of leaves is less than or equal to k minus k 1 minus 1 plus 1 which is k minus k 1 and the total number of leaves is just the sum of these two, all the leaves are either in the left subtree or in the right subtree, nowhere else, so the total number of leaves is just the sum which is k plus 1, which is what we wanted to prove, since we started off with the tree with k internal nodes, so we have to show that the number of leaves is less than 1 plus k, is this proof, it is a simple proof, which shows that the number of leaves is at most 1 plus the number of internal nodes, there was a tree we saw where"
+    },
+    {
+      "window_id": 35,
+      "start": 1803.46,
+      "end": 1851.04,
+      "n_segments": 7,
+      "text": "the number of leaves was equal to the number of internal nodes plus 1, in a complete binary tree, what was the number of leaves there? The number of leaves was 2 to the power h, if h was the height of the tree and the number of internal nodes was 1 plus 2 plus 2 squared all the way to 2 to the h minus 1, which is 2 to the h minus 1, so there was exactly a difference of 1 between the number of leaves and the number of internal nodes, so the complete binary tree once again achieves this equality, for any other tree the number of leaves will only be less than or equal to this sum, how small can it be, so let us"
+    },
+    {
+      "window_id": 36,
+      "start": 1851.04,
+      "end": 1899.35,
+      "n_segments": 7,
+      "text": "look at that, so for a binary tree on n nodes, the number of leaves plus the number of internal nodes is n, because every node is either a leaf or an internal node and we also just saw that the number of leaves is less than or equal to the number of internal nodes plus 1, so I will just rearrange this, this implies that the number of leaves is less than or equal to n plus 1 by 2, what have I done? I have just number of internal nodes is greater than or equal to number of leaves minus 1, so I replace that here and so I get the number of leaves is less than or equal to n plus 1 by 2, for any binary tree, so that is another"
+    },
+    {
+      "window_id": 37,
+      "start": 1899.43,
+      "end": 1949.58,
+      "n_segments": 6,
+      "text": "to keep in mind, in any binary tree, the number of leaves will never be more than half the number of nodes in the tree, never and again this equality was achieved for our complete binary tree, that is the most leafy tree, all others are drier trees and the minimum number of leaves that a tree might have is just 1 and what is the example for that, the same example I showed you before, that tree on 9 nodes had only 1 leaf in it, so now let us look at an abstract data type for trees, so you would have generic methods, which"
+    },
+    {
+      "window_id": 38,
+      "start": 1953.5,
+      "end": 1999.68,
+      "n_segments": 7,
+      "text": "you have seen for all the abstract data types till now, so these are generic container methods, so size how many nodes are there in the tree, whether the tree is empty or not and elements is a method, which lists out all the elements of the tree, you can have positional position based container methods, so the kind we saw for the lists or the sequence data type, so swap elements p and q I specify to positions p and q, so think of the positions as it references into the tree, except that using the position data type I am not able to access anything else, but the element sitting in that position, so what does positions"
+    },
+    {
+      "window_id": 39,
+      "start": 1999.68,
+      "end": 2052.18,
+      "n_segments": 6,
+      "text": "do, it tells the data that, the positions the method positions will specify all the positions in the tree, it will give you all the positions in the tree as a sequence, so that just the position the position objects, this positions method has no parameters, when you will work it on a certain tree, it will just give you a sequence of all the positions in the tree, references to all the nodes in the tree, once you access a particular position, then you can using the element method on that position, access the element in that mode, swap elements p"
+    },
+    {
+      "window_id": 40,
+      "start": 2052.18,
+      "end": 2099.24,
+      "n_segments": 6,
+      "text": "comma q, given to positions p and q, you are swapping the elements at these two positions, replace element p comma e, which means that given a position p, you are replacing the element at that position, with query methods given a particular position, is this the root of the tree, given a particular position, is this an internal node, given a particular position, is this external or leaves, sometimes you use the term external, sometimes you would say leave, is this position, does this position correspond to a leaf, excess methods"
+    },
+    {
+      "window_id": 41,
+      "start": 2099.24,
+      "end": 2146.12,
+      "n_segments": 7,
+      "text": "root, when I call root now, it will return to me a position of the root, an object of type position, so what you understand the difference between this and this, given a position is it a root, and this returns the root, the position of the root, the position of the root, the position of the root means a reference to that particular, the position of the root, this is not a reference to the node, but it is a reference of type position, so that you cannot excess anything else, but the element in there, this was the same as the type casting it is, yes, parent p given a particular position, return to me the parent node, children"
+    },
+    {
+      "window_id": 42,
+      "start": 2149.16,
+      "end": 2202.33,
+      "n_segments": 7,
+      "text": "p given a particular position, return to me the children of this node, now what will it return, if children there could be many children of a certain node, so how will it return the various children, as a sequence, it will return all the nodes, it will return a sequence, an object of type sequence, which will contain the positions of all the children. That can be involved on the position, position has an element method, which will let to access the data, the update methods are typically application specific, this would be the generic methods for it, binary tree should really be treated as a subclass, as a derived"
+    },
+    {
+      "window_id": 43,
+      "start": 2202.33,
+      "end": 2251.12,
+      "n_segments": 7,
+      "text": "class for my tree, so all we need to do is to continue to have the same methods as we describe for a tree, but have some additional methods now, they would be a notion of a left child, given a position, give me the left child, give me a right child or give me a sibling, we will come to these update methods when we see examples of these, so I will skip that for now, what is the node structure in a binary tree, what are the kind of data that you would be keeping, in an object corresponding to a node of the binary tree, you would have data, you would have a reference to the left child, you would have a reference to"
+    },
+    {
+      "window_id": 44,
+      "start": 2251.12,
+      "end": 2302.06,
+      "n_segments": 9,
+      "text": "the right child, you would have a reference to the parent typically, and you would also have a reference to key or data associated with this node, any element that is sitting in this node, you would have a reference to it, these would all sit in here. So, where is the position of the node itself, it has the reference to the parent and the child, but where is the reference to itself stored, the reference to this node will not be stored in the node, that does not make any sense, so for instance if I access to this node, suppose this was the root node and I used the root method to get a position to this node, then using that position, I can now access the left child by invoking the left child method, and in this manner I can get the position of any node, and once"
+    },
+    {
+      "window_id": 45,
+      "start": 2302.06,
+      "end": 2355.63,
+      "n_segments": 8,
+      "text": "I have the position of a node, I can then invoke element method or whatever I need to do, to get the data associated with that, a node in this case would definitely implement the position interface, exactly, so this is what a binary tree would look like, if you look at the links and so on, this node, its parent link would be null, because it has no parent, it is the root node, and then it would have a left child, that the left child would be referring to this node, the right child would be referring to this node and so on and so on. This does not have any right child, so its right child member would be referring to null, any questions? Now that was for a binary tree, now how do we take care of arbitrary"
+    },
+    {
+      "window_id": 46,
+      "start": 2360.51,
+      "end": 2405.54,
+      "n_segments": 6,
+      "text": "trees, let us say unbounded trees for now, so this node has let us say 3 children, this node also has 3 children, so are we going to have 3 different data members here, for 2.2 refer to the 3 children, so that is not clear how to do it, because then if it had 4 children then how would you create space for another member and so on and so on. So, the way to do it is that you have a reference to one of the child only, and then all the children are in a link list, and each children will have a reference to the parent."
+    },
+    {
+      "window_id": 47,
+      "start": 2410.42,
+      "end": 2461.91,
+      "n_segments": 8,
+      "text": "So, all of these children would be pointing to this node, this would be pointing to only one of them, which would be the head of this link list. So, from this node if I want to refer to the children, I can just come here and essentially return all the elements of this link list, how do I know I have reached the last element of the link list, when the next is empty, why does the first field of this denote empty, because it does not have any children. So, every node now still has only 3 members, 3 data members, parent or 3 references, one for the parent, one for the leftmost child, and one for the sibling for the right sibling. So, this would refer to only its leftmost child, not to all the"
+    },
+    {
+      "window_id": 48,
+      "start": 2462.19,
+      "end": 2510.57,
+      "n_segments": 5,
+      "text": "children, because that we do not know how many there are, and it will have one more to refer to the right child, to the right sibling, because for this it has to refer to the right sibling, is there any question at this point, some confusion. So, you can go with only 3 references, this one, this one, this one, so this had only one child, it had only one child, so it is just pointing to that one child, there is no sense of left"
+    },
+    {
+      "window_id": 49,
+      "start": 2510.57,
+      "end": 2562.03,
+      "n_segments": 8,
+      "text": "and right here then, this is not a binary tree, left and right only makes sense in a binary tree, remember. So, actually I should not have left written left child here, I should write first child or some such thing, any one child, it just points to any one child and that one child then, lets you access its siblings through a linked list, so from that first child you will go to next child and to from there to next child and from there to next child and so on, so you can step through all the various children through a linked child, any questions in this. So, with that we like end our discussion on binary trees today, in the next class we are going to look at traversals of trees and that is all."
+    }
+  ]
+}
