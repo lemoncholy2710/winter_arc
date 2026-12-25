@@ -1,0 +1,10 @@
+{
+  "lecture_id": "trees",
+  "title": "Lecture - 6 Trees",
+  "url": "https://youtu.be/tORLeHHtazM",
+  "segments": [
+    {"start": 0.0, "end": 6.4, "text": "Welcome to this lecture on trees."},
+    {"start": 6.4, "end": 13.2, "text": "A tree is a connected graph with no cycles."},
+    {"start": 13.2, "end": 20.0, "text": "Let us look at some examples of trees."}
+  ]
+}
