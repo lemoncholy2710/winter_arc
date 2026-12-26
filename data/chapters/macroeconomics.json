@@ -1,0 +1,35 @@
+{
+  "lecture_id": "macroeconomics",
+  "title": "MIT OCW - Lecture 1: Introduction to 14.02 Principles of Macroeconomics",
+  "settings": {
+    "smooth": 2,
+    "threshold_std": 0.5,
+    "min_chapter": 90.0
+  },
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Okay, let's let's start."
+    },
+    {
+      "start": 251,
+      "title": "Every six months in which it tells you what the how this is the world…"
+    },
+    {
+      "start": 444,
+      "title": "It's not a good thing to have lots of unemployment And what that seri…"
+    },
+    {
+      "start": 589,
+      "title": "Not so fast Because I already showed you in the first picture that I…"
+    },
+    {
+      "start": 1315,
+      "title": "Okay, you're very close one step more."
+    },
+    {
+      "start": 1456,
+      "title": "Is trying to fight inflation is gonna keep hiking interest rate and a…"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "lecture_id": "trees",
+  "title": "Lecture - 6 Trees",
+  "settings": {
+    "smooth": 2,
+    "threshold_std": 0.5,
+    "min_chapter": 90.0
+  },
+  "chapters": [
+    {
+      "start": 0,
+      "title": "In the last class we discussed hashing, we saw a few collision resolu…"
+    },
+    {
+      "start": 127,
+      "title": "B is the parent of node D and E, by the same argument A is the parent…"
+    },
+    {
+      "start": 286,
+      "title": "generic term for these are also nodes of a tree, so a leaf is a node…"
+    },
+    {
+      "start": 436,
+      "title": "subdivision of this division, and international is another one, so on…"
+    },
+    {
+      "start": 533,
+      "title": "node are ordered, so what does that mean, that means that this is, we…"
+    },
+    {
+      "start": 963,
+      "title": "let us define a complete binary tree, right, so we are still at binar…"
+    },
+    {
+      "start": 1954,
+      "title": "you have seen for all the abstract data types till now, so these are…"
+    },
+    {
+      "start": 2149,
+      "title": "p given a particular position, return to me the children of this node…"
+    }
+  ]
+}

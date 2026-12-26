@@ -1,0 +1,43 @@
+{
+  "lecture_id": "dna",
+  "title": "Khan Academy - DNA",
+  "settings": {
+    "smooth": 2,
+    "threshold_std": 0.5,
+    "min_chapter": 90.0
+  },
+  "chapters": [
+    {
+      "start": 0,
+      "title": "I'm sure many of y'all have already heard of the molecule DNA and it…"
+    },
+    {
+      "start": 195,
+      "title": "Now, what allows us to code information is that the make up, the bloc…"
+    },
+    {
+      "start": 381,
+      "title": "And yeah, I mean, it's like, you know, how does that turn into me?"
+    },
+    {
+      "start": 476,
+      "title": "because they can take on four different values."
+    },
+    {
+      "start": 667,
+      "title": "It was transcribed from that DNA."
+    },
+    {
+      "start": 760,
+      "title": "right here."
+    },
+    {
+      "start": 853,
+      "title": "And I should look these up."
+    },
+    {
+      "start": 1177,
+      "title": "being able to perform the function that it needs to perform in our sy…"
+    }
+  ]
+}

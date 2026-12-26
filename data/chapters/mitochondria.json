@@ -1,0 +1,35 @@
+{
+  "lecture_id": "mitochondria",
+  "title": "Khan Academy - Mitochondria",
+  "settings": {
+    "smooth": 2,
+    "threshold_std": 0.5,
+    "min_chapter": 90.0
+  },
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Let's delve into the world of mitochondria, which are probably my fav…"
+    },
+    {
+      "start": 231,
+      "title": "even at the cellular level, that's kind of mind-boggling."
+    },
+    {
+      "start": 383,
+      "title": "We also have an inner membrane, and I'm going to draw it with a textb…"
+    },
+    {
+      "start": 526,
+      "title": "This is the matrix."
+    },
+    {
+      "start": 618,
+      "title": "They have mitochondrial DNA."
+    },
+    {
+      "start": 763,
+      "title": "a picture of mitochondria, it seems to back up this textbook model of…"
+    }
+  ]
+}
