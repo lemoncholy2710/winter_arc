@@ -1,0 +1,261 @@
+{
+  "lecture_id": "dna",
+  "title": "Khan Academy - DNA",
+  "url": "https://youtu.be/_-vZ_g7K6P0",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "window_seconds": 45.0,
+  "windows": [
+    {
+      "window_id": 0,
+      "start": 0.66,
+      "end": 48.82,
+      "n_segments": 9,
+      "text": "I'm sure many of y'all have already heard of the molecule DNA and it stands for deoxyribonucleic acid. I wrote it out ahead of time to spare you the pain of watching me spell this in real time. But it is and I think you already have an idea. This is the basic unit of heredity or it's what codes all of our genetic information. And what I want to do in this video because I think that's kind of common knowledge. That's popular knowledge that, oh, you know, everything that, you know, what makes my hair black or my eyes blue or, or, or whatever. That's all somehow encoded in our DNA. But what I want to do in this video is give you an idea of how something like DNA, a molecule, can actually code for what we are. How, how does the information one get stored and just type of a molecule?"
+    },
+    {
+      "window_id": 1,
+      "start": 48.82,
+      "end": 98.14,
+      "n_segments": 8,
+      "text": "And then how does that actually turn into the proteins that make up our enzymes and our organs and our brain cells and everything else? So that really make us, us. So this is a computer graphics representation of DNA and I'm sure many of you all have heard of the double helix, double helix. And that's a reference to the structure that DNA takes and you can see here. It's a double helix. It's a, as you can see here, you have two of these lines and they're intertwined each other. You see there, that's one of them, and then you see another one, and intertwined like that. And then they're connected by, you can almost use, it's like these bridges between the two, between the two helixes."
+    },
+    {
+      "window_id": 2,
+      "start": 98.14,
+      "end": 149.26,
+      "n_segments": 7,
+      "text": "And they twist around each other and I think you get the idea. And so the double helix just describes the structure, the shape that DNA takes. And it leads to all sorts of interesting repercussions in terms of how heredity takes place and how natural selection and variation might take place as well. And actually in the future, I do want to actually read with you the Watson and Cricks paper on the double helix where they essentially talk about their discovery. And the best thing about that paper, besides the fact that it was probably one of the biggest discoveries in the history of mankind, is that the paper is only a page and a half long and it goes to my general view that if you have something good to say, it shouldn't take you that long to say it. But with that said, let's think a little bit about how this can actually generate the proteins and whatever else that make up all of us."
+    },
+    {
+      "window_id": 3,
+      "start": 149.26,
+      "end": 195.06,
+      "n_segments": 9,
+      "text": "So right here, this is a zoomed up version of that graphic that I just showed you a little bit earlier. And this is each of the helixes. So if this is the magenta side, if you unwound this helix, right now it shows it in kind of its wound state. But if I unwind this helix, I'd get one side would maybe be this magenta side of our helix. And then one side is this green side, right? And if you twist it up, you get back to this drawing up here. And then these bridges that you see in this drawing in the double helix, those are these connections right here. These are the bridges. These are the bridges."
+    },
+    {
+      "window_id": 4,
+      "start": 195.06,
+      "end": 241.14,
+      "n_segments": 9,
+      "text": "Now, what allows us to code information is that the make up, the blocks that make up the bridges are made of different molecules. And the four different molecules that are made up in DNA are adenine, and it's written here on this little chart. I got all of this from Wikipedia, so if you want more information, I encourage you to go there. Adenine, they do that, that's up here. This is the molecular structure of adenine. It's connected to a sugar right here, ribose, so I won't go into a deoxyribose, that's where it comes from. And then you have your phosphate group. But these kind of form the backbone of the DNA, the sugar and the phosphate groups. And I'm not going to go into the microbiology of it, because that's not important right now for understanding"
+    },
+    {
+      "window_id": 5,
+      "start": 241.14,
+      "end": 287.14,
+      "n_segments": 12,
+      "text": "just how does this intuitively code for what we are. So you have, but along the backbone, which is identical, and we'll talk about they run in different directions. It's called anti-parallel, so if you, this is, they label the ends. And I'm not going to go into detail there, but the important thing is, is are these, these bases here. So you have adenine, and adenine pairs with thymine. Adenine pairs with thymine. And you see that up here. If you have an adenine molecule here, an adenine base here, it'll pair with thymine. And this is called the base pair, adenine and thymine pair with each other. If you have thymine, it's going to pair with adenine. And then you have guanine, and it pairs with cytosine. So guanine, guanine, and it pairs with cytosine."
+    },
+    {
+      "window_id": 6,
+      "start": 287.14,
+      "end": 333.06,
+      "n_segments": 9,
+      "text": "And the names of these, you should know these names just because they are almost, well, if you ever enter any discussion about DNA and base pairs, this is, you know, expected knowledge. But the names of the molecules and how they're structured, we're not important just yet. But what's important is, is the fact that there are four of them, and that they are, they essentially code information. So you can view the, one of these strands in kind of a simplified way. You can just see, view it as a strand of, so this one, if I, it has an adenine, and then it has a cytosine, has a cytosine, then it has a guanine, it's a guanine, they did it in purple, and then it has a, I don't know, it has a thymine, not a guanine."
+    },
+    {
+      "window_id": 7,
+      "start": 333.06,
+      "end": 380.54,
+      "n_segments": 9,
+      "text": "So it has a thymine in purple, and then in blue it has a guanine. So this, this strand right here, codes ACTG, and if you were to code the opposite side of the strand, you could, immediately, I don't even have to look here, I can look at this side and say, okay, adenine will pair with thymine, guanine, cytosine, pairs with, with guanine, thymine, pairs with adenine, and guanine, pairs with cytosine. So they're complementary strands, so if you think about it, they're really coding the same thing. If you have one of them, you have all of the information for the other. Now, in our DNA, in a, in a, in a human's DNA, so you might say, hey, you know, how do I go from, how do I go from these little, you know, little chains of these molecules?"
+    },
+    {
+      "window_id": 8,
+      "start": 380.54,
+      "end": 429.5,
+      "n_segments": 13,
+      "text": "And yeah, I mean, it's like, you know, how does that turn into me? How does that turn into this complex organism? And the simple answer is as well, you have, the human genome has three billion of these base pairs. Three billion, three billion base pairs. And that's actually just in half of your chromosomes. And I'll tell you, maybe in this video or future video, while we only consider half of your chromosomes. And that's because, uh, essentially, uh, all of you have two pairs. You have a pair of, of every chromosome. I'll talk more in more detail about that. And this number, to some people, they might say, I'm only, it only takes three billion pieces, uh, you know, uh, three billion base pairs to describe who I am. And to some people would say, wow, I, it takes three billion base pairs to describe who I,"
+    },
+    {
+      "window_id": 9,
+      "start": 429.5,
+      "end": 476.22,
+      "n_segments": 13,
+      "text": "I never thought I was that complex. So depending on your point of view, this is either a large or a small number. But when you take these three billion base pairs, you're actually encoding all of the information that it takes to make, in this case, a human being. And actually, it turns out a lot of primates don't have that many different base pairs in human beings. And if you, if you were, it's actually what the amazing thing is, even things like roundworms and fruit flies also number in the, uh, well, a surprisingly large fraction of the base pairs of a human being. I won't, maybe I'll do another video where I go into comparative biology. But how does this, how does these, these base pairs actually lead to proteins? I mean, it's fair enough that's information. It's like, you can view these as ones and zeros and some type of computer language. But really, they're not just ones and zeros,"
+    },
+    {
+      "window_id": 10,
+      "start": 476.22,
+      "end": 525.34,
+      "n_segments": 15,
+      "text": "because they can take on four different values. They can take on, you know, a, a, a, t, a, c, or a g. So you could think of them as zero, ones, twos, and threes. But I won't go into that whole aspect of it just now. So how does that actually code, code information? So DNA, when it actually transcribes, transcribe something, it's, uh, the process is called transcription. Let me do a trans-scription. And I'm going to do a pretty gross simplification of it. But I think it'll give you the gist of how it codes for proteins. So what happens when transcription happens is that these two strands split up. And one of the strands, let me just take one of them. Let's say it looks like this. I'll do it all in one color. Let's say it's just, a, t, g, g, a, c, g."
+    },
+    {
+      "window_id": 11,
+      "start": 525.34,
+      "end": 574.74,
+      "n_segments": 16,
+      "text": "I'm just making up stuff, t, a. Let's say that that's a strand that got split up. And what happens is it transcribes, and I won't say itself, there's a whole bunch of enzymes and proteins, and it's a, you know, a whole bunch of chemical reactions that I have to happen. But this DNA essentially transcribes a complementary, M-R-N-A, and M-R-N-A, and I'll introduce R-N-A, that R-N-A. It's essentially the exact same thing as, well, the word is ribonucleic acid. So it's literally, you get rid of the deoxy, so you can kind of say, it's got its oxy, and it's ribonucleic acid. But it's very similar to DNA. It codes in the exact same way. And the only difference between R-N-A instead of a thymine,"
+    },
+    {
+      "window_id": 12,
+      "start": 574.74,
+      "end": 621.02,
+      "n_segments": 16,
+      "text": "instead of a thymine, it has something called a uracil. A uracil. So every place where you would have expected a thymine, it'll have, you would have expected a T, you'll now see a U. So for example, if this is the DNA strand, then a R-N-A, an M-R-N-A, a messenger R-N-A strand, will be built complementary to this. So it'll be built, let's see. With A, you'd normally have thymine when you're talking DNA, but now we're talking R-N-A, so it'll be a uracil, then an adenine, cytosine, cytosine. Let's see, uracil. Then we got a guanine, a cytosine, an adenine, and then we'll have a uracil. And so this is the mRNA strand here. And all of this is occurring inside the nucleus,"
+    },
+    {
+      "window_id": 13,
+      "start": 621.02,
+      "end": 666.58,
+      "n_segments": 15,
+      "text": "the nucleus of your cells. And we'll do a whole series of videos in the future about the structure of our cells. But I think most of us know that our cells, and I'll talk more about eukaryotic and prokaryotic organisms the future, but most complex organisms, they have a cell nucleus, where we have all of our chromosomes that contain all of our DNA. And so this mRNA then detaches itself from the DNA that it was transcribed from, and then it leaves the nucleus. And it goes to these structures called ribosomes, and I'm oversimplifying a little bit. But at the ribosomes, this mRNA is translated into proteins. So let me do that. So let's say this is the mRNA."
+    },
+    {
+      "window_id": 14,
+      "start": 666.58,
+      "end": 711.86,
+      "n_segments": 16,
+      "text": "It was transcribed from that DNA. So let me get rid of that DNA now. I got rid of the DNA. This is the mRNA that we were able to transcribe from that DNA. They have these other things called tRNA or transphRNA. And what these are, and this is the really interesting part. So you may or may not know that pretty much everything we are, there's made up of proteins. And these proteins, the building blocks of proteins are amino acids. And for those of you who like to lift weights, I'm sure you've seen ads for amino acid supplements and things of the like. And the reason why they talk about amino acids, because those are the building blocks of proteins, amino acids. My son actually has an allergy to milk proteins,"
+    },
+    {
+      "window_id": 15,
+      "start": 711.86,
+      "end": 760.38,
+      "n_segments": 16,
+      "text": "so we had to get him a formula that was just pure amino acids, just all of the milk proteins broken down. So if you look at a protein, it's actually a chain of these amino acids. And usually a fairly long chain, we'll look at some of some protein structures in the very near future just to give you an idea of things. It's a very long chain of these amino acids. And they're actually 20 different amino acids. 20 different amino acids are pretty much the structure of all of our proteins. So let me write that. 20 amino acids, amino acids. So a very obvious question is, how can these things code for 20 different amino acids? I can only have four different things in this little bucket"
+    },
+    {
+      "window_id": 16,
+      "start": 760.38,
+      "end": 807.82,
+      "n_segments": 17,
+      "text": "right here. And then you just have to go back to your combinatorics, or if you can't go back to it, watch the playlist on probability and combinatorics and say, OK, there's only four ways that each of these that I can have for each of these bases. There's only four different bases that I can have here, either an adenine, guanine, cytosine, or depending on whether we're talking about DNA or RNA, a uracil or thymine. But how can we increase the combinations? Well, if we include two of them, if we include two bases, then how many combinations can we have? Well, we have four possibilities here, and then we'd have four possibilities here. So we'd have 16 possibilities. But that's still not enough. That's still not enough to code for one of 20 amino acids"
+    },
+    {
+      "window_id": 17,
+      "start": 807.82,
+      "end": 853.14,
+      "n_segments": 17,
+      "text": "to say, hey, this is going to code for amino acid number five. And we'll talk more about their actual names. So what do we have to do? Well, we have to use three of them. So three of them, there's actually four times four times four possibilities here. So they could code for 64 different things. They could take on 64 different combinations or permutations, this UAC right here. So if we have three of these bases, we can actually code for an amino acid, where actually it's overkill, because we can actually have 64 combinations here, and there are only 20 amino acids. So we can even have redundant combinations code for a different amino acids. For example, we might say that, let's say, and this isn't the actual code, but maybe UAC."
+    },
+    {
+      "window_id": 18,
+      "start": 853.14,
+      "end": 901.1,
+      "n_segments": 15,
+      "text": "And I should look these up. This code's for amino acid number one. And if it was U-A, or let's say A-A-U, this code's for amino acid number two. And if we have, let me see if I have, I think you get the idea, if I have G-G-G-G, this code's for amino acid number 10. And what happens is, when this messenger RNA leaves the nucleus, it goes to the ribosomes, and at the ribosomes, we're going to look at that diagram in a few seconds. But at the ribosomes, let me take my same mRNA molecule. And they're much longer than what I'm showing here. This is just a fraction of an mRNA molecule."
+    },
+    {
+      "window_id": 19,
+      "start": 901.1,
+      "end": 948.86,
+      "n_segments": 16,
+      "text": "So I'll take my mRNA molecule. And what they do is they essentially act as a template for TRNA molecules. And TRNA molecules are these molecules that are attached to the, they're almost like the trucks for the amino acids. So let's say I have some amino acid right here, and then I have another amino acid that's right here, like that, and then I have another amino acid that's like that. They'll be attached to TRNA molecules. So let's say that this TRNA molecule has on it. It's attached. So this amino acid is attached to a TRNA molecule that has the code on it A, let me do it in a darker color. It's has the code A, U, G."
+    },
+    {
+      "window_id": 20,
+      "start": 948.86,
+      "end": 993.9,
+      "n_segments": 14,
+      "text": "And this one right here has it on, it has the code. It has on, let's see the code, let me pick another one. Let's say it has G, G, A, C. So what's going to happen? When you're in the ribosome, and it's a complex situation, but actually what's happening isn't too fancy. This TRNA, it wants to bond to this part of the mRNA. Why? Because adenine bonds with uracil bonds with adenine and guanine bonds with cytosine. So it'll pull up right here. It'll pull up right next to this thing. And actually I should probably, let me see if I can rotate it. But it'll just pull up right here on an attach to this mRNA molecule."
+    },
+    {
+      "window_id": 21,
+      "start": 993.9,
+      "end": 1039.22,
+      "n_segments": 21,
+      "text": "And this right here is TRNA. TRNA. This is mRNA. And the names don't matter. I really just want to give you the big picture idea of how the proteins are actually formed. And this is an amino acid. I don't know, it's called amino acid one, amino acid five, amino acid 20. This guy, he's going to pull up right here. He's the guanines attracted to cytosine. And if you watch the chemistry videos, these are actually hydrogen bonds that form the base pairs. Adenine wants to pull up your uracil cytosine to guanine and so on and so forth. And so once all of these guys have pulled up, let me do that. So once you've pulled up, let's say that this is, I could do it up here. This is my mRNA molecule. I'm not going to draw the specifics right there."
+    },
+    {
+      "window_id": 22,
+      "start": 1039.22,
+      "end": 1084.34,
+      "n_segments": 18,
+      "text": "My little TRNAs pull up, pull up next to it. And they each hold a payload, right? So this first one holds this payload right here of this amino acid. The second one holds this payload of this amino acid and so forth and so on. And so you might keep going. And there's another amino, green amino acid here. They don't really don't have those colors, but I'm just for the sake of simplicity. Like that. And then the amino acids bond to each other when they're held like that close to each other. And this doesn't happen all by itself. The ribosome serves a purpose and there are enzymes that facilitate this process. But once these guys bond together, the TRNA detaches. And you have this chain, this chain of amino acids."
+    },
+    {
+      "window_id": 23,
+      "start": 1084.34,
+      "end": 1129.9,
+      "n_segments": 19,
+      "text": "And then the chain of amino acids starts to bend around. So they have all of these. And it's actually a fascinating. I mean, people have done many people spend their life studying how proteins fold. And that's actually where they get most of their structural properties. It's not just the chain of the amino acids, but what's more important is how these amino acids actually fold. So once you fold them, they form these really ultra complex patterns based on what amino acid is attracted to what other amino acids. And these very intricate three-dimensional shapes. And what I took here from a computer is these are some amino acids. And just to be able to relate this to the DNA, this right here is insulin. It's key in our ability to process glucose in our body."
+    },
+    {
+      "window_id": 24,
+      "start": 1129.9,
+      "end": 1177.42,
+      "n_segments": 20,
+      "text": "So this right here is insulin. It's a hormone. So sometimes you hear people talking about your immune system. Sometimes you hear people talking about your endocrine system and hormones. Sometimes your digestive system, this is hemoglobin, essentially what essentially transports our oxygen in our blood. But all of these things are proteins. And all of these little folds you see, these are all little amino acids. I mean, there's just little dots of amino acids. And this is just one. Well, some of these are multiple chains of amino acids kind of fitting together like a big puzzle. But some of them are just single chains of amino acids. For insulin right here, this is 50 amino acids. And then once the chain forms it all bundles together and forms this little blob like you see. But the shape of that blob is super important for insulin"
+    },
+    {
+      "window_id": 25,
+      "start": 1177.42,
+      "end": 1223.54,
+      "n_segments": 14,
+      "text": "being able to perform the function that it needs to perform in our systems. But this right here is approximately 50. I forgot the exact number. Amino acids, amino acids. This right here, this immunoglobin G, which is part of our immune system, this is roughly 1500. 1500 amino acids, amino acids. So how much DNA or how many base pairs have to code for this? Well, three times as much, right? Because it took, you have to have three base pairs that code for one amino acid. And actually, three base pairs, this is called a codon."
+    },
+    {
+      "window_id": 26,
+      "start": 1223.54,
+      "end": 1268.86,
+      "n_segments": 16,
+      "text": "Codon. Because it codes for amino acids. So three base pairs make a codon. So if you have 50 amino acids that make up insulin, that means you're going to have to have 50 codons, which means you have to have 150 bases, or 150 of these A's and G's and T's. If you have 1,500 amino acids, that means you're going to have to have 1,500 codons, which means you're going to have roughly 4500 of these base pairs that code for it. Now, there are some notions that get confused a lot. So I went to the smallest level of our DNA right here. The level at which, well, this is RNA that I'm pointing to right there. But this is the smallest level of DNA."
+    },
+    {
+      "window_id": 27,
+      "start": 1268.86,
+      "end": 1314.26,
+      "n_segments": 12,
+      "text": "And that's the level at which the information is actually coded. But how does that relate to things like genes and chromosomes and things that you might talk about in other contexts? And so these base pairs, so let's say the 150 base pairs that coded for insulin, these make up a gene. So these 4,500 base pairs make up another gene. Now, all of the genes don't make proteins, but all of the proteins are made by genes. So let's say I have just a bunch of, let me just take a bunch of, I'm just making another A, G. And it goes down, down, down, and then you have a T, and a C, and a C."
+    },
+    {
+      "window_id": 28,
+      "start": 1314.26,
+      "end": 1360.98,
+      "n_segments": 16,
+      "text": "And let's say I have 4500 of these. These could code for a protein, or they could have all of these other kind of regulatory functions telling what other parts of the DNA should and should not be coded and how the DNA behaves. So it becomes super, super complex. But this kind of section of our DNA, this is what we refer to as a gene. This is what we refer to as a gene. And a gene can have anywhere, I mean, from a couple of hundreds of these base pairs or these bases to several thousand of these base pairs. Now, a gene is that part of our chromosome that codes for a particular protein or serves a certain function. Now, there are different versions of genes, right?"
+    },
+    {
+      "window_id": 29,
+      "start": 1360.98,
+      "end": 1410.7,
+      "n_segments": 17,
+      "text": "So a gene, so this could, it's a gross oversimplification. But let me be to say this is the gene for insulin, insulin. Now, there might be, you know, slight variations in how insulin can be coded for, and I'm kind of going out of my domain right here, because I don't know if that's true. And maybe I shouldn't just speak specifically about insulin. But it's coding for some protein, but there's maybe multiple different ways that that protein can be coded. Maybe instead of a T here, sometimes there's a C there, it still codes for the same protein. It doesn't change it quite enough, but that protein acts just a little bit different. It introduces, it has a little bit of, it's a slight variant, I'll use that word. Now, each variant of this gene is called an allele. A allele is a specific variant, specific variant"
+    },
+    {
+      "window_id": 30,
+      "start": 1413.74,
+      "end": 1461.58,
+      "n_segments": 17,
+      "text": "of your gene, variant of your gene. Now, if you take up, you know, you take these, this DNA chain, and you know, this chain over here, let's see, this is one base pair, and just so kind of, you know, this might be like, one base, there's another base, maybe this is an adenine, and then this would be a thymine over here in green. This is an adenine, this would be a thymine. If this is a, you know, if, if right here, this is a guanine, then right here would be a cytosine. This would be just a very small section. If I were to like zoom out, right? And let's say we have a big chain of DNA where each of these little dots are base pair that I'm drawing here. Maybe this section codes for gene one,"
+    },
+    {
+      "window_id": 31,
+      "start": 1462.06,
+      "end": 1508.74,
+      "n_segments": 21,
+      "text": "gene one, maybe, and then there's some noise or things that we haven't fully understood yet. And I want to be clear, just with the simple discussion of DNA, we're already kind of approaching the frontiers of what we know and what we don't know, because there's, DNA is hugely complex, and there's all of these feedback structures and certain genes tell you to code for other genes and not to code for other genes and to code under certain circumstances is hugely complex. So there's huge sections of DNA that we still don't understand what exactly they do. But then maybe they'll have another section here that codes for gene two. Maybe gene two is a little bit longer. Maybe it's a thousand base pairs. But then when you take all of these and you turn it into a, and then it kind of winds in on itself like this. Let me do it. So it'll wind up winding in on itself like this"
+    },
+    {
+      "window_id": 32,
+      "start": 1508.74,
+      "end": 1556.66,
+      "n_segments": 22,
+      "text": "and do all sorts of crazy things. Remember, this is the whole, you know, it completely bundles itself up, and then it looks something like that, then you get a chromosome, a chromosome. And just to get an idea of how large a chromosome is, compared to the actual base pairs, chromosome number one in the human genome. So we have 23 pairs. If you look at it inside of a nucleus, so let's say that's the nucleus, let's say this is the cell. The cell is much bigger than what I'm showing, but we have 23 pairs of chromosomes. We have 23 pairs of chromosomes, one, two, I won't do all of them. And you can actually see chromosomes in a not too expensive microscope. So we're already getting to a scale that we can start to look at. But the largest chromosome, which is chromosome number one in the human genome,"
+    },
+    {
+      "window_id": 33,
+      "start": 1556.66,
+      "end": 1602.26,
+      "n_segments": 19,
+      "text": "just to give an idea of how much information it's packing, that thing right there has 220 million base pairs. So when we're talking about, you know, sometimes people talk about chromosomes and genetics and genes and base pairs interchangeably, but it's very important to kind of get an idea of scale. These chromosomes are a super long strand of DNA that's all configured and bundled up, and it contains 220 million base pairs. So the actual elements that are coding for the information are unbelievably small, relative to the chromosome itself. But now that we understand a little bit, and actually I want to take a look back at this, because this is what, you know, this kind of blows my mind, that if you just take those little combinations of those amino acids, you can form these very intricate, very advanced structures"
+    },
+    {
+      "window_id": 34,
+      "start": 1602.26,
+      "end": 1649.06,
+      "n_segments": 19,
+      "text": "that we're still fully understanding how they actually interact with each other and regulate how all of our biological processes work. And what's even more amazing is that this scheme that I've talked about in this video, about DNA, the mRNA, the TRNA to these molecules, this is true for all of life on our planet. So we all share the same mechanism, you know, me and this plant, we're distant, we share that common root of that we all have DNA, as different as me and that, you know, roach that I might not like to be in the same root. We all share that same common root of DNA, and that all of it codes to proteins in this exact same way that there's this commonality amongst all life. That to me is mind-blowing, and even more mind-blowing is how these very complex shapes"
+    },
+    {
+      "window_id": 35,
+      "start": 1649.06,
+      "end": 1683.98,
+      "n_segments": 14,
+      "text": "are formed by this, you know, by the DNA. And this is in speculation, this is, I mean, you could, this is observed behavior that these very, I mean, this is a fascinating structure right here, but it's just based on 20 amino acid, you can almost be the amino acid as a Lagos, and you put the Lagos together, and just the chemical interactions form these fairly impressive structures right here. So now that we know a little bit about DNA and how it codes into protein, we can just take a little jump back and talk a little bit more about how variation is actually introduced into a population."
+    }
+  ]
+}
