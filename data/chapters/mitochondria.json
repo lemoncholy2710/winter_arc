@@ -1,0 +1,27 @@
+{
+  "lecture_id": "mitochondria",
+  "title": "Khan Academy - Mitochondria",
+  "settings": {
+    "smooth": 3,
+    "threshold_std": 0.0,
+    "min_chapter": 75.0
+  },
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Let's delve into the world of mitochondria, which are probably my fav…"
+    },
+    {
+      "start": 231,
+      "title": "even at the cellular level, that's kind of mind-boggling."
+    },
+    {
+      "start": 526,
+      "title": "This is the matrix."
+    },
+    {
+      "start": 763,
+      "title": "a picture of mitochondria, it seems to back up this textbook model of…"
+    }
+  ]
+}
