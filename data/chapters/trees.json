@@ -9,43 +9,53 @@
   "chapters": [
     {
       "start": 0,
-      "title": "In the last class we discussed hashing, we saw a few collision resolu…"
+      "title": "Resolution techniques, tree, trees",
+      "fallback_title": "In the last class we discussed hashing, we saw a few collision resolu…"
     },
     {
       "start": 127,
-      "title": "B is the parent of node D and E, by the same argument A is the parent…"
+      "title": "Parent, grand, ancestor",
+      "fallback_title": "B is the parent of node D and E, by the same argument A is the parent…"
     },
     {
       "start": 286,
-      "title": "generic term for these are also nodes of a tree, so a leaf is a node…"
+      "title": "Depth, level, degree",
+      "fallback_title": "generic term for these are also nodes of a tree, so a leaf is a node…"
     },
     {
       "start": 436,
-      "title": "subdivision of this division, and international is another one, so on…"
+      "title": "Environment, tree, file system",
+      "fallback_title": "subdivision of this division, and international is another one, so on…"
     },
     {
       "start": 533,
-      "title": "node are ordered, so what does that mean, that means that this is, we…"
+      "title": "Sub tree, binary, left",
+      "fallback_title": "node are ordered, so what does that mean, that means that this is, we…"
     },
     {
       "start": 963,
-      "title": "let us define a complete binary tree, right, so we are still at binar…"
+      "title": "Complete binary, children, node",
+      "fallback_title": "let us define a complete binary tree, right, so we are still at binar…"
     },
     {
       "start": 1064,
-      "title": "example of a complete binary tree, so we want to say at level I there…"
+      "title": "Binary tree, nodes, height",
+      "fallback_title": "example of a complete binary tree, so we want to say at level I there…"
     },
     {
       "start": 1603,
-      "title": "What is the minimum number of leaves it can have, what is the maximum…"
+      "title": "Internal nodes, leaves, subtree",
+      "fallback_title": "What is the minimum number of leaves it can have, what is the maximum…"
     },
     {
       "start": 1954,
-      "title": "you have seen for all the abstract data types till now, so these are…"
+      "title": "Position, positions, node",
+      "fallback_title": "you have seen for all the abstract data types till now, so these are…"
     },
     {
       "start": 2361,
-      "title": "trees, let us say unbounded trees for now, so this node has let us sa…"
+      "title": "Child, link list, children",
+      "fallback_title": "trees, let us say unbounded trees for now, so this node has let us sa…"
     }
   ]
 }

@@ -9,27 +9,33 @@
   "chapters": [
     {
       "start": 0,
-      "title": "Welcome to the first lecture on the course on programming data struct…"
+      "title": "Programming, recipe, steps",
+      "fallback_title": "Welcome to the first lecture on the course on programming data struct…"
     },
     {
       "start": 94,
-      "title": "A program could also be executed by a person."
+      "title": "Chairs, arrange, instance",
+      "fallback_title": "A program could also be executed by a person."
     },
     {
       "start": 345,
-      "title": "So the property that I want to compute is the greatest common divisor…"
+      "title": "Divisor, gcd, divides",
+      "fallback_title": "So the property that I want to compute is the greatest common divisor…"
     },
     {
       "start": 493,
-      "title": "So the naive way to do this would be to first list out all the factor…"
+      "title": "Factors, list, divide",
+      "fallback_title": "So the naive way to do this would be to first list out all the factor…"
     },
     {
       "start": 1309,
-      "title": "So we will come to these when we learn python syntax more formally."
+      "title": "Value, list, name",
+      "fallback_title": "So we will come to these when we learn python syntax more formally."
     },
     {
       "start": 1543,
-      "title": "and we are appending a value to it and getting a new value over that."
+      "title": "Steps, condition, writing",
+      "fallback_title": "and we are appending a value to it and getting a new value over that."
     }
   ]
 }

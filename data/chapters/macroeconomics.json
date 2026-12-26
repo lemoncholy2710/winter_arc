@@ -9,31 +9,38 @@
   "chapters": [
     {
       "start": 0,
-      "title": "Okay, let's let's start."
+      "title": "Macro, macroeconomics, micro",
+      "fallback_title": "Okay, let's let's start."
     },
     {
       "start": 251,
-      "title": "Every six months in which it tells you what the how this is the world…"
+      "title": "Wall street, morning, tools",
+      "fallback_title": "Every six months in which it tells you what the how this is the world…"
     },
     {
       "start": 444,
-      "title": "It's not a good thing to have lots of unemployment And what that seri…"
+      "title": "Recession, employment, low levels",
+      "fallback_title": "It's not a good thing to have lots of unemployment And what that seri…"
     },
     {
       "start": 589,
-      "title": "Not so fast Because I already showed you in the first picture that I…"
+      "title": "Inflation, percent, normal",
+      "fallback_title": "Not so fast Because I already showed you in the first picture that I…"
     },
     {
       "start": 823,
-      "title": "So there are different reasons but all of them are sort of different…"
+      "title": "Equity, interest rate, market",
+      "fallback_title": "So there are different reasons but all of them are sort of different…"
     },
     {
       "start": 1315,
-      "title": "Okay, you're very close one step more."
+      "title": "Fed, interest rate, recession",
+      "fallback_title": "Okay, you're very close one step more."
     },
     {
       "start": 1503,
-      "title": "Which is China China was very aggressive in the COVID uh policy, you…"
+      "title": "China, latin america, policy",
+      "fallback_title": "Which is China China was very aggressive in the COVID uh policy, you…"
     }
   ]
 }

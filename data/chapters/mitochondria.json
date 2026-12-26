@@ -9,19 +9,23 @@
   "chapters": [
     {
       "start": 0,
-      "title": "Let's delve into the world of mitochondria, which are probably my fav…"
+      "title": "Mitochondria, cells, cell",
+      "fallback_title": "Let's delve into the world of mitochondria, which are probably my fav…"
     },
     {
       "start": 231,
-      "title": "even at the cellular level, that's kind of mind-boggling."
+      "title": "Membrane, inner, porins",
+      "fallback_title": "even at the cellular level, that's kind of mind-boggling."
     },
     {
       "start": 526,
-      "title": "This is the matrix."
+      "title": "Mitochondria, mitochondrial dna, egg",
+      "fallback_title": "This is the matrix."
     },
     {
       "start": 763,
-      "title": "a picture of mitochondria, it seems to back up this textbook model of…"
+      "title": "Christie, inner membrane, model",
+      "fallback_title": "a picture of mitochondria, it seems to back up this textbook model of…"
     }
   ]
 }

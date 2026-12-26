@@ -9,47 +9,58 @@
   "chapters": [
     {
       "start": 0,
-      "title": "Let's get started."
+      "title": "Correct, analyze, programs",
+      "fallback_title": "Let's get started."
     },
     {
       "start": 105,
-      "title": "on YouTube videos, nobody's going to really want to wait that long."
+      "title": "Fibonacci, efficiency, recursive",
+      "fallback_title": "on YouTube videos, nobody's going to really want to wait that long."
     },
     {
       "start": 292,
-      "title": "we're going to today look at measuring how long our program takes wit…"
+      "title": "Module, system clock, sign function",
+      "fallback_title": "we're going to today look at measuring how long our program takes wit…"
     },
     {
       "start": 388,
-      "title": "OK."
+      "title": "Functions, loop, including",
+      "fallback_title": "OK."
     },
     {
       "start": 527,
-      "title": "So here's the, this is basically some lines of code in a file."
+      "title": "Fan height, function, celsius",
+      "fallback_title": "So here's the, this is basically some lines of code in a file."
     },
     {
       "start": 713,
-      "title": "That's a function of the input."
+      "title": "Took seconds, input, guess",
+      "fallback_title": "That's a function of the input."
     },
     {
       "start": 902,
-      "title": "So some things to notice about timing."
+      "title": "Running, timing, algorithms",
+      "fallback_title": "So some things to notice about timing."
     },
     {
       "start": 1089,
-      "title": "And we're going to say that all of these really basic operations can…"
+      "title": "Unit, negative seconds, celsius",
+      "fallback_title": "And we're going to say that all of these really basic operations can…"
     },
     {
       "start": 1226,
-      "title": "That's one operation."
+      "title": "Operations, plus, equals",
+      "fallback_title": "That's one operation."
     },
     {
       "start": 1559,
-      "title": "on the previous line."
+      "title": "Input, increases, operations",
+      "fallback_title": "on the previous line."
     },
     {
       "start": 1847,
-      "title": "We saw the square was a little bit unpredictable when the input was p…"
+      "title": "Functions, timing, input",
+      "fallback_title": "We saw the square was a little bit unpredictable when the input was p…"
     }
   ]
 }
