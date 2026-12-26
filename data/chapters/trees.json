@@ -2,9 +2,9 @@
   "lecture_id": "trees",
   "title": "Lecture - 6 Trees",
   "settings": {
-    "smooth": 2,
-    "threshold_std": 0.5,
-    "min_chapter": 90.0
+    "smooth": 3,
+    "threshold_std": 0.0,
+    "min_chapter": 75.0
   },
   "chapters": [
     {
@@ -32,12 +32,20 @@
       "title": "let us define a complete binary tree, right, so we are still at binar…"
     },
     {
+      "start": 1064,
+      "title": "example of a complete binary tree, so we want to say at level I there…"
+    },
+    {
+      "start": 1603,
+      "title": "What is the minimum number of leaves it can have, what is the maximum…"
+    },
+    {
       "start": 1954,
       "title": "you have seen for all the abstract data types till now, so these are…"
     },
     {
-      "start": 2149,
-      "title": "p given a particular position, return to me the children of this node…"
+      "start": 2361,
+      "title": "trees, let us say unbounded trees for now, so this node has let us sa…"
     }
   ]
 }

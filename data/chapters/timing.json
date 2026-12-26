@@ -2,9 +2,9 @@
   "lecture_id": "timing",
   "title": "MIT OCW - Lecture 21: Timing Programs and Counting Operations",
   "settings": {
-    "smooth": 2,
-    "threshold_std": 0.5,
-    "min_chapter": 90.0
+    "smooth": 3,
+    "threshold_std": 0.0,
+    "min_chapter": 75.0
   },
   "chapters": [
     {
@@ -20,16 +20,16 @@
       "title": "we're going to today look at measuring how long our program takes wit…"
     },
     {
-      "start": 433,
-      "title": "for Celsius temperature and converts it to Fahrenheit."
+      "start": 388,
+      "title": "OK."
     },
     {
       "start": 527,
       "title": "So here's the, this is basically some lines of code in a file."
     },
     {
-      "start": 667,
-      "title": "So I'll show you what that looks like."
+      "start": 713,
+      "title": "That's a function of the input."
     },
     {
       "start": 902,
@@ -38,6 +38,18 @@
     {
       "start": 1089,
       "title": "And we're going to say that all of these really basic operations can…"
+    },
+    {
+      "start": 1226,
+      "title": "That's one operation."
+    },
+    {
+      "start": 1559,
+      "title": "on the previous line."
+    },
+    {
+      "start": 1847,
+      "title": "We saw the square was a little bit unpredictable when the input was p…"
     }
   ]
 }

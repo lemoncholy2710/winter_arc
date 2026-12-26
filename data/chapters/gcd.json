@@ -2,9 +2,9 @@
   "lecture_id": "gcd",
   "title": "NPTEL - Lecture 1: Algorithms and Programming - Simple GCD",
   "settings": {
-    "smooth": 2,
-    "threshold_std": 0.5,
-    "min_chapter": 90.0
+    "smooth": 3,
+    "threshold_std": 0.0,
+    "min_chapter": 75.0
   },
   "chapters": [
     {
@@ -12,8 +12,8 @@
       "title": "Welcome to the first lecture on the course on programming data struct…"
     },
     {
-      "start": 142,
-      "title": "For instance, you might want to say that arrange the chairs in eight…"
+      "start": 94,
+      "title": "A program could also be executed by a person."
     },
     {
       "start": 345,
@@ -24,8 +24,8 @@
       "title": "So the naive way to do this would be to first list out all the factor…"
     },
     {
-      "start": 1356,
-      "title": "We need i to run from one to n."
+      "start": 1309,
+      "title": "So we will come to these when we learn python syntax more formally."
     },
     {
       "start": 1543,
