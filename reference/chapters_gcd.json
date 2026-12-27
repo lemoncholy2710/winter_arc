@@ -1,5 +1,5 @@
 {
-  "lecture_id": "intro-python-gcd",
+  "lecture_id": "gcd",
   "chapters": [
     {"start": 0, "title": "Course introduction"},
     {"start": 34, "title": "What is an algorithm?"},
