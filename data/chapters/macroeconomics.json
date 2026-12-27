@@ -1,0 +1,46 @@
+{
+  "lecture_id": "macroeconomics",
+  "title": "MIT OCW - Lecture 1: Introduction to 14.02 Principles of Macroeconomics",
+  "settings": {
+    "smooth": 3,
+    "threshold_std": 0.0,
+    "min_chapter": 75.0
+  },
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Macro, macroeconomics, micro",
+      "fallback_title": "Okay, let's let's start."
+    },
+    {
+      "start": 251,
+      "title": "Wall street, morning, tools",
+      "fallback_title": "Every six months in which it tells you what the how this is the world…"
+    },
+    {
+      "start": 444,
+      "title": "Recession, employment, low levels",
+      "fallback_title": "It's not a good thing to have lots of unemployment And what that seri…"
+    },
+    {
+      "start": 589,
+      "title": "Inflation, percent, normal",
+      "fallback_title": "Not so fast Because I already showed you in the first picture that I…"
+    },
+    {
+      "start": 823,
+      "title": "Equity, interest rate, market",
+      "fallback_title": "So there are different reasons but all of them are sort of different…"
+    },
+    {
+      "start": 1315,
+      "title": "Fed, interest rate, recession",
+      "fallback_title": "Okay, you're very close one step more."
+    },
+    {
+      "start": 1503,
+      "title": "China, latin america, policy",
+      "fallback_title": "Which is China China was very aggressive in the COVID uh policy, you…"
+    }
+  ]
+}

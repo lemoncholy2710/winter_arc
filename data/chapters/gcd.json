@@ -1,0 +1,41 @@
+{
+  "lecture_id": "gcd",
+  "title": "NPTEL - Lecture 1: Algorithms and Programming - Simple GCD",
+  "settings": {
+    "smooth": 3,
+    "threshold_std": 0.0,
+    "min_chapter": 75.0
+  },
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Programming, recipe, steps",
+      "fallback_title": "Welcome to the first lecture on the course on programming data struct…"
+    },
+    {
+      "start": 94,
+      "title": "Chairs, arrange, instance",
+      "fallback_title": "A program could also be executed by a person."
+    },
+    {
+      "start": 345,
+      "title": "Divisor, gcd, divides",
+      "fallback_title": "So the property that I want to compute is the greatest common divisor…"
+    },
+    {
+      "start": 493,
+      "title": "Factors, list, divide",
+      "fallback_title": "So the naive way to do this would be to first list out all the factor…"
+    },
+    {
+      "start": 1309,
+      "title": "Value, list, name",
+      "fallback_title": "So we will come to these when we learn python syntax more formally."
+    },
+    {
+      "start": 1543,
+      "title": "Steps, condition, writing",
+      "fallback_title": "and we are appending a value to it and getting a new value over that."
+    }
+  ]
+}
