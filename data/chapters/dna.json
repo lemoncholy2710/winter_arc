@@ -9,7 +9,7 @@
   "chapters": [
     {
       "start": 0,
-      "title": "Helix, double, bridges",
+      "title": "Double helix, magenta side, dna takes",
       "fallback_title": "I'm sure many of y'all have already heard of the molecule DNA and it…"
     },
     {
@@ -24,7 +24,7 @@
     },
     {
       "start": 525,
-      "title": "R-n-a, dna, uracil",
+      "title": "R-n-a, ribonucleic acid, building blocks",
       "fallback_title": "I'm just making up stuff, t, a."
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "start": 853,
-      "title": "Amino acid, mrna molecule, pull",
+      "title": "Amino acid, mrna molecule, trna molecules",
       "fallback_title": "And I should look these up."
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "start": 1177,
-      "title": "Base pairs, gene, genes",
+      "title": "Base pairs, gene, amino acids",
       "fallback_title": "being able to perform the function that it needs to perform in our sy…"
     }
   ]
