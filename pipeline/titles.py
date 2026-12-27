@@ -60,7 +60,12 @@ whom why will with would yeah yes you your yours example next going say called b
 lecture course today suppose consider gonna sort something someone able first second third two three four five six
 talking talk seen pretty fast care people anything understand understanding saying thinking looking doing happen
 happens little bit lot different particular certain actually already always never still maybe quite taking put puts
-give gives given time times back last class come comes came tell told ten year years minutes""".split())
+give gives given time times back last class come comes came tell told ten year years minutes
+board boards chalk slide slides screen draw draws drew drawing drawn write writes wrote written writing erase
+diagram picture figure page front hand hold holding stand pick picked picking start starts started starting
+stuff guys guy folks everybody everyone question questions answer answers problem problems part parts point points
+number numbers case cases real value values change changes changed new old high low big small long short good bad
+easy hard simple whole entire per""".split())
 
 
 def tokens(text: str) -> list:
@@ -88,7 +93,7 @@ def keyword_titles(all_texts: list) -> list:
     n = len(docs)
     titles = []
     for d in docs:
-        scored = sorted(((c * math.log((n + 1) / (df[p] + 0.5)) * (1.5 if " " in p else 1.0), p)
+        scored = sorted(((c * math.log((n + 1) / (df[p] + 0.5)) * (2.5 if " " in p else 1.0), p)
                          for p, c in d.items() if c >= 2), reverse=True)
         chosen = []
         for _, p in scored:

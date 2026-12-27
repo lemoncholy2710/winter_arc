@@ -9,22 +9,22 @@
   "chapters": [
     {
       "start": 0,
-      "title": "Mitochondria, cells, cell",
+      "title": "Mitochondria, membrane-bound nucleus, atp factories",
       "fallback_title": "Let's delve into the world of mitochondria, which are probably my fav…"
     },
     {
       "start": 231,
-      "title": "Membrane, inner, porins",
+      "title": "Inner membrane, surface area, intermembrane space",
       "fallback_title": "even at the cellular level, that's kind of mind-boggling."
     },
     {
       "start": 526,
-      "title": "Mitochondria, mitochondrial dna, egg",
+      "title": "Mitochondrial dna, mitochondria, egg",
       "fallback_title": "This is the matrix."
     },
     {
       "start": 763,
-      "title": "Christie, inner membrane, model",
+      "title": "Christie, inner membrane, space inside",
       "fallback_title": "a picture of mitochondria, it seems to back up this textbook model of…"
     }
   ]

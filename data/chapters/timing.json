@@ -19,7 +19,7 @@
     },
     {
       "start": 292,
-      "title": "Module, system clock, sign function",
+      "title": "System clock, sign function, module",
       "fallback_title": "we're going to today look at measuring how long our program takes wit…"
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "start": 527,
-      "title": "Fan height, function, celsius",
+      "title": "Fan height, function, zero seconds",
       "fallback_title": "So here's the, this is basically some lines of code in a file."
     },
     {
@@ -39,22 +39,22 @@
     },
     {
       "start": 902,
-      "title": "Running, timing, algorithms",
+      "title": "Timing programs, green check, running",
       "fallback_title": "So some things to notice about timing."
     },
     {
       "start": 1089,
-      "title": "Unit, negative seconds, celsius",
+      "title": "Negative seconds, total plus, assignment statement",
       "fallback_title": "And we're going to say that all of these really basic operations can…"
     },
     {
       "start": 1226,
-      "title": "Operations, plus, equals",
+      "title": "Plus equals, operations, counter",
       "fallback_title": "That's one operation."
     },
     {
       "start": 1559,
-      "title": "Input, increases, operations",
+      "title": "Input increases, steady state, operations",
       "fallback_title": "on the previous line."
     },
     {

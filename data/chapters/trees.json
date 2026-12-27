@@ -14,17 +14,17 @@
     },
     {
       "start": 127,
-      "title": "Parent, grand, ancestor",
+      "title": "Grand parent, ancestor, siblings",
       "fallback_title": "B is the parent of node D and E, by the same argument A is the parent…"
     },
     {
       "start": 286,
-      "title": "Depth, level, degree",
+      "title": "Depth, level, division sales",
       "fallback_title": "generic term for these are also nodes of a tree, so a leaf is a node…"
     },
     {
       "start": 436,
-      "title": "Environment, tree, file system",
+      "title": "File system, environment, tree",
       "fallback_title": "subdivision of this division, and international is another one, so on…"
     },
     {
@@ -44,17 +44,17 @@
     },
     {
       "start": 1603,
-      "title": "Internal nodes, leaves, subtree",
+      "title": "Internal nodes, left subtree, leaves",
       "fallback_title": "What is the minimum number of leaves it can have, what is the maximum…"
     },
     {
       "start": 1954,
-      "title": "Position, positions, node",
+      "title": "Position, left child, positions",
       "fallback_title": "you have seen for all the abstract data types till now, so these are…"
     },
     {
       "start": 2361,
-      "title": "Child, link list, children",
+      "title": "Link list, child, children",
       "fallback_title": "trees, let us say unbounded trees for now, so this node has let us sa…"
     }
   ]

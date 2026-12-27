@@ -9,17 +9,17 @@
   "chapters": [
     {
       "start": 0,
-      "title": "Programming, recipe, steps",
+      "title": "Programming language, recipe, steps",
       "fallback_title": "Welcome to the first lecture on the course on programming data struct…"
     },
     {
       "start": 94,
-      "title": "Chairs, arrange, instance",
+      "title": "Square root, chairs, arrange",
       "fallback_title": "A program could also be executed by a person."
     },
     {
       "start": 345,
-      "title": "Divisor, gcd, divides",
+      "title": "Common divisor, gcd, divides",
       "fallback_title": "So the property that I want to compute is the greatest common divisor…"
     },
     {
@@ -29,12 +29,12 @@
     },
     {
       "start": 1309,
-      "title": "Value, list, name",
+      "title": "Empty list, name, names",
       "fallback_title": "So we will come to these when we learn python syntax more formally."
     },
     {
       "start": 1543,
-      "title": "Steps, condition, writing",
+      "title": "Steps, condition, repeated",
       "fallback_title": "and we are appending a value to it and getting a new value over that."
     }
   ]
