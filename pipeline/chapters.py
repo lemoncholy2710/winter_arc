@@ -89,11 +89,11 @@ def mmss(seconds: float) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     parser.add_argument("--only", nargs="+", metavar="ID", help="only these lecture ids")
-    parser.add_argument("--smooth", type=int, default=2,
-                        help="windows averaged on each side of a gap; 1 = no smoothing (default 2)")
-    parser.add_argument("--threshold", type=float, default=0.5,
-                        help="how far below the average a dip must be, in standard deviations (default 0.5)")
-    parser.add_argument("--min-chapter", type=float, default=90.0, help="shortest allowed chapter in seconds (default 90)")
+    parser.add_argument("--smooth", type=int, default=3,
+                        help="windows averaged on each side of a gap; 1 = no smoothing (default 3, tuned on Day 9)")
+    parser.add_argument("--threshold", type=float, default=0.0,
+                        help="how far below the average a dip must be, in standard deviations (default 0.0, tuned on Day 9)")
+    parser.add_argument("--min-chapter", type=float, default=75.0, help="shortest allowed chapter in seconds (default 75, tuned on Day 9)")
     parser.add_argument("--out-dir", default=str(DEFAULT_OUT_DIR))
     args = parser.parse_args()
     if args.smooth < 1:
