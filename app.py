@@ -33,7 +33,7 @@ def load_chapters(lecture_id, segs):
     for c in json.loads(path.read_text(encoding="utf-8"))["chapters"]:
         title = c.get("title") or next(
             (t for s, t in segs[lecture_id] if s >= c["start"]), "")[:60]
-        out.append((int(c["start"]), title))
+        out.append((int(c["start"]), title, c.get("fallback_title", "")))
     return out
 
 
@@ -51,10 +51,11 @@ with st.sidebar:
     chapters = load_chapters(pick, segs)
     if not chapters:
         st.caption("No chapters for this lecture yet.")
-    for n, (start, title) in enumerate(chapters):
+    for n, (start, title, first) in enumerate(chapters):
         st.button(f"{mmss(start)}  {title}", key=f"ch-{pick}-{n}",
                   on_click=play, args=(pick, start))
-
+        if first:
+            st.caption(first[:90])
 query = st.text_input("Search the lectures", placeholder="e.g. binary tree")
 player = st.container()
 

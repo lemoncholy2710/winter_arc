@@ -64,7 +64,7 @@ TODO: Whisper word error rate for tiny, base and small (Nidhi)
 - Search matches exact words (BM25), so it can't find synonyms or paraphrases; semantic search is planned
 - Transcripts come from the Whisper `base` model and contain mistakes, mostly on technical terms (for example "linear probing" came out as "linear program"), so a search for the correct term can miss a segment
 - Segments are only a few seconds long, so several results from the same lecture can sit right next to each other
-- Chapter titles are keyword-based (for example "Divisor, gcd, divides"); an optional LLM title mode exists but was not run
+- Chapter titles are keyword-based (for example "Divisor, gcd, divides"); they can be generic or pick up Whisper errors ("Board", "free-bited diagram" on an unseen lecture); an optional LLM title mode exists but was not run
 - Chapter detection was scored on only three lectures
 - Only English lectures are supported; Hinglish was left out
 - The database (`lectures.db`) is not stored in the repo, so it has to be built with `create_db.py` and `load_json.py` before the app is run
