@@ -1,0 +1,12 @@
+[
+  {"id": "B1", "question": "What is an internal node?", "lecture_id": "trees", "answer_time": "05:13", "type": "keyword"},
+  {"id": "B2", "question": "What is the maximum number of nodes at level i in a binary tree??", "lecture_id": "trees", "answer_time": "23:13", "type": "paraphrase"},
+  {"id": "B3", "question": "What is the idea of memoization?", "lecture_id": "timing", "answer_time": "02:58", "type": "keyword"},
+  {"id": "B4", "question": "Which module do we need to use to time the start and end of a function?", "lecture_id": "timing", "answer_time": "05:40", "type": "paraphrase"},
+  {"id": "B5", "question": "What is greatest common divisor?", "lecture_id": "gcd", "answer_time": "05:51", "type": "keyword"},
+  {"id": "B6", "question": "What is the collection of values with a particular structure known as?", "lecture_id": "gcd", "answer_time": "23:39", "type": "paraphrase"},
+  {"id": "B7", "question": "What is SPX 500?", "lecture_id": "macroeconomics", "answer_time": "15:41", "type": "keyword"},
+  {"id": "B8", "question": "Which branch of economics involves studying how an economy functions as a whole?", "lecture_id": "macroeconomics", "answer_time": "01:10", "type": "paraphrase"},
+  {"id": "B9", "question": "What is a gene?", "lecture_id": "dna", "answer_time": "22:30", "type": "keyword"},
+  {"id": "B10", "question": "What is termed as the currency for the energy of a cell?", "lecture_id": "mitochondria", "answer_time": "01:48", "type": "paraphrase"}
+]
