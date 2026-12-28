@@ -1,0 +1,43 @@
+# Day 14: technical words, one per line (lowercase, after the same cleaning as the WER script).
+# Used by evaluation/analyze_errors.py to compare how often Whisper gets technical words wrong.
+# Lines starting with # are ignored. Edit this list: add terms you see in the lectures, remove ones that are everyday words.
+gcd
+divisor
+divisors
+factor
+factors
+remainder
+algorithm
+algorithms
+tree
+trees
+node
+nodes
+leaf
+leaves
+binary
+parent
+child
+children
+root
+subtree
+internal
+height
+depth
+level
+function
+functions
+wrapper
+parameter
+parameters
+memoization
+recursive
+recursion
+loop
+ln
+log
+sum
+mysum
+input
+operations
+fibonacci

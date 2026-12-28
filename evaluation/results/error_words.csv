@@ -1,0 +1,105 @@
+model,reference_words,whisper_words,times,kind
+tiny,right,,8,filler word
+tiny,i,height,4,other
+tiny,nodes,,3,technical term
+tiny,,my,3,spelling variant
+tiny,mysum,sum,3,spelling variant
+tiny,they,there,2,other
+tiny,gcd,gct,2,technical term
+tiny,we,well,2,other
+tiny,will,,2,other
+tiny,yeah,,1,filler word
+tiny,okay now whats,now what is,1,other
+tiny,,a,1,other
+tiny,any,need,1,other
+tiny,a,this,1,other
+tiny,,thing,1,other
+tiny,with me so lets,agree so let us,1,other
+tiny,of,off,1,other
+tiny,pieces cut off some,,1,other
+tiny,2,,1,number
+tiny,i,and,1,other
+tiny,,want,1,other
+tiny,wanna,to,1,other
+tiny,l_n,ln,1,spelling variant
+tiny,grab,,1,other
+tiny,1000 10000 and so on,1 10 1 10 1,1,number
+tiny,okay,,1,filler word
+tiny,you know,,1,filler word
+tiny,how,,1,other
+tiny,you,tend,1,filler word
+tiny,know 10,,1,number
+tiny,its,,1,other
+tiny,okay,ok,1,spelling variant
+tiny,we,with,1,other
+tiny,actually had to wait,,1,other
+tiny,different,,1,other
+tiny,bigger than,because an,1,other
+tiny,m evenly,an evening,1,other
+tiny,in,return,1,other
+tiny,turn,,1,other
+tiny,get a remainder of 0 we,,1,technical term
+tiny,14,40,1,number
+tiny,by,to,1,other
+tiny,2 is,,1,number
+tiny,factor,factors,1,technical term
+tiny,down,on,1,other
+tiny,numbers here which dont,,1,other
+base,right,,6,filler word
+base,,my,3,spelling variant
+base,mysum,sum,3,spelling variant
+base,you know,,2,filler word
+base,gcd,gct,2,technical term
+base,yeah,,1,filler word
+base,okay now whats,now what is,1,other
+base,,let,1,other
+base,lets,us,1,other
+base,there,they,1,other
+base,i,,1,other
+base,,want,1,other
+base,wanna,to,1,other
+base,the name,,1,other
+base,l_n,ln,1,spelling variant
+base,grab,,1,other
+base,and,,1,other
+base,okay,,1,filler word
+base,how,,1,other
+base,its,,1,other
+base,okay,ok,1,spelling variant
+base,we actually had to wait,,1,other
+base,different,,1,other
+base,evenly,even,1,other
+base,by,,1,other
+base,down,on,1,other
+base,numbers here which dont,,1,other
+small,right,,8,filler word
+small,,my,3,spelling variant
+small,mysum,sum,3,spelling variant
+small,you know,,2,filler word
+small,gcd,gct,2,technical term
+small,right and,,1,other
+small,yeah,,1,filler word
+small,okay now whats,now what is,1,other
+small,suitable,,1,other
+small,so,,1,filler word
+small,,let,1,other
+small,lets,us,1,other
+small,of,off,1,other
+small,at most they were,,1,other
+small,,nodes,1,other
+small,there,they,1,other
+small,i,,1,other
+small,,want,1,other
+small,wanna,to,1,other
+small,l_n,ln,1,spelling variant
+small,a,,1,other
+small,grab,,1,other
+small,and,,1,other
+small,okay,,1,filler word
+small,how,,1,other
+small,okay,ok,1,spelling variant
+small,we actually had to wait,,1,other
+small,,do,1,other
+small,dont,not,1,other
+small,evenly,even,1,other
+small,numbers here which dont,,1,other
