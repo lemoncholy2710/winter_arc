@@ -1,0 +1,72 @@
+[
+  {
+    "id": "A1",
+    "question": "What structure do the phospholipids of the mitochondria membranes form?",
+    "lecture_id": "mitochondria",
+    "answer_time": "04:28",
+    "type": "keyword"
+  },
+  {
+    "id": "A2",
+    "question": "How does the molecule that carries the copy of a gene differ from DNA in its letters?",
+    "lecture_id": "dna",
+    "answer_time": "09:29",
+    "type": "paraphrase"
+  },
+  {
+    "id": "A3",
+    "question": "Which base does adenine pair with?",
+    "lecture_id": "dna",
+    "answer_time": "04:17",
+    "type": "keyword"
+  },
+  {
+    "id": "A4",
+    "question": "What inflation rate do central banks in rich countries consider healthy?",
+    "lecture_id": "macroeconomics",
+    "answer_time": "09:56",
+    "type": "paraphrase"
+  },
+  {
+    "id": "A5",
+    "question": "What is the main tool central banks have to deal with inflation?",
+    "lecture_id": "macroeconomics",
+    "answer_time": "14:03",
+    "type": "keyword"
+  },
+  {
+    "id": "A6",
+    "question": "Why is the search for a number's divisors limited to a finite range?",
+    "lecture_id": "gcd",
+    "answer_time": "09:47",
+    "type": "paraphrase"
+  },
+  {
+    "id": "A7",
+    "question": "What is the naive method of listing out all the factors of both numbers?",
+    "lecture_id": "gcd",
+    "answer_time": "08:13",
+    "type": "keyword"
+  },
+  {
+    "id": "A8",
+    "question": "Why does saving results in a dictionary make the Fibonacci program so much faster?",
+    "lecture_id": "timing",
+    "answer_time": "03:05",
+    "type": "paraphrase"
+  },
+  {
+    "id": "A9",
+    "question": "What is the difference between an ancestor and a grandparent in a tree?",
+    "lecture_id": "trees",
+    "answer_time": "02:43",
+    "type": "keyword"
+  },
+  {
+    "id": "A10",
+    "question": "In a binary tree, how does the count of nodes with no children compare to the count of nodes that have children?",
+    "lecture_id": "trees",
+    "answer_time": "26:55",
+    "type": "paraphrase"
+  }
+]
