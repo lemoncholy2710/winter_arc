@@ -9,10 +9,11 @@ A lecture-video navigator that auto-generates chapters and searchable transcript
 - Auto-generated chapters: topic shifts found from sentence embeddings, with keyword titles
 - Streamlit app: search, chapter sidebar, click a result or a transcript line and the video plays from that second
 - One command from a YouTube link to chapters: `python lecture_to_chapters.py "<url>" --lecture-id <id>`
+- Semantic and hybrid search (multilingual embeddings with cosine similarity, combined with BM25 by reciprocal rank fusion), evaluated offline on 20 test questions
 
 ## Planned
-- Semantic and hybrid search
-- Measured search accuracy (top 3 hits on 20 test questions)
+- Semantic and hybrid search inside the app
+- Deployment on Streamlit Community Cloud
 
 ## How to run
 1. Install the libraries:
@@ -45,6 +46,8 @@ To transcribe the lectures again from scratch, run `python process_all.py`.
 - `app.py`: Streamlit app
 - `evaluation/`: Whisper model comparison and chapter scoring (`eval_chapters.py`)
 - `reference/`: hand-written reference texts and hand-labelled chapter boundaries
+- `semantic.py`: semantic search (embeddings and cosine similarity)
+- `evaluation/search_eval.py`: top-3 hit rate for keyword, semantic and hybrid search
 
 ## Results
 Chapter detection against hand-labelled boundaries. A detected boundary counts if it is within 60 s of a real one. Settings were tuned on trees and gcd only; timing was held out and scored once.
@@ -55,9 +58,37 @@ Chapter detection against hand-labelled boundaries. A detected boundary counts i
 | gcd (tuned) | 100% | 56% | 71% |
 | timing (held out) | 60% | 75% | 67% |
 
+Only trees, gcd and timing have hand-labelled chapters, so the smoothing comparison covers only those three; dna, macroeconomics and mitochondria are unscored.
 With only three lectures, one boundary moves the percentages a lot.
 
-TODO: Whisper word error rate for tiny, base and small (Nidhi)
+### Search accuracy
+20 test questions (10 each from Bhavya and Nidhi, half keyword-style and half paraphrased). A result counts as a hit if it is in the right lecture and starts within 30 s of the answer; top 3 results count.
+
+| Questions | Keyword (BM25) | Semantic | Hybrid |
+|---|---|---|---|
+| All 20 | 15/20 | 16/20 | 16/20 |
+| Keyword-style (10) | 10/10 | 9/10 | 9/10 |
+| Paraphrased (10) | 5/10 | 7/10 | 7/10 |
+
+Semantic and hybrid search help on paraphrased questions and not on keyword-style ones. With 20 questions, one question is 5 percentage points. Measured on Colab; the app itself uses keyword search only.
+
+| Whisper model | WER | Speed (x realtime) |
+|---|---|---|
+| tiny | 8.8% | 12.0 |
+| base | 4.7% | 6.3 |
+| small | 5.5% | 1.5 |
+
+Measured on 6 minutes of hand-corrected transcripts (3 clips: trees_1300s, timing_600s, gcd_600s).
+
+Per clip (WER %):
+
+| Clip | tiny | base | small |
+|---|---|---|---|
+| trees_1300s | 10.0% | 3.9% | 6.7% |
+| timing_600s | 8.5% | 7.6% | 7.4% |
+| gcd_600s | 8.0% | 2.6% | 2.8% |
+
+base had the lowest word error rate overall; small was not better and ran slower.
 
 ## Known limits
 - The page can't follow the video, so there is no highlighting while it plays; each result and transcript line links to its timestamp instead
@@ -68,6 +99,8 @@ TODO: Whisper word error rate for tiny, base and small (Nidhi)
 - Chapter detection was scored on only three lectures
 - Only English lectures are supported; Hinglish was left out
 - The database (`lectures.db`) is not stored in the repo, so it has to be built with `create_db.py` and `load_json.py` before the app is run
+- The app uses keyword search only; semantic and hybrid search were evaluated but are not in the app yet
+- Search accuracy was measured on only 20 questions
 
 ## Team
 Bhavya and Nidhi
