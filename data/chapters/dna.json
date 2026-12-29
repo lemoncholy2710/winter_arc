@@ -1,0 +1,51 @@
+{
+  "lecture_id": "dna",
+  "title": "Khan Academy - DNA",
+  "settings": {
+    "smooth": 3,
+    "threshold_std": 0.0,
+    "min_chapter": 75.0
+  },
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Double helix, magenta side, dna takes",
+      "fallback_title": "I'm sure many of y'all have already heard of the molecule DNA and it…"
+    },
+    {
+      "start": 195,
+      "title": "Adenine, guanine, thymine",
+      "fallback_title": "Now, what allows us to code information is that the make up, the bloc…"
+    },
+    {
+      "start": 381,
+      "title": "Base pairs, billion, human",
+      "fallback_title": "And yeah, I mean, it's like, you know, how does that turn into me?"
+    },
+    {
+      "start": 525,
+      "title": "R-n-a, ribonucleic acid, building blocks",
+      "fallback_title": "I'm just making up stuff, t, a."
+    },
+    {
+      "start": 712,
+      "title": "Amino acids, combinations, possibilities",
+      "fallback_title": "so we had to get him a formula that was just pure amino acids, just a…"
+    },
+    {
+      "start": 853,
+      "title": "Amino acid, mrna molecule, trna molecules",
+      "fallback_title": "And I should look these up."
+    },
+    {
+      "start": 1084,
+      "title": "Amino acids, insulin, fold",
+      "fallback_title": "And then the chain of amino acids starts to bend around."
+    },
+    {
+      "start": 1177,
+      "title": "Base pairs, gene, amino acids",
+      "fallback_title": "being able to perform the function that it needs to perform in our sy…"
+    }
+  ]
+}

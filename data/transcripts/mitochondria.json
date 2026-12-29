@@ -1,0 +1,1032 @@
+{
+  "lecture_id": "mitochondria",
+  "title": "Khan Academy - Mitochondria",
+  "url": "https://youtu.be/i1dAnpSFbyI",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.32,
+      "text": "Let's delve into the world of mitochondria, which are probably my favorite organelle."
+    },
+    {
+      "start": 7.32,
+      "end": 11.0,
+      "text": "So let's just have a little review of what mitochondria are, and then we can delve a little"
+    },
+    {
+      "start": 11.0,
+      "end": 13.48,
+      "text": "bit deeper into their structure."
+    },
+    {
+      "start": 13.48,
+      "end": 18.4,
+      "text": "So let's just think about a cell, not just any cell, but a eukaryotic cell."
+    },
+    {
+      "start": 18.4,
+      "end": 20.52,
+      "text": "So that's the cellular membrane."
+    },
+    {
+      "start": 20.52,
+      "end": 25.2,
+      "text": "And when people say a eukaryote or eukaryotic cell, they most typically say, oh, that must"
+    },
+    {
+      "start": 25.2,
+      "end": 30.24,
+      "text": "have a, that must have its nuclear DNA in a membrane-bound nucleus."
+    },
+    {
+      "start": 30.24,
+      "end": 31.28,
+      "text": "And that would be true."
+    },
+    {
+      "start": 31.28,
+      "end": 33.6,
+      "text": "So let's draw our membrane-bound nucleus."
+    },
+    {
+      "start": 33.6,
+      "end": 35.2,
+      "text": "That's our nuclear membrane."
+    },
+    {
+      "start": 35.2,
+      "end": 38.04,
+      "text": "You have your DNA in here."
+    },
+    {
+      "start": 38.04,
+      "end": 40.32,
+      "text": "So let's draw some DNA."
+    },
+    {
+      "start": 40.32,
+      "end": 44.48,
+      "text": "But when we talk about eukaryotic cells, we're not just talking about a membrane-bound"
+    },
+    {
+      "start": 44.48,
+      "end": 45.48,
+      "text": "nucleus."
+    },
+    {
+      "start": 45.48,
+      "end": 47.8,
+      "text": "We're also talking about other membrane-bound organelles."
+    },
+    {
+      "start": 47.8,
+      "end": 51.86,
+      "text": "And in a close, and a close second place for a membrane-bound structure that is very"
+    },
+    {
+      "start": 51.86,
+      "end": 55.42,
+      "text": "important to the cell, would be the mitochondria."
+    },
+    {
+      "start": 55.42,
+      "end": 58.74,
+      "text": "So let's draw some mitochondria right over here."
+    },
+    {
+      "start": 58.74,
+      "end": 61.78,
+      "text": "So I'll talk a little bit more about what these little squiggly lines that I'm drawing"
+    },
+    {
+      "start": 61.78,
+      "end": 64.06,
+      "text": "inside of the mitochondria are."
+    },
+    {
+      "start": 64.06,
+      "end": 67.82,
+      "text": "This is actually a little bit more of a textbook visualization, as we'll learn in a few minutes"
+    },
+    {
+      "start": 67.82,
+      "end": 72.06,
+      "text": "or seconds that we now have more sophisticated visualizations of what's actually going on"
+    },
+    {
+      "start": 72.06,
+      "end": 73.06,
+      "text": "inside of a mitochondria."
+    },
+    {
+      "start": 73.06,
+      "end": 75.3,
+      "text": "But we actually haven't answered all of our questions."
+    },
+    {
+      "start": 75.3,
+      "end": 80.18,
+      "text": "But you might have already learned that might, so let me make it clear, these are mitochondria."
+    },
+    {
+      "start": 80.18,
+      "end": 81.18,
+      "text": "It's a plural."
+    },
+    {
+      "start": 81.18,
+      "end": 84.14,
+      "text": "If we're just talking about one of them, we're talking about a mitochondrion."
+    },
+    {
+      "start": 84.14,
+      "end": 86.26,
+      "text": "That's the singular of mitochondria."
+    },
+    {
+      "start": 86.26,
+      "end": 90.5,
+      "text": "But you might have already learned, some time in your past, or in another Khan Academy"
+    },
+    {
+      "start": 90.5,
+      "end": 95.74,
+      "text": "video, that these are viewed as the ATP factories for cells."
+    },
+    {
+      "start": 95.74,
+      "end": 98.14,
+      "text": "So let me, let me write it this way."
+    },
+    {
+      "start": 98.14,
+      "end": 103.42,
+      "text": "So ATP factories, ATP factories."
+    },
+    {
+      "start": 103.42,
+      "end": 108.74,
+      "text": "And if you watch the videos on ATP or cellular respiration or other videos, I repeatedly"
+    },
+    {
+      "start": 108.74,
+      "end": 113.42,
+      "text": "talk about how ATP is really the currency for energy in the cell."
+    },
+    {
+      "start": 113.42,
+      "end": 117.5,
+      "text": "That when it's in its ATP form, you have, I didn't see triphosphate."
+    },
+    {
+      "start": 117.5,
+      "end": 121.9,
+      "text": "If you pop one of the phosphate groups off, you pop one of the peas off."
+    },
+    {
+      "start": 121.9,
+      "end": 122.9,
+      "text": "It releases energy."
+    },
+    {
+      "start": 122.9,
+      "end": 127.38,
+      "text": "And that's what your body uses to do all sorts of things, from movement to thinking to"
+    },
+    {
+      "start": 127.38,
+      "end": 130.18,
+      "text": "all sorts of things that actually go on your body."
+    },
+    {
+      "start": 130.18,
+      "end": 135.78,
+      "text": "So you can imagine mitochondria are really important for energy, for when the cell has to"
+    },
+    {
+      "start": 135.78,
+      "end": 136.78,
+      "text": "do things."
+    },
+    {
+      "start": 136.78,
+      "end": 140.7,
+      "text": "That's why you'll find more mitochondria in things like muscle cells, things that have"
+    },
+    {
+      "start": 140.7,
+      "end": 143.02,
+      "text": "to use a lot of energy."
+    },
+    {
+      "start": 143.02,
+      "end": 147.42,
+      "text": "Now before I get into the structure of mitochondria, I want to talk a little bit about its fascinating"
+    },
+    {
+      "start": 147.42,
+      "end": 152.22,
+      "text": "past, because we think of cells as the most basic unit of life, and that is true, that"
+    },
+    {
+      "start": 152.22,
+      "end": 154.1,
+      "text": "comes straight out of cell theory."
+    },
+    {
+      "start": 154.1,
+      "end": 159.7,
+      "text": "But it turns out, the most prevalent theory of how mitochondria got into our cells is"
+    },
+    {
+      "start": 159.7,
+      "end": 167.62,
+      "text": "that at one time, the predecessors, the ancestors, through our mitochondria, were free independent"
+    },
+    {
+      "start": 167.62,
+      "end": 170.06,
+      "text": "organisms, microorganisms."
+    },
+    {
+      "start": 170.06,
+      "end": 177.5,
+      "text": "So they're descendant from bacteria like microorganisms that might have been living on their own."
+    },
+    {
+      "start": 177.5,
+      "end": 180.54,
+      "text": "And they were maybe really good at processing energy, or maybe they were even good at other"
+    },
+    {
+      "start": 180.54,
+      "end": 181.54,
+      "text": "things."
+    },
+    {
+      "start": 181.54,
+      "end": 187.54,
+      "text": "But at some point, in the evolutionary past, they got ingested by what the ancestors of"
+    },
+    {
+      "start": 187.54,
+      "end": 191.74,
+      "text": "our cells, and instead of just being engulfed and being torn to shreds and kind of being digested"
+    },
+    {
+      "start": 191.74,
+      "end": 195.62,
+      "text": "and eaten, it was like, hey, wait, these things stick around."
+    },
+    {
+      "start": 195.62,
+      "end": 200.02,
+      "text": "Those cells are more likely to survive, because they're able to help process glucose, or"
+    },
+    {
+      "start": 200.02,
+      "end": 204.98,
+      "text": "help generate more energy out of things."
+    },
+    {
+      "start": 204.98,
+      "end": 210.06,
+      "text": "And so the cells that were able to kind of live in symbiosis have kind of give a place"
+    },
+    {
+      "start": 210.06,
+      "end": 214.7,
+      "text": "for the mitochondria to live, or the pre-mighted country, or the ancestor mitochondria, those"
+    },
+    {
+      "start": 214.7,
+      "end": 221.7,
+      "text": "survived, and then through kind of the processes of natural selection, this is what we now associate."
+    },
+    {
+      "start": 221.7,
+      "end": 224.34,
+      "text": "We now associate eukaryotic cells as having mitochondria in it."
+    },
+    {
+      "start": 224.34,
+      "end": 230.66,
+      "text": "So I find this whole idea of one organism being inside of another organism in symbiosis,"
+    },
+    {
+      "start": 230.66,
+      "end": 235.06,
+      "text": "even at the cellular level, that's kind of mind-boggling."
+    },
+    {
+      "start": 235.06,
+      "end": 239.42,
+      "text": "But anyway, I'll stop talking about that, and now let's just talk about the present."
+    },
+    {
+      "start": 239.42,
+      "end": 243.42,
+      "text": "Let's talk about what the actual structure of mitochondria are."
+    },
+    {
+      "start": 243.42,
+      "end": 250.82,
+      "text": "And I'll first draw kind of a simplified drawing of a mitochondria, and I'm going to draw a cross-section."
+    },
+    {
+      "start": 250.82,
+      "end": 253.7,
+      "text": "So I'm going to draw a cross-section."
+    },
+    {
+      "start": 253.7,
+      "end": 255.7,
+      "text": "So if we were to kind of cut it in half."
+    },
+    {
+      "start": 255.7,
+      "end": 259.02,
+      "text": "So what I've drawn right over here, this would be its outer membrane."
+    },
+    {
+      "start": 259.02,
+      "end": 264.02,
+      "text": "This is the outer membrane right over here."
+    },
+    {
+      "start": 264.02,
+      "end": 268.62,
+      "text": "Let me label that outer membrane."
+    },
+    {
+      "start": 268.62,
+      "end": 272.86,
+      "text": "And all of these membranes that I'm going to draw, they're all going to be phospholipid"
+    },
+    {
+      "start": 272.86,
+      "end": 274.22,
+      "text": "by-layers."
+    },
+    {
+      "start": 274.22,
+      "end": 284.3,
+      "text": "So if I were to zoom in right over here, so let me, if I were to zoom in, we would see a by-layer of phospholipids."
+    },
+    {
+      "start": 284.3,
+      "end": 293.54,
+      "text": "So you have your hydrophilic heads facing outwards, hydrophilic heads facing outwards,"
+    },
+    {
+      "start": 293.54,
+      "end": 297.46,
+      "text": "and your hydrophobic tails facing inwards."
+    },
+    {
+      "start": 297.46,
+      "end": 302.06,
+      "text": "So you see something just like that."
+    },
+    {
+      "start": 302.06,
+      "end": 306.18,
+      "text": "So they're all phospholipid by-layers."
+    },
+    {
+      "start": 306.18,
+      "end": 307.74,
+      "text": "But they aren't just phospholipids."
+    },
+    {
+      "start": 307.74,
+      "end": 310.1,
+      "text": "All of these membranes, they have all sorts of proteins embedded."
+    },
+    {
+      "start": 310.1,
+      "end": 313.46,
+      "text": "I mean, these cells are incredibly complex structures."
+    },
+    {
+      "start": 313.46,
+      "end": 318.54,
+      "text": "But even organelles like mitochondria have a fascinating, I guess you'd say, sub-structure to them."
+    },
+    {
+      "start": 318.54,
+      "end": 323.02,
+      "text": "They themselves have all sorts of interesting proteins enzymes embedded in their membranes"
+    },
+    {
+      "start": 323.02,
+      "end": 328.38,
+      "text": "that are able to help regulate what's going on inside and outside of these organelles."
+    },
+    {
+      "start": 328.38,
+      "end": 337.22,
+      "text": "And one of the membranes that you have in, or one of the proteins that you have in the outer membrane of mitochondria,"
+    },
+    {
+      "start": 337.22,
+      "end": 338.5,
+      "text": "they're called porins."
+    },
+    {
+      "start": 338.5,
+      "end": 341.58,
+      "text": "And porins aren't found only in mitochondria, but they're kind of tunnel proteins."
+    },
+    {
+      "start": 341.58,
+      "end": 346.62,
+      "text": "They're structured, so they kind of form a hole in the outer membrane."
+    },
+    {
+      "start": 346.62,
+      "end": 349.38,
+      "text": "So I'm trying the best, I'm drawing them the best that I can."
+    },
+    {
+      "start": 349.38,
+      "end": 351.38,
+      "text": "These are porins."
+    },
+    {
+      "start": 351.38,
+      "end": 357.06,
+      "text": "And what's interesting about porins is they don't allow large molecules to pass through passively,"
+    },
+    {
+      "start": 357.06,
+      "end": 363.5,
+      "text": "but small molecules like sugars or ions can pass passively through the porins."
+    },
+    {
+      "start": 363.5,
+      "end": 368.86,
+      "text": "And so because of that, your ion concentration and your, well, you should say your small molecule concentrations"
+    },
+    {
+      "start": 368.86,
+      "end": 374.98,
+      "text": "tend to be similar on either side of this membrane, on either side of this outer membrane."
+    },
+    {
+      "start": 374.98,
+      "end": 378.54,
+      "text": "But that's not the only membrane involved in mitochondria."
+    },
+    {
+      "start": 378.54,
+      "end": 382.66,
+      "text": "We also have an inner membrane, I'll do that in yellow."
+    },
+    {
+      "start": 382.66,
+      "end": 387.02,
+      "text": "We also have an inner membrane, and I'm going to draw it with a textbook model first."
+    },
+    {
+      "start": 387.02,
+      "end": 392.78,
+      "text": "And then we'll talk about a little bit about what, since we now think this model is not quite right."
+    },
+    {
+      "start": 392.78,
+      "end": 401.66,
+      "text": "But in this, so we have this inner membrane, inner, inner, inner membrane."
+    },
+    {
+      "start": 401.66,
+      "end": 406.7,
+      "text": "And this inner membrane has these folds in it to increase their surface area."
+    },
+    {
+      "start": 406.7,
+      "end": 411.78,
+      "text": "And the surface area is really important for the inner membrane because that's where the processes"
+    },
+    {
+      "start": 411.78,
+      "end": 415.86,
+      "text": "of the electron transport chain occur across essentially these membranes."
+    },
+    {
+      "start": 415.9,
+      "end": 420.62,
+      "text": "So you want this extra surface area, so you can essentially have more of that going on."
+    },
+    {
+      "start": 420.62,
+      "end": 422.54,
+      "text": "And these folds have an aim."
+    },
+    {
+      "start": 422.54,
+      "end": 425.58,
+      "text": "So if you're talking about one of them, if you're talking about one of these folds,"
+    },
+    {
+      "start": 425.58,
+      "end": 427.94,
+      "text": "you're talking about a Christa."
+    },
+    {
+      "start": 427.94,
+      "end": 432.3,
+      "text": "You are talking about a Christa, but if you're talking about more than one of them,"
+    },
+    {
+      "start": 432.3,
+      "end": 437.94,
+      "text": "if you're talking about more than one of them, you would call that a Christi."
+    },
+    {
+      "start": 437.94,
+      "end": 441.26,
+      "text": "Christi, sometimes I've seen the pronunciation of this is Christi."
+    },
+    {
+      "start": 441.26,
+      "end": 444.42,
+      "text": "Christi or Christi, that's plural for Christa."
+    },
+    {
+      "start": 444.42,
+      "end": 447.94,
+      "text": "And these are just folds in the inner membrane."
+    },
+    {
+      "start": 447.94,
+      "end": 453.74,
+      "text": "And once again, the inner membrane is also a phospholipid by layer."
+    },
+    {
+      "start": 453.74,
+      "end": 460.62,
+      "text": "Now inside of the inner membrane, so between the outer membrane and the inner membrane,"
+    },
+    {
+      "start": 460.62,
+      "end": 463.02,
+      "text": "you could imagine what this is going to be called."
+    },
+    {
+      "start": 463.02,
+      "end": 472.74,
+      "text": "That space is called the intermembrane space, not to create of a name, intermembrane space."
+    },
+    {
+      "start": 472.74,
+      "end": 477.9,
+      "text": "And because of the porons, the small molecule concentration and the intermembrane space,"
+    },
+    {
+      "start": 477.9,
+      "end": 484.5,
+      "text": "and then outside of the mitochondria out on the side is all, those concentrations are"
+    },
+    {
+      "start": 484.5,
+      "end": 485.78,
+      "text": "going to be similar."
+    },
+    {
+      "start": 485.78,
+      "end": 489.06,
+      "text": "But then the inner membrane does not have the porons in it."
+    },
+    {
+      "start": 489.06,
+      "end": 492.3,
+      "text": "And so you can actually have a different concentration on either side."
+    },
+    {
+      "start": 492.3,
+      "end": 494.42,
+      "text": "And that is essential for the electron transport chain."
+    },
+    {
+      "start": 494.42,
+      "end": 499.22,
+      "text": "The electron transport chain really culminates with hydrogen, a hydrogen ion gradient being"
+    },
+    {
+      "start": 499.22,
+      "end": 501.46,
+      "text": "built between the two sides."
+    },
+    {
+      "start": 501.46,
+      "end": 506.02,
+      "text": "And then they flow down that gradient through a protein called ATP synthase, which helps"
+    },
+    {
+      "start": 506.02,
+      "end": 507.46,
+      "text": "us synthesize ATP."
+    },
+    {
+      "start": 507.46,
+      "end": 511.34,
+      "text": "But we'll talk more about that maybe in this video or in a future video."
+    },
+    {
+      "start": 511.34,
+      "end": 516.7,
+      "text": "But let's finish talking about the different parts of a mitochondrion."
+    },
+    {
+      "start": 516.7,
+      "end": 522.26,
+      "text": "So inside the inner membrane, you have this area right over here is called the matrix."
+    },
+    {
+      "start": 522.26,
+      "end": 525.62,
+      "text": "It's called, let me use this in a different color."
+    },
+    {
+      "start": 525.62,
+      "end": 529.34,
+      "text": "This is the matrix."
+    },
+    {
+      "start": 529.34,
+      "end": 533.22,
+      "text": "And it's called the matrix because it actually has a much higher protein concentration."
+    },
+    {
+      "start": 533.22,
+      "end": 545.38,
+      "text": "It's actually much more viscous than the cytosol that would be outside of the mitochondria."
+    },
+    {
+      "start": 545.38,
+      "end": 547.26,
+      "text": "So this right over here is the matrix."
+    },
+    {
+      "start": 547.26,
+      "end": 551.98,
+      "text": "And when we talk about cellular respiration, cellular respiration has many phases in it."
+    },
+    {
+      "start": 551.98,
+      "end": 556.18,
+      "text": "When we talk about glycolysis, glycolysis is actually occurring in the cytosol."
+    },
+    {
+      "start": 556.18,
+      "end": 562.82,
+      "text": "So let me, so glycolysis can occur in the cytosol, glycolysis."
+    },
+    {
+      "start": 562.82,
+      "end": 568.06,
+      "text": "But the other major phases of cellular respiration, when we talk about the citric acid cycle, also"
+    },
+    {
+      "start": 568.06,
+      "end": 572.62,
+      "text": "known as the crebs cycle, that is occurring in the matrix."
+    },
+    {
+      "start": 572.62,
+      "end": 577.3,
+      "text": "So crebs, crebs cycle is occurring in the matrix."
+    },
+    {
+      "start": 577.3,
+      "end": 582.18,
+      "text": "And then I said the electron transport chain, which is really what's responsible for producing"
+    },
+    {
+      "start": 582.18,
+      "end": 589.42,
+      "text": "the bulk of the ATP, that is happening through proteins that are straddling the inner membrane"
+    },
+    {
+      "start": 589.42,
+      "end": 595.26,
+      "text": "or straddling the crusty right over here."
+    },
+    {
+      "start": 595.26,
+      "end": 599.02,
+      "text": "Now we're not just done, and probably one of the most fascinating parts about mitochondria."
+    },
+    {
+      "start": 599.02,
+      "end": 604.9,
+      "text": "We said that we think that they are descendant from these ancient independent life forms."
+    },
+    {
+      "start": 604.9,
+      "end": 609.42,
+      "text": "And in order to be an ancient independent life form, they would have to have some information,"
+    },
+    {
+      "start": 609.42,
+      "end": 614.1,
+      "text": "some way to actually transmit their genetic information."
+    },
+    {
+      "start": 614.1,
+      "end": 617.94,
+      "text": "And it turns out mitochondria actually have their own genetic information."
+    },
+    {
+      "start": 617.94,
+      "end": 619.98,
+      "text": "They have mitochondrial DNA."
+    },
+    {
+      "start": 619.98,
+      "end": 623.74,
+      "text": "And they often don't just even have one copy of it, they have multiple copies of it."
+    },
+    {
+      "start": 623.74,
+      "end": 627.58,
+      "text": "And they're in loops, very similar, very similar to bacterial DNA."
+    },
+    {
+      "start": 627.58,
+      "end": 631.3,
+      "text": "In fact, they have a lot in common with bacterial DNA, and that's why we think that the ancestor"
+    },
+    {
+      "start": 631.3,
+      "end": 639.38,
+      "text": "to mitochondria that lived independently was probably a form of bacteria or related to bacteria in some way."
+    },
+    {
+      "start": 639.38,
+      "end": 643.78,
+      "text": "So this is this right over there, that is the loop of mitochondrial DNA."
+    },
+    {
+      "start": 643.78,
+      "end": 649.18,
+      "text": "So all of the DNA that's inside of you, the bulk of it, yes, it is in your nuclear DNA."
+    },
+    {
+      "start": 649.18,
+      "end": 652.42,
+      "text": "But you still have a little bit of DNA in your mitochondria."
+    },
+    {
+      "start": 652.42,
+      "end": 659.1,
+      "text": "And what's interesting is your mitochondrial DNA, your mitochondria are inherited,"
+    },
+    {
+      "start": 659.1,
+      "end": 665.78,
+      "text": "essentially from your mother side, because when an egg is fertilized, when an egg is fertilized,"
+    },
+    {
+      "start": 665.78,
+      "end": 668.66,
+      "text": "a human egg has tons of mitochondria in it."
+    },
+    {
+      "start": 668.66,
+      "end": 672.38,
+      "text": "It has tons of mitochondria, and I'm obviously not drawing all of the things in the human egg."
+    },
+    {
+      "start": 672.38,
+      "end": 674.38,
+      "text": "It obviously has a nucleus and all of that."
+    },
+    {
+      "start": 674.38,
+      "end": 677.02,
+      "text": "The sperm has some mitochondria in it."
+    },
+    {
+      "start": 677.02,
+      "end": 678.58,
+      "text": "The sperm has some mitochondria in it."
+    },
+    {
+      "start": 678.58,
+      "end": 684.1,
+      "text": "You could imagine it needs some energy to be able to win that very competitive fight to get to fertilize the egg."
+    },
+    {
+      "start": 684.1,
+      "end": 687.98,
+      "text": "But the current theories are, well, most of that gets digested and earned dissolved"
+    },
+    {
+      "start": 687.98,
+      "end": 691.58,
+      "text": "once it actually gets into the egg."
+    },
+    {
+      "start": 691.58,
+      "end": 694.62,
+      "text": "And anyway, the egg itself has way more mitochondria."
+    },
+    {
+      "start": 694.62,
+      "end": 702.06,
+      "text": "So the mitochondria, the DNA in your mitochondria, is from your mother, or is essentially from your mother side."
+    },
+    {
+      "start": 702.06,
+      "end": 708.66,
+      "text": "And that's actually used, mitochondrial DNA, when people talk about kind of an ancient E or tracing back to having kind of one common mother,"
+    },
+    {
+      "start": 708.66,
+      "end": 712.94,
+      "text": "people are looking at the mitochondrial DNA."
+    },
+    {
+      "start": 712.94,
+      "end": 716.78,
+      "text": "So it is actually quite, quite fascinating."
+    },
+    {
+      "start": 716.78,
+      "end": 722.3,
+      "text": "Now, I said a little bit earlier, and obviously it has its own DNA, and then because it has its own DNA,"
+    },
+    {
+      "start": 722.3,
+      "end": 728.18,
+      "text": "it's able to synthesize some of its own RNA, its own ribosome, so it also has ribosomes here."
+    },
+    {
+      "start": 728.18,
+      "end": 731.62,
+      "text": "But it doesn't synthesize all of the proteins that are sitting in mitochondria."
+    },
+    {
+      "start": 731.62,
+      "end": 737.7,
+      "text": "A lot of those are still synthesized by, or coded for, by nuclear DNA,"
+    },
+    {
+      "start": 737.7,
+      "end": 742.78,
+      "text": "and are actually synthesized outside of the mitochondria and then make their way into the mitochondria."
+    },
+    {
+      "start": 742.78,
+      "end": 746.9,
+      "text": "But mitochondria are these fascinating, fascinating things, that they're all,"
+    },
+    {
+      "start": 746.9,
+      "end": 750.82,
+      "text": "you know, they're these little creatures living in symbiosis in our cells,"
+    },
+    {
+      "start": 750.82,
+      "end": 754.46,
+      "text": "and they're able to replicate themselves, and I don't know, I find all of this mind-boggling."
+    },
+    {
+      "start": 754.46,
+      "end": 762.54,
+      "text": "But anyway, I said that this was a textbook model, because it turns out when you look at a micrograph,"
+    },
+    {
+      "start": 762.54,
+      "end": 766.14,
+      "text": "a picture of mitochondria, it seems to back up this textbook model of these folds,"
+    },
+    {
+      "start": 766.14,
+      "end": 769.58,
+      "text": "these Christie, Christie, just kind of folding in."
+    },
+    {
+      "start": 769.58,
+      "end": 772.86,
+      "text": "But when we've been able to have more sophisticated visualizations,"
+    },
+    {
+      "start": 772.86,
+      "end": 777.1,
+      "text": "it actually turns out that it's not just these simple folds that these,"
+    },
+    {
+      "start": 777.1,
+      "end": 781.5,
+      "text": "that the inner membrane essentially pops into the matrix,"
+    },
+    {
+      "start": 781.5,
+      "end": 787.54,
+      "text": "and it turns out it has these little tunnels that connect the space inside of the Christie"
+    },
+    {
+      "start": 787.54,
+      "end": 790.58,
+      "text": "to the, to the inner membrane space."
+    },
+    {
+      "start": 790.58,
+      "end": 793.94,
+      "text": "So I like to think about this, because it makes you realize, you know, we look in textbooks,"
+    },
+    {
+      "start": 793.94,
+      "end": 797.42,
+      "text": "and we take these things like mitochondria for granted, like, oh yeah, of course,"
+    },
+    {
+      "start": 797.42,
+      "end": 798.74,
+      "text": "that's where the ATP factories are."
+    },
+    {
+      "start": 798.74,
+      "end": 804.34,
+      "text": "But it's still an area for visualization and research to fully understand exactly how they work,"
+    },
+    {
+      "start": 804.34,
+      "end": 807.62,
+      "text": "and even how they are structured, that this baffle model,"
+    },
+    {
+      "start": 807.62,
+      "end": 811.62,
+      "text": "where you see these Christie kind of just coming in and out of the different sides."
+    },
+    {
+      "start": 811.62,
+      "end": 815.22,
+      "text": "This is actually no longer the accepted model for the actual visualization,"
+    },
+    {
+      "start": 815.22,
+      "end": 816.66,
+      "text": "the structure of mitochondria."
+    },
+    {
+      "start": 816.66,
+      "end": 822.06,
+      "text": "Something more like this, something more where, you know, you have this Christie junction model,"
+    },
+    {
+      "start": 822.1,
+      "end": 826.66,
+      "text": "where you have, where you have a fire to draw a cross-section,"
+    },
+    {
+      "start": 826.66,
+      "end": 832.1,
+      "text": "where this is, this is the, I drew the outer membrane, the inner membrane,"
+    },
+    {
+      "start": 832.1,
+      "end": 839.86,
+      "text": "I'll just draw, has these little tunnels to, to the actual inter, to the space inside of the Christie."
+    },
+    {
+      "start": 839.86,
+      "end": 843.34,
+      "text": "This is actually now the more, the more accepted visualization."
+    },
+    {
+      "start": 843.34,
+      "end": 845.98,
+      "text": "So I want you to appreciate that, you know, when, in, in biology,"
+    },
+    {
+      "start": 845.98,
+      "end": 848.94,
+      "text": "you read something in a textbook, you kind of say, oh, people have figured all this stuff out,"
+    },
+    {
+      "start": 848.94,
+      "end": 851.46,
+      "text": "but people are still thinking more about, well, how does this structure work?"
+    },
+    {
+      "start": 851.5,
+      "end": 852.66,
+      "text": "What is the actual structure?"
+    },
+    {
+      "start": 852.66,
+      "end": 856.26,
+      "text": "And then how does it actually let this organelle, this fascinating organelle,"
+    },
+    {
+      "start": 856.26,
+      "end": 858.74,
+      "text": "do all of the things that it needs to do?"
+    }
+  ]
+}

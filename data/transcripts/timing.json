@@ -1,0 +1,3162 @@
+{
+  "lecture_id": "timing",
+  "title": "MIT OCW - Lecture 21: Timing Programs and Counting Operations",
+  "url": "https://youtu.be/lvp4NfED6K4",
+  "segments": [
+    {
+      "start": 11.44,
+      "end": 13.24,
+      "text": "Let's get started."
+    },
+    {
+      "start": 13.24,
+      "end": 16.04,
+      "text": "So today's lecture will be super short."
+    },
+    {
+      "start": 16.04,
+      "end": 20.28,
+      "text": "We've got a 45-minute quiz on object-oriented programming"
+    },
+    {
+      "start": 20.28,
+      "end": 21.72,
+      "text": "classes, that kind of stuff."
+    },
+    {
+      "start": 21.72,
+      "end": 24.12,
+      "text": "So I wanted to give you guys an extra bit of time"
+    },
+    {
+      "start": 24.12,
+      "end": 26.96,
+      "text": "to work through three programming problems."
+    },
+    {
+      "start": 26.96,
+      "end": 31.24,
+      "text": "But the actual lecture part, we're"
+    },
+    {
+      "start": 31.24,
+      "end": 32.88,
+      "text": "going to switch gears a little bit."
+    },
+    {
+      "start": 32.88,
+      "end": 36.12,
+      "text": "And we're going to start talking about something"
+    },
+    {
+      "start": 36.12,
+      "end": 40.28,
+      "text": "more theoretical, which is how to figure out whether the programs"
+    },
+    {
+      "start": 40.28,
+      "end": 43.84,
+      "text": "we write are efficient and how efficient are they?"
+    },
+    {
+      "start": 43.84,
+      "end": 47.96,
+      "text": "So we're going to do that today using the idea of timing"
+    },
+    {
+      "start": 47.96,
+      "end": 50.44,
+      "text": "our programs and accounting number of operations"
+    },
+    {
+      "start": 50.44,
+      "end": 51.92,
+      "text": "as I'll describe it in a little bit."
+    },
+    {
+      "start": 51.92,
+      "end": 54.04,
+      "text": "But first of all, a little bit of motivation."
+    },
+    {
+      "start": 54.04,
+      "end": 57.96,
+      "text": "So why do we actually care about this topic?"
+    },
+    {
+      "start": 57.96,
+      "end": 63.32,
+      "text": "It's a topic that's a high research area in computer science."
+    },
+    {
+      "start": 63.32,
+      "end": 66.4,
+      "text": "So far in this class, though, we've emphasized correctness."
+    },
+    {
+      "start": 66.4,
+      "end": 68.6,
+      "text": "In problem sets, the unit tests check"
+    },
+    {
+      "start": 69.16,
+      "end": 72.2,
+      "text": "whether that the programs you wrote were correct."
+    },
+    {
+      "start": 72.2,
+      "end": 75.64,
+      "text": "And quizzes, we basically look at how many test cases"
+    },
+    {
+      "start": 75.64,
+      "end": 78.68,
+      "text": "you pass to determine the grade."
+    },
+    {
+      "start": 78.68,
+      "end": 82.64,
+      "text": "But these days, we actually have a whole bunch of data"
+    },
+    {
+      "start": 82.64,
+      "end": 83.72,
+      "text": "coming at us."
+    },
+    {
+      "start": 83.72,
+      "end": 86.48,
+      "text": "So we have a lot of data that we need to analyze."
+    },
+    {
+      "start": 86.48,
+      "end": 87.44,
+      "text": "We need to read."
+    },
+    {
+      "start": 87.44,
+      "end": 89.8,
+      "text": "We need to visualize."
+    },
+    {
+      "start": 89.8,
+      "end": 91.56,
+      "text": "We need to make sense of."
+    },
+    {
+      "start": 91.56,
+      "end": 95.52,
+      "text": "And so the programs that we write, yes, they have to be correct,"
+    },
+    {
+      "start": 95.52,
+      "end": 96.8,
+      "text": "which is a large part of it."
+    },
+    {
+      "start": 96.8,
+      "end": 99.6,
+      "text": "But they also have to be fast."
+    },
+    {
+      "start": 99.6,
+      "end": 104.92,
+      "text": "So if it takes a year to analyze a bunch of information"
+    },
+    {
+      "start": 104.92,
+      "end": 107.24,
+      "text": "on YouTube videos, nobody's going to really want"
+    },
+    {
+      "start": 107.24,
+      "end": 108.72,
+      "text": "to wait that long."
+    },
+    {
+      "start": 108.72,
+      "end": 113.28,
+      "text": "And so we're going to emphasize in the next three or four"
+    },
+    {
+      "start": 113.28,
+      "end": 113.8,
+      "text": "lectures."
+    },
+    {
+      "start": 113.8,
+      "end": 114.84,
+      "text": "I forget exactly how many."
+    },
+    {
+      "start": 114.84,
+      "end": 117.52,
+      "text": "But the next little section in this class,"
+    },
+    {
+      "start": 117.52,
+      "end": 122.4,
+      "text": "the idea of how to determine the efficiency of our programs."
+    },
+    {
+      "start": 122.4,
+      "end": 124.16,
+      "text": "So when we're talking about efficiency,"
+    },
+    {
+      "start": 124.16,
+      "end": 127.24,
+      "text": "we can talk about the time efficiency of programs"
+    },
+    {
+      "start": 127.24,
+      "end": 130.04,
+      "text": "and also the space efficiency of programs."
+    },
+    {
+      "start": 130.04,
+      "end": 133.24,
+      "text": "And usually, there's going to be a trade-off between these two."
+    },
+    {
+      "start": 133.24,
+      "end": 136.72,
+      "text": "So very rarely these days, can you come up with an algorithm"
+    },
+    {
+      "start": 136.72,
+      "end": 139.28,
+      "text": "that's both efficient in time and space"
+    },
+    {
+      "start": 139.28,
+      "end": 142.28,
+      "text": "compared to algorithms that are already out there?"
+    },
+    {
+      "start": 142.28,
+      "end": 143.6,
+      "text": "So usually, there's a trade-off."
+    },
+    {
+      "start": 143.6,
+      "end": 148.44,
+      "text": "And the best example is the one that we saw with Fibonacci."
+    },
+    {
+      "start": 148.44,
+      "end": 153.04,
+      "text": "So we saw a code that was recursive to calculate Fibonacci."
+    },
+    {
+      "start": 153.04,
+      "end": 156.24,
+      "text": "So Fibonacci of n was Fibonacci of n minus 1 plus Fibonacci"
+    },
+    {
+      "start": 156.24,
+      "end": 157.08,
+      "text": "of n minus 2."
+    },
+    {
+      "start": 157.08,
+      "end": 160.04,
+      "text": "That was our recursive step."
+    },
+    {
+      "start": 160.04,
+      "end": 163.72,
+      "text": "That program that was recursive took something"
+    },
+    {
+      "start": 163.72,
+      "end": 168.6,
+      "text": "like 30 million steps to calculate Fibonacci of 30 something."
+    },
+    {
+      "start": 168.6,
+      "end": 172.72,
+      "text": "It was 30 million recursive calls, which was pretty slow."
+    },
+    {
+      "start": 172.72,
+      "end": 175.12,
+      "text": "It took a couple seconds for it to run."
+    },
+    {
+      "start": 175.12,
+      "end": 178.12,
+      "text": "But then we saw a version with memoization."
+    },
+    {
+      "start": 178.12,
+      "end": 179.4,
+      "text": "There's no r missing there."
+    },
+    {
+      "start": 179.4,
+      "end": 181.48,
+      "text": "It's just memoization, sort of the process"
+    },
+    {
+      "start": 181.48,
+      "end": 185.36,
+      "text": "of keeping a memo through a dictionary in that particular case."
+    },
+    {
+      "start": 185.36,
+      "end": 190.36,
+      "text": "And the memoization idea was that we would take some values"
+    },
+    {
+      "start": 190.36,
+      "end": 191.32,
+      "text": "that we calculate."
+    },
+    {
+      "start": 191.32,
+      "end": 194.0,
+      "text": "And as we calculate them, store them in the memo."
+    },
+    {
+      "start": 194.0,
+      "end": 201.56,
+      "text": "So in the memoization example, we had given up some of our memory"
+    },
+    {
+      "start": 201.56,
+      "end": 204.36,
+      "text": "to store these values so that we didn't have to compute them."
+    },
+    {
+      "start": 204.36,
+      "end": 208.0,
+      "text": "And in the process of doing so, we had a program that ran"
+    },
+    {
+      "start": 208.0,
+      "end": 209.48,
+      "text": "really, really quick."
+    },
+    {
+      "start": 209.48,
+      "end": 214.04,
+      "text": "Much quicker than the plain recursive version that we had originally seen."
+    },
+    {
+      "start": 214.04,
+      "end": 216.92,
+      "text": "So there's this trade-off, where you have a program that's fast,"
+    },
+    {
+      "start": 216.92,
+      "end": 219.84,
+      "text": "but might store some values and take up more memory,"
+    },
+    {
+      "start": 219.84,
+      "end": 222.84,
+      "text": "or a program that doesn't store anything,"
+    },
+    {
+      "start": 222.84,
+      "end": 224.76,
+      "text": "but then is not going to be as fast."
+    },
+    {
+      "start": 224.76,
+      "end": 227.08,
+      "text": "It's going to be slower because it needs to keep"
+    },
+    {
+      "start": 227.08,
+      "end": 230.12,
+      "text": "computing a bunch of different values."
+    },
+    {
+      "start": 230.12,
+      "end": 232.0,
+      "text": "So what we're going to do in this lecture"
+    },
+    {
+      "start": 232.0,
+      "end": 236.04,
+      "text": "is show you a very simple way of figuring out how"
+    },
+    {
+      "start": 236.04,
+      "end": 239.16,
+      "text": "efficient our programs are, which is we're just going to time them."
+    },
+    {
+      "start": 239.16,
+      "end": 241.6,
+      "text": "And then we're going to count the number of operations"
+    },
+    {
+      "start": 241.6,
+      "end": 243.36,
+      "text": "that these programs take."
+    },
+    {
+      "start": 243.36,
+      "end": 246.64,
+      "text": "But we're going to do so with the idea in the back of our mind"
+    },
+    {
+      "start": 246.64,
+      "end": 248.4,
+      "text": "that there's going to be a better way"
+    },
+    {
+      "start": 248.4,
+      "end": 251.04,
+      "text": "to figure out the efficiency of these programs."
+    },
+    {
+      "start": 251.04,
+      "end": 252.88,
+      "text": "And ultimately, we don't really want"
+    },
+    {
+      "start": 252.88,
+      "end": 256.0,
+      "text": "to figure out the efficiency of an implementation."
+    },
+    {
+      "start": 256.0,
+      "end": 262.2,
+      "text": "An implementation means you implement a program that"
+    },
+    {
+      "start": 262.2,
+      "end": 263.8,
+      "text": "finds a sum using a while loop."
+    },
+    {
+      "start": 263.8,
+      "end": 267.08,
+      "text": "I implement the program to find a sum using a for loop."
+    },
+    {
+      "start": 267.08,
+      "end": 268.72,
+      "text": "Those are two different implementations,"
+    },
+    {
+      "start": 268.72,
+      "end": 270.84,
+      "text": "but at their core, the algorithms"
+    },
+    {
+      "start": 270.84,
+      "end": 273.48,
+      "text": "or behind the scenes is going to be the same."
+    },
+    {
+      "start": 273.48,
+      "end": 276.04,
+      "text": "And so what we want to do is to try"
+    },
+    {
+      "start": 276.04,
+      "end": 277.96,
+      "text": "to figure out how to evaluate algorithms"
+    },
+    {
+      "start": 277.96,
+      "end": 280.12,
+      "text": "as opposed to these different implementations."
+    },
+    {
+      "start": 280.12,
+      "end": 281.52,
+      "text": "Because each one of you is going to come up"
+    },
+    {
+      "start": 281.52,
+      "end": 285.12,
+      "text": "with a completely different implementation for today's quiz."
+    },
+    {
+      "start": 285.12,
+      "end": 286.28,
+      "text": "But I don't want to evaluate that."
+    },
+    {
+      "start": 286.28,
+      "end": 290.76,
+      "text": "I would like to evaluate the algorithms behind the scenes."
+    },
+    {
+      "start": 290.76,
+      "end": 292.36,
+      "text": "So we're going to do, like I mentioned,"
+    },
+    {
+      "start": 292.36,
+      "end": 295.88,
+      "text": "we're going to today look at measuring"
+    },
+    {
+      "start": 295.88,
+      "end": 299.08,
+      "text": "how long our program takes with an actual timer."
+    },
+    {
+      "start": 299.08,
+      "end": 301.24,
+      "text": "And then we're going to also count how many operations"
+    },
+    {
+      "start": 301.24,
+      "end": 304.4,
+      "text": "our program takes."
+    },
+    {
+      "start": 304.4,
+      "end": 306.88,
+      "text": "And then we're not going to look at this other abstract"
+    },
+    {
+      "start": 306.88,
+      "end": 307.4,
+      "text": "notion."
+    },
+    {
+      "start": 307.4,
+      "end": 311.09,
+      "text": "We're going to look at that next lecture."
+    },
+    {
+      "start": 311.09,
+      "end": 314.25,
+      "text": "So today's lecture, we're going to use another module."
+    },
+    {
+      "start": 314.25,
+      "end": 317.53,
+      "text": "We've been looking at modules in the past couple lectures"
+    },
+    {
+      "start": 317.53,
+      "end": 318.21,
+      "text": "already, right?"
+    },
+    {
+      "start": 318.21,
+      "end": 321.29,
+      "text": "We've seen the random module, which"
+    },
+    {
+      "start": 321.29,
+      "end": 323.13,
+      "text": "helps us deal with random numbers."
+    },
+    {
+      "start": 323.13,
+      "end": 326.89,
+      "text": "We've seen the date time module, which"
+    },
+    {
+      "start": 326.89,
+      "end": 330.37,
+      "text": "helps us deal with, or was it date-util, something like that,"
+    },
+    {
+      "start": 330.37,
+      "end": 333.69,
+      "text": "which helps us deal with date time objects"
+    },
+    {
+      "start": 333.69,
+      "end": 340.17,
+      "text": "and converting dates into objects that were nicely usable."
+    },
+    {
+      "start": 340.17,
+      "end": 343.49,
+      "text": "Today, we're going to use the time module right here,"
+    },
+    {
+      "start": 343.49,
+      "end": 347.49,
+      "text": "which will help us deal with the system clock."
+    },
+    {
+      "start": 347.49,
+      "end": 349.73,
+      "text": "So if we're timing functions that we run,"
+    },
+    {
+      "start": 349.73,
+      "end": 351.49,
+      "text": "we're going to want to access the system clock"
+    },
+    {
+      "start": 351.49,
+      "end": 354.21,
+      "text": "to figure out exactly what time we started this function"
+    },
+    {
+      "start": 354.21,
+      "end": 356.85,
+      "text": "and what time we ended the function."
+    },
+    {
+      "start": 356.85,
+      "end": 359.37,
+      "text": "So just a little thing, or you probably"
+    },
+    {
+      "start": 359.37,
+      "end": 362.81,
+      "text": "already know this, how to call these functions within these modules."
+    },
+    {
+      "start": 362.81,
+      "end": 366.17,
+      "text": "So the modules basically bring in a whole bunch of functions"
+    },
+    {
+      "start": 366.17,
+      "end": 369.81,
+      "text": "and maybe objects and things like that related to one topic"
+    },
+    {
+      "start": 369.81,
+      "end": 372.01,
+      "text": "or subject into your code."
+    },
+    {
+      "start": 372.01,
+      "end": 376.37,
+      "text": "And then to run the functions in your code,"
+    },
+    {
+      "start": 376.37,
+      "end": 378.69,
+      "text": "you just use this annotation on the module name."
+    },
+    {
+      "start": 378.69,
+      "end": 382.81,
+      "text": "So if I wanted to use the sign function from the math module,"
+    },
+    {
+      "start": 382.81,
+      "end": 384.25,
+      "text": "I would just say math.sign."
+    },
+    {
+      "start": 384.25,
+      "end": 388.17,
+      "text": "And then I have access to that sign function right now."
+    },
+    {
+      "start": 388.17,
+      "end": 389.17,
+      "text": "OK."
+    },
+    {
+      "start": 389.17,
+      "end": 392.01,
+      "text": "So let's start looking at timing a program."
+    },
+    {
+      "start": 392.01,
+      "end": 395.73,
+      "text": "The simplest way to figure out how fast the program runs."
+    },
+    {
+      "start": 395.73,
+      "end": 398.33,
+      "text": "So we're going to use the time module."
+    },
+    {
+      "start": 398.33,
+      "end": 399.53,
+      "text": "So I'm importing it here."
+    },
+    {
+      "start": 399.53,
+      "end": 401.17,
+      "text": "And when I do that, Python is going"
+    },
+    {
+      "start": 401.17,
+      "end": 404.45,
+      "text": "to bring in all of these functions related to the time."
+    },
+    {
+      "start": 404.45,
+      "end": 406.45,
+      "text": "Now, we're going to look in this particular lecture"
+    },
+    {
+      "start": 406.45,
+      "end": 407.85,
+      "text": "at three different functions."
+    },
+    {
+      "start": 407.85,
+      "end": 410.61,
+      "text": "And we're going to time them, each of them."
+    },
+    {
+      "start": 410.61,
+      "end": 413.21,
+      "text": "Next lecture, we're going to look at a whole bunch more functions"
+    },
+    {
+      "start": 413.21,
+      "end": 415.33,
+      "text": "just to give you a little bit more practice with timing"
+    },
+    {
+      "start": 415.33,
+      "end": 416.93,
+      "text": "and counting operations."
+    },
+    {
+      "start": 416.93,
+      "end": 419.69,
+      "text": "And then we'll introduce a more abstract notion"
+    },
+    {
+      "start": 419.69,
+      "end": 421.17,
+      "text": "of this order of growth."
+    },
+    {
+      "start": 421.17,
+      "end": 424.41,
+      "text": "So the three functions we're going to look at are these ones."
+    },
+    {
+      "start": 424.41,
+      "end": 428.29,
+      "text": "So Celsius to Fahrenheit, MySum, and Square."
+    },
+    {
+      "start": 428.29,
+      "end": 431.37,
+      "text": "So Celsius to Fahrenheit, pretty self-explanatory."
+    },
+    {
+      "start": 431.37,
+      "end": 433.25,
+      "text": "It takes in one parameter the number"
+    },
+    {
+      "start": 433.25,
+      "end": 436.13,
+      "text": "for Celsius temperature and converts it to Fahrenheit."
+    },
+    {
+      "start": 436.13,
+      "end": 440.33,
+      "text": "So we did this lecture one, just using the formula."
+    },
+    {
+      "start": 440.33,
+      "end": 444.73,
+      "text": "This function, MySum, will take it a number x."
+    },
+    {
+      "start": 444.73,
+      "end": 448.25,
+      "text": "So 7, or 10, or 100, whatever it is."
+    },
+    {
+      "start": 448.25,
+      "end": 450.81,
+      "text": "And it uses a loop."
+    },
+    {
+      "start": 450.81,
+      "end": 453.29,
+      "text": "So computationally, it uses this loop that"
+    },
+    {
+      "start": 453.29,
+      "end": 457.17,
+      "text": "iterates the each number from 0 all the way up to including x"
+    },
+    {
+      "start": 457.17,
+      "end": 459.17,
+      "text": "and keeps the running total."
+    },
+    {
+      "start": 459.17,
+      "end": 463.29,
+      "text": "So it adds i to itself to the total and returns it."
+    },
+    {
+      "start": 463.29,
+      "end": 465.53,
+      "text": "So of course, we could have rewritten this in a more efficient way"
+    },
+    {
+      "start": 465.53,
+      "end": 469.93,
+      "text": "by using the formula to calculate the sum and times n"
+    },
+    {
+      "start": 469.93,
+      "end": 470.97,
+      "text": "plus 1 over 2."
+    },
+    {
+      "start": 470.97,
+      "end": 474.33,
+      "text": "But here, we're just doing it using this for loop."
+    },
+    {
+      "start": 474.33,
+      "end": 479.8,
+      "text": "And then lastly, is this function called square?"
+    },
+    {
+      "start": 479.8,
+      "end": 482.96,
+      "text": "And this one's going to be even more inefficient."
+    },
+    {
+      "start": 482.96,
+      "end": 484.96,
+      "text": "We're going to calculate n squared."
+    },
+    {
+      "start": 484.96,
+      "end": 488.52,
+      "text": "So the parameter here n will be squared."
+    },
+    {
+      "start": 488.52,
+      "end": 493.0,
+      "text": "But we're not doing return n times n or return n star"
+    },
+    {
+      "start": 493.0,
+      "end": 493.8,
+      "text": "star 2."
+    },
+    {
+      "start": 493.8,
+      "end": 495.08,
+      "text": "We're not doing any of that."
+    },
+    {
+      "start": 495.08,
+      "end": 498.68,
+      "text": "We're actually going to use two nested loops."
+    },
+    {
+      "start": 498.68,
+      "end": 500.24,
+      "text": "So I've got an outer for loop that"
+    },
+    {
+      "start": 500.24,
+      "end": 504.72,
+      "text": "goes through the number 0 to n, not including an inner for loop"
+    },
+    {
+      "start": 504.72,
+      "end": 507.2,
+      "text": "that goes through the number 0 to n, not including."
+    },
+    {
+      "start": 507.2,
+      "end": 512.04,
+      "text": "And this square sum here adds 1 to itself every time."
+    },
+    {
+      "start": 512.04,
+      "end": 515.2,
+      "text": "So effectively, we're going through an adding 1"
+    },
+    {
+      "start": 515.2,
+      "end": 518.92,
+      "text": "to that sum n squared times."
+    },
+    {
+      "start": 518.92,
+      "end": 520.56,
+      "text": "So super inefficient."
+    },
+    {
+      "start": 520.56,
+      "end": 522.84,
+      "text": "But this is where we're at."
+    },
+    {
+      "start": 522.84,
+      "end": 527.0,
+      "text": "And so how do we actually time these functions?"
+    },
+    {
+      "start": 527.0,
+      "end": 531.8,
+      "text": "So here's the, this is basically some lines of code"
+    },
+    {
+      "start": 531.8,
+      "end": 532.4,
+      "text": "in a file."
+    },
+    {
+      "start": 532.4,
+      "end": 535.64,
+      "text": "So I've got the time module imported here."
+    },
+    {
+      "start": 535.64,
+      "end": 537.68,
+      "text": "I've got the function here."
+    },
+    {
+      "start": 537.68,
+      "end": 543.32,
+      "text": "I'm going to call the time module and the time function"
+    },
+    {
+      "start": 543.32,
+      "end": 545.4,
+      "text": "within the time module."
+    },
+    {
+      "start": 545.4,
+      "end": 547.92,
+      "text": "So this tells me the number of seconds"
+    },
+    {
+      "start": 547.92,
+      "end": 551.28,
+      "text": "that have passed since January 1, 1970."
+    },
+    {
+      "start": 551.28,
+      "end": 554.52,
+      "text": "That's called the epoch."
+    },
+    {
+      "start": 554.52,
+      "end": 556.96,
+      "text": "So the beginning of time and computer speak."
+    },
+    {
+      "start": 556.96,
+      "end": 561.64,
+      "text": "So if I grab how many seconds have passed since that time,"
+    },
+    {
+      "start": 561.64,
+      "end": 564.0,
+      "text": "then t starts towards that number of seconds."
+    },
+    {
+      "start": 564.0,
+      "end": 568.36,
+      "text": "Then I'm going to run my function, Celsius to fan height 37."
+    },
+    {
+      "start": 568.36,
+      "end": 571.16,
+      "text": "And then I'm going to get the time again down here"
+    },
+    {
+      "start": 571.16,
+      "end": 575.44,
+      "text": "and subtract the time right now after the function has finished"
+    },
+    {
+      "start": 575.44,
+      "end": 579.68,
+      "text": "minus the time it was right before I started my function."
+    },
+    {
+      "start": 579.68,
+      "end": 581.92,
+      "text": "So that gives me the dt."
+    },
+    {
+      "start": 581.92,
+      "end": 585.12,
+      "text": "And then I just print that out."
+    },
+    {
+      "start": 585.12,
+      "end": 587.44,
+      "text": "So we can run it together."
+    },
+    {
+      "start": 587.44,
+      "end": 590.8,
+      "text": "The way I'm going to run it is by actually"
+    },
+    {
+      "start": 590.8,
+      "end": 594.16,
+      "text": "doing a little bit of modularization to this code."
+    },
+    {
+      "start": 594.16,
+      "end": 595.92,
+      "text": "So I have this function."
+    },
+    {
+      "start": 595.92,
+      "end": 597.52,
+      "text": "And this is the only function I'm actually"
+    },
+    {
+      "start": 597.52,
+      "end": 600.52,
+      "text": "going to run down here."
+    },
+    {
+      "start": 600.52,
+      "end": 602.32,
+      "text": "I call it a time wrapper."
+    },
+    {
+      "start": 602.32,
+      "end": 605.08,
+      "text": "It's a wrapper function."
+    },
+    {
+      "start": 605.08,
+      "end": 607.24,
+      "text": "And it takes in two parameters."
+    },
+    {
+      "start": 607.24,
+      "end": 610.12,
+      "text": "The first is the actual function I want to run."
+    },
+    {
+      "start": 610.12,
+      "end": 611.32,
+      "text": "So I'll show you down here."
+    },
+    {
+      "start": 611.32,
+      "end": 614.92,
+      "text": "You can see I'm running the time wrapper with the name,"
+    },
+    {
+      "start": 614.92,
+      "end": 616.88,
+      "text": "literally the name of the function I want to run."
+    },
+    {
+      "start": 616.88,
+      "end": 618.0,
+      "text": "This is not a function call."
+    },
+    {
+      "start": 618.0,
+      "end": 620.76,
+      "text": "It's just the name of my function."
+    },
+    {
+      "start": 620.76,
+      "end": 621.92,
+      "text": "So that's the first parameter."
+    },
+    {
+      "start": 621.92,
+      "end": 624.28,
+      "text": "And the second parameter is a whole bunch"
+    },
+    {
+      "start": 624.28,
+      "end": 627.52,
+      "text": "of different inputs I want to run the function with."
+    },
+    {
+      "start": 627.52,
+      "end": 631.52,
+      "text": "So this Ln is created up here."
+    },
+    {
+      "start": 631.52,
+      "end": 634.08,
+      "text": "And it just makes for me the list of all of these inputs."
+    },
+    {
+      "start": 634.08,
+      "end": 637.8,
+      "text": "So I'm going to run Celsius to fan height with a number 1."
+    },
+    {
+      "start": 637.8,
+      "end": 639.72,
+      "text": "Celsius to fan height with a number 10."
+    },
+    {
+      "start": 639.72,
+      "end": 641.36,
+      "text": "Celsius to fan height with 100 and so on."
+    },
+    {
+      "start": 641.36,
+      "end": 646.65,
+      "text": "So these will be all my inputs to my function."
+    },
+    {
+      "start": 646.73,
+      "end": 649.33,
+      "text": "And so when I call this wrapper, Python's"
+    },
+    {
+      "start": 649.33,
+      "end": 651.45,
+      "text": "just going to replace f with the function"
+    },
+    {
+      "start": 651.45,
+      "end": 652.41,
+      "text": "that I'm actually running."
+    },
+    {
+      "start": 652.41,
+      "end": 655.45,
+      "text": "So Celsius to fan height or my sum or square."
+    },
+    {
+      "start": 655.45,
+      "end": 658.49,
+      "text": "And you can see here for each one of the different inputs,"
+    },
+    {
+      "start": 658.49,
+      "end": 662.77,
+      "text": "I'm going to grab the time, run the function,"
+    },
+    {
+      "start": 662.77,
+      "end": 665.21,
+      "text": "grab the time again to get the dt,"
+    },
+    {
+      "start": 665.21,
+      "end": 667.49,
+      "text": "and then print how long it took."
+    },
+    {
+      "start": 667.49,
+      "end": 669.17,
+      "text": "So I'll show you what that looks like."
+    },
+    {
+      "start": 669.17,
+      "end": 674.13,
+      "text": "So here I ran Celsius to fan height with inputs 1, 10,"
+    },
+    {
+      "start": 674.13,
+      "end": 679.63,
+      "text": "100,000, 10,000."
+    },
+    {
+      "start": 679.63,
+      "end": 682.63,
+      "text": "It was really fast."
+    },
+    {
+      "start": 682.63,
+      "end": 685.27,
+      "text": "It took zero seconds every single time."
+    },
+    {
+      "start": 685.27,
+      "end": 687.67,
+      "text": "So no matter what the input, zero seconds."
+    },
+    {
+      "start": 687.67,
+      "end": 691.99,
+      "text": "So fast that Python didn't even tell me exactly how slow it was."
+    },
+    {
+      "start": 691.99,
+      "end": 696.59,
+      "text": "And I'll tend to the negative 9 or whatever, it's just zero seconds."
+    },
+    {
+      "start": 696.59,
+      "end": 698.19,
+      "text": "And that's in part to the time function,"
+    },
+    {
+      "start": 698.19,
+      "end": 699.43,
+      "text": "but we'll leave it at that."
+    },
+    {
+      "start": 699.43,
+      "end": 701.75,
+      "text": "It's just very fast."
+    },
+    {
+      "start": 701.75,
+      "end": 705.15,
+      "text": "OK, how about the next function?"
+    },
+    {
+      "start": 705.15,
+      "end": 708.36,
+      "text": "Let's do my sum."
+    },
+    {
+      "start": 708.4,
+      "end": 712.88,
+      "text": "So my sum is not just doing calculations, it has a loop."
+    },
+    {
+      "start": 712.88,
+      "end": 715.16,
+      "text": "That's a function of the input."
+    },
+    {
+      "start": 715.16,
+      "end": 717.72,
+      "text": "So our input changes, and you might have"
+    },
+    {
+      "start": 717.72,
+      "end": 719.88,
+      "text": "noticed that as our input got bigger,"
+    },
+    {
+      "start": 719.88,
+      "end": 724.16,
+      "text": "we actually had to wait a little while for this result to come by."
+    },
+    {
+      "start": 724.16,
+      "end": 729.44,
+      "text": "So we see down here or up here, when the input's pretty small,"
+    },
+    {
+      "start": 729.44,
+      "end": 730.84,
+      "text": "yes, it took zero seconds."
+    },
+    {
+      "start": 730.84,
+      "end": 733.6,
+      "text": "It's so fast that it didn't even register it."
+    },
+    {
+      "start": 733.6,
+      "end": 736.6,
+      "text": "But at some point, we started to get actual numbers."
+    },
+    {
+      "start": 736.6,
+      "end": 741.32,
+      "text": "So with 10,000, it took 0.0099 seconds,"
+    },
+    {
+      "start": 741.32,
+      "end": 747.72,
+      "text": "with 100,000, it took 0.01, with what is this, a million?"
+    },
+    {
+      "start": 747.72,
+      "end": 752.24,
+      "text": "Yeah, with a million, it took 0.05 seconds."
+    },
+    {
+      "start": 752.24,
+      "end": 754.6,
+      "text": "So we can actually see a little pattern,"
+    },
+    {
+      "start": 754.6,
+      "end": 759.24,
+      "text": "if we stared it long enough, especially for the bigger numbers."
+    },
+    {
+      "start": 759.24,
+      "end": 763.56,
+      "text": "So down here, these first two are iffy."
+    },
+    {
+      "start": 763.56,
+      "end": 765.88,
+      "text": "But when we get to a big number, like a million,"
+    },
+    {
+      "start": 765.88,
+      "end": 768.4,
+      "text": "we say it took 0.05 seconds."
+    },
+    {
+      "start": 768.4,
+      "end": 771.52,
+      "text": "When we increase the input by 10 to 10 million,"
+    },
+    {
+      "start": 771.52,
+      "end": 774.0,
+      "text": "the input took 0.5 seconds."
+    },
+    {
+      "start": 774.0,
+      "end": 778.44,
+      "text": "And when we increase the input by 10 again, it took 5 seconds."
+    },
+    {
+      "start": 778.44,
+      "end": 782.96,
+      "text": "So we could guess that when we increase the input again by 10,"
+    },
+    {
+      "start": 782.96,
+      "end": 785.72,
+      "text": "it will take about 50 seconds to run."
+    },
+    {
+      "start": 785.72,
+      "end": 792.41,
+      "text": "And you can even try that out if you'd like to wait for 50 seconds."
+    },
+    {
+      "start": 792.41,
+      "end": 794.57,
+      "text": "All right, that's the my sum function."
+    },
+    {
+      "start": 794.57,
+      "end": 796.53,
+      "text": "Now what about the square?"
+    },
+    {
+      "start": 796.53,
+      "end": 799.81,
+      "text": "Remember, the square had the two nested four loops,"
+    },
+    {
+      "start": 799.81,
+      "end": 803.61,
+      "text": "four, four, and then just a regular addition in there."
+    },
+    {
+      "start": 803.61,
+      "end": 805.93,
+      "text": "So let's run that."
+    },
+    {
+      "start": 805.93,
+      "end": 808.29,
+      "text": "All right, pretty fast, pretty fast."
+    },
+    {
+      "start": 808.29,
+      "end": 814.41,
+      "text": "Square of 1,000 is already taking 0.06 seconds."
+    },
+    {
+      "start": 814.41,
+      "end": 820.52,
+      "text": "Square of 10,000 is now taking six seconds."
+    },
+    {
+      "start": 820.52,
+      "end": 824.59,
+      "text": "What do we notice?"
+    },
+    {
+      "start": 824.59,
+      "end": 829.31,
+      "text": "With one more round, if we waited for square of 100,000,"
+    },
+    {
+      "start": 829.31,
+      "end": 832.75,
+      "text": "we might be able to see a pattern, or we can guess the pattern."
+    },
+    {
+      "start": 832.75,
+      "end": 837.55,
+      "text": "Does anyone want to wager a guess what the next number should be here?"
+    },
+    {
+      "start": 837.55,
+      "end": 844.32,
+      "text": "Let me think about it."
+    },
+    {
+      "start": 844.32,
+      "end": 845.4,
+      "text": "About 600, right?"
+    },
+    {
+      "start": 845.4,
+      "end": 848.68,
+      "text": "We're going from 0.06 to maybe about 600."
+    },
+    {
+      "start": 848.68,
+      "end": 850.32,
+      "text": "So I don't know."
+    },
+    {
+      "start": 850.32,
+      "end": 851.8,
+      "text": "We could say about 600."
+    },
+    {
+      "start": 851.8,
+      "end": 854.68,
+      "text": "I'm certainly not going to wait for 600 seconds."
+    },
+    {
+      "start": 854.68,
+      "end": 856.84,
+      "text": "And I'm actually not going to make my computer do that,"
+    },
+    {
+      "start": 856.84,
+      "end": 859.88,
+      "text": "just in case it crashes."
+    },
+    {
+      "start": 859.88,
+      "end": 862.28,
+      "text": "But yeah, we could guess something like,"
+    },
+    {
+      "start": 862.28,
+      "end": 868.04,
+      "text": "on the order of some hundreds, 600, something like that."
+    },
+    {
+      "start": 868.04,
+      "end": 869.76,
+      "text": "So that's one thing to notice."
+    },
+    {
+      "start": 869.76,
+      "end": 873.56,
+      "text": "The other thing to notice is that already at 10,000,"
+    },
+    {
+      "start": 873.56,
+      "end": 879.36,
+      "text": "where the input is just 10,000, this took five seconds already."
+    },
+    {
+      "start": 879.36,
+      "end": 884.08,
+      "text": "In the previous function here, my sum, we"
+    },
+    {
+      "start": 884.08,
+      "end": 889.24,
+      "text": "had to get to 100 million as my input to run for five seconds."
+    },
+    {
+      "start": 889.24,
+      "end": 890.8,
+      "text": "So that's also a big difference here."
+    },
+    {
+      "start": 890.8,
+      "end": 894.52,
+      "text": "Already, this program square is taking a really long time"
+    },
+    {
+      "start": 894.52,
+      "end": 901.96,
+      "text": "to run when the input is not very big."
+    },
+    {
+      "start": 901.96,
+      "end": 905.44,
+      "text": "So some things to notice about timing."
+    },
+    {
+      "start": 905.44,
+      "end": 906.76,
+      "text": "And as I said, we're going to look"
+    },
+    {
+      "start": 906.76,
+      "end": 908.28,
+      "text": "at some more programs next lecture."
+    },
+    {
+      "start": 908.28,
+      "end": 912.4,
+      "text": "I just wanted to give you a general sense of timing programs."
+    },
+    {
+      "start": 912.4,
+      "end": 915.84,
+      "text": "First of all, the green check is good."
+    },
+    {
+      "start": 915.84,
+      "end": 917.88,
+      "text": "We want all these to be green checks."
+    },
+    {
+      "start": 917.88,
+      "end": 920.96,
+      "text": "The green check is good because if we have different algorithms,"
+    },
+    {
+      "start": 920.96,
+      "end": 922.6,
+      "text": "they're going to take a different amount of time, right?"
+    },
+    {
+      "start": 922.6,
+      "end": 925.16,
+      "text": "The time that it takes for these algorithms to run"
+    },
+    {
+      "start": 925.16,
+      "end": 928.12,
+      "text": "will be different, which is good."
+    },
+    {
+      "start": 928.12,
+      "end": 930.44,
+      "text": "But if we have different implementations"
+    },
+    {
+      "start": 930.44,
+      "end": 933.2,
+      "text": "for the same sort of program, for the same algorithm,"
+    },
+    {
+      "start": 933.2,
+      "end": 935.64,
+      "text": "that's also going to give us different timings."
+    },
+    {
+      "start": 935.64,
+      "end": 938.84,
+      "text": "And really, in the long run, I don't really care about that."
+    },
+    {
+      "start": 938.84,
+      "end": 940.36,
+      "text": "What I would really like to evaluate"
+    },
+    {
+      "start": 940.36,
+      "end": 942.88,
+      "text": "is just the algorithm itself."
+    },
+    {
+      "start": 942.88,
+      "end": 945.92,
+      "text": "Because when we're talking about algorithms,"
+    },
+    {
+      "start": 945.92,
+      "end": 948.48,
+      "text": "it's probably only a handful of algorithms out there"
+    },
+    {
+      "start": 948.48,
+      "end": 951.68,
+      "text": "in the world, right, that we can apply to a given problem."
+    },
+    {
+      "start": 951.68,
+      "end": 954.68,
+      "text": "Whereas there's probably thousands of different implementations"
+    },
+    {
+      "start": 954.68,
+      "end": 956.32,
+      "text": "we can apply to a problem."
+    },
+    {
+      "start": 956.32,
+      "end": 959.68,
+      "text": "So for example, you could have a for loop versus a while loop."
+    },
+    {
+      "start": 959.68,
+      "end": 962.68,
+      "text": "You could have creating intermediate variables"
+    },
+    {
+      "start": 962.68,
+      "end": 964.88,
+      "text": "as an implementation, or you could have"
+    },
+    {
+      "start": 964.88,
+      "end": 967.84,
+      "text": "a list comprehension version of an implementation."
+    },
+    {
+      "start": 967.84,
+      "end": 969.6,
+      "text": "But underlying all of that is going"
+    },
+    {
+      "start": 969.6,
+      "end": 973.84,
+      "text": "to be just some algorithm that you're trying to implement."
+    },
+    {
+      "start": 973.84,
+      "end": 976.92,
+      "text": "So the running time will vary between different implementations,"
+    },
+    {
+      "start": 976.92,
+      "end": 979.32,
+      "text": "which is not really something I want."
+    },
+    {
+      "start": 979.32,
+      "end": 981.64,
+      "text": "The running time will also vary between computers"
+    },
+    {
+      "start": 981.64,
+      "end": 985.48,
+      "text": "if I ran the same programs on an older computer,"
+    },
+    {
+      "start": 985.48,
+      "end": 987.72,
+      "text": "it's probably not going to take five seconds"
+    },
+    {
+      "start": 987.72,
+      "end": 989.76,
+      "text": "to run with an input of 100 million."
+    },
+    {
+      "start": 989.76,
+      "end": 991.96,
+      "text": "It might take 10, or it might take 11, right?"
+    },
+    {
+      "start": 991.96,
+      "end": 995.4,
+      "text": "So the timing is also going to differ between different computers."
+    },
+    {
+      "start": 995.4,
+      "end": 998.48,
+      "text": "It will also differ between different languages, right?"
+    },
+    {
+      "start": 998.48,
+      "end": 1003.96,
+      "text": "So Java versus Python versus C is very efficient at memory."
+    },
+    {
+      "start": 1003.96,
+      "end": 1005.92,
+      "text": "Management, it's going to run very fast,"
+    },
+    {
+      "start": 1005.92,
+      "end": 1007.76,
+      "text": "whereas if Python's a little bit slower,"
+    },
+    {
+      "start": 1007.76,
+      "end": 1009.6,
+      "text": "it's going to run slower."
+    },
+    {
+      "start": 1009.6,
+      "end": 1011.36,
+      "text": "So again, we're actually capturing,"
+    },
+    {
+      "start": 1011.36,
+      "end": 1016.28,
+      "text": "the timing is capturing variations between languages."
+    },
+    {
+      "start": 1016.28,
+      "end": 1019.36,
+      "text": "And the timing is not very predictable for small inputs."
+    },
+    {
+      "start": 1019.36,
+      "end": 1024.24,
+      "text": "So if for some reason, when I was running the square function"
+    },
+    {
+      "start": 1024.24,
+      "end": 1028.24,
+      "text": "here with one, I was also running Netflix in the background,"
+    },
+    {
+      "start": 1028.24,
+      "end": 1031.0,
+      "text": "where my computer decided to update something,"
+    },
+    {
+      "start": 1031.0,
+      "end": 1032.88,
+      "text": "and decided to just dedicate resources"
+    },
+    {
+      "start": 1032.88,
+      "end": 1035.24,
+      "text": "to doing that task at that moment when"
+    },
+    {
+      "start": 1035.24,
+      "end": 1037.76,
+      "text": "I'm trying to run the square of one."
+    },
+    {
+      "start": 1037.76,
+      "end": 1041.68,
+      "text": "This 0.0 seconds might not be 0.0 seconds."
+    },
+    {
+      "start": 1041.68,
+      "end": 1045.56,
+      "text": "It might take away from the time it"
+    },
+    {
+      "start": 1045.56,
+      "end": 1048.32,
+      "text": "allocates to running my square program."
+    },
+    {
+      "start": 1048.32,
+      "end": 1050.44,
+      "text": "And then what we'll see is that this"
+    },
+    {
+      "start": 1050.44,
+      "end": 1054.8,
+      "text": "will no longer be 0.0, it might be 0.1, or something like that."
+    },
+    {
+      "start": 1054.8,
+      "end": 1058.88,
+      "text": "So timing programs is not very good."
+    },
+    {
+      "start": 1058.88,
+      "end": 1062.44,
+      "text": "It's not very consistent with our goal here, which"
+    },
+    {
+      "start": 1062.44,
+      "end": 1064.56,
+      "text": "is to evaluate algorithms."
+    },
+    {
+      "start": 1064.56,
+      "end": 1065.32,
+      "text": "All right."
+    },
+    {
+      "start": 1065.32,
+      "end": 1067.24,
+      "text": "Let's see if we can do better with the idea"
+    },
+    {
+      "start": 1067.24,
+      "end": 1070.56,
+      "text": "of counting the number of operations."
+    },
+    {
+      "start": 1070.56,
+      "end": 1076.2,
+      "text": "So rather than focusing on describing our program"
+    },
+    {
+      "start": 1076.2,
+      "end": 1081.8,
+      "text": "in terms of human time, 1 second, 0.5 seconds, things like that,"
+    },
+    {
+      "start": 1081.8,
+      "end": 1085.8,
+      "text": "let's come up with some operations in Python that"
+    },
+    {
+      "start": 1085.8,
+      "end": 1089.0,
+      "text": "take one time unit."
+    },
+    {
+      "start": 1089.0,
+      "end": 1092.48,
+      "text": "And we're going to say that all of these really basic operations"
+    },
+    {
+      "start": 1092.48,
+      "end": 1094.72,
+      "text": "can say that they take the same amount of time."
+    },
+    {
+      "start": 1094.72,
+      "end": 1097.52,
+      "text": "I don't care if they're like 10 to the negative 9 seconds"
+    },
+    {
+      "start": 1097.52,
+      "end": 1099.76,
+      "text": "or 2 times 10 to the negative 9 seconds."
+    },
+    {
+      "start": 1099.76,
+      "end": 1100.88,
+      "text": "I don't care about that."
+    },
+    {
+      "start": 1100.88,
+      "end": 1103.32,
+      "text": "I just know that they're really fast."
+    },
+    {
+      "start": 1103.32,
+      "end": 1105.56,
+      "text": "And if they're really fast, I can say that each of them"
+    },
+    {
+      "start": 1105.56,
+      "end": 1106.92,
+      "text": "just take one unit of time."
+    },
+    {
+      "start": 1106.92,
+      "end": 1110.36,
+      "text": "So I'll just count them all as one unit of time."
+    },
+    {
+      "start": 1110.36,
+      "end": 1113.68,
+      "text": "So the examples of those are mathematical operations."
+    },
+    {
+      "start": 1113.68,
+      "end": 1114.48,
+      "text": "They're pretty fast."
+    },
+    {
+      "start": 1114.48,
+      "end": 1116.48,
+      "text": "So no matter whether I'm multiplying, dividing,"
+    },
+    {
+      "start": 1116.48,
+      "end": 1118.08,
+      "text": "adding, subtracting, taking something"
+    },
+    {
+      "start": 1118.08,
+      "end": 1119.4,
+      "text": "to the power of something else, I'm"
+    },
+    {
+      "start": 1119.4,
+      "end": 1124.12,
+      "text": "going to say that each one of those takes one unit of time."
+    },
+    {
+      "start": 1124.12,
+      "end": 1126.36,
+      "text": "Comparing something, so a less than b,"
+    },
+    {
+      "start": 1126.36,
+      "end": 1129.2,
+      "text": "3 greater than 4, things like that, equality,"
+    },
+    {
+      "start": 1129.2,
+      "end": 1132.92,
+      "text": "also super fast to do, also takes one unit of time."
+    },
+    {
+      "start": 1132.92,
+      "end": 1135.2,
+      "text": "Assigning something, so a is equal to 3."
+    },
+    {
+      "start": 1135.2,
+      "end": 1137.08,
+      "text": "That assignment statement right there,"
+    },
+    {
+      "start": 1137.08,
+      "end": 1140.36,
+      "text": "also pretty fast to do, takes one unit of time,"
+    },
+    {
+      "start": 1140.36,
+      "end": 1142.76,
+      "text": "and then accessing objects in memory."
+    },
+    {
+      "start": 1142.76,
+      "end": 1147.48,
+      "text": "Also pretty fast takes one unit of time."
+    },
+    {
+      "start": 1147.48,
+      "end": 1150.92,
+      "text": "So with this new definition of time, quote unquote,"
+    },
+    {
+      "start": 1150.92,
+      "end": 1153.2,
+      "text": "where we have these units of time,"
+    },
+    {
+      "start": 1153.2,
+      "end": 1159.4,
+      "text": "let's figure out how long these functions actually take."
+    },
+    {
+      "start": 1159.4,
+      "end": 1162.04,
+      "text": "So our Celsius to Fahrenheit function"
+    },
+    {
+      "start": 1162.04,
+      "end": 1165.36,
+      "text": "has three operations in it."
+    },
+    {
+      "start": 1165.36,
+      "end": 1168.52,
+      "text": "I got a multiplication, a division, and an addition."
+    },
+    {
+      "start": 1168.52,
+      "end": 1171.44,
+      "text": "I don't care the little variations that each one of these"
+    },
+    {
+      "start": 1171.44,
+      "end": 1173.92,
+      "text": "take to actually do inside computer memory,"
+    },
+    {
+      "start": 1173.92,
+      "end": 1176.32,
+      "text": "I'm going to say that the Celsius to Fahrenheit program"
+    },
+    {
+      "start": 1176.32,
+      "end": 1180.56,
+      "text": "takes three units of time."
+    },
+    {
+      "start": 1180.56,
+      "end": 1182.68,
+      "text": "So no matter what the input is, if I'm"
+    },
+    {
+      "start": 1182.72,
+      "end": 1186.08,
+      "text": "converting zero Celsius or a million Celsius,"
+    },
+    {
+      "start": 1186.08,
+      "end": 1189.32,
+      "text": "the program will still just take three units of time"
+    },
+    {
+      "start": 1189.32,
+      "end": 1192.19,
+      "text": "to complete."
+    },
+    {
+      "start": 1192.19,
+      "end": 1194.83,
+      "text": "How about my sum?"
+    },
+    {
+      "start": 1194.83,
+      "end": 1196.87,
+      "text": "So we'll go through step by step."
+    },
+    {
+      "start": 1196.87,
+      "end": 1200.83,
+      "text": "So in my sum, I've got one assignment statement here,"
+    },
+    {
+      "start": 1200.83,
+      "end": 1204.15,
+      "text": "so that's going to be one operation."
+    },
+    {
+      "start": 1204.15,
+      "end": 1207.35,
+      "text": "The for loop here is going to take i"
+    },
+    {
+      "start": 1207.35,
+      "end": 1209.75,
+      "text": "and assign it to one of the values in the range, right?"
+    },
+    {
+      "start": 1209.75,
+      "end": 1211.27,
+      "text": "That's just internally what it does."
+    },
+    {
+      "start": 1211.27,
+      "end": 1213.07,
+      "text": "So that's going to be one operation each time"
+    },
+    {
+      "start": 1213.07,
+      "end": 1215.19,
+      "text": "through the loop."
+    },
+    {
+      "start": 1215.19,
+      "end": 1219.91,
+      "text": "And then total plus equals i is going to be two operations"
+    },
+    {
+      "start": 1219.91,
+      "end": 1226.39,
+      "text": "because I have total plus i on the right-hand side."
+    },
+    {
+      "start": 1226.39,
+      "end": 1228.03,
+      "text": "That's one operation."
+    },
+    {
+      "start": 1228.03,
+      "end": 1234.91,
+      "text": "And then assigning that back to total is my second operation."
+    },
+    {
+      "start": 1234.91,
+      "end": 1237.15,
+      "text": "So that's two operations there."
+    },
+    {
+      "start": 1237.15,
+      "end": 1238.83,
+      "text": "And that's it."
+    },
+    {
+      "start": 1238.83,
+      "end": 1242.03,
+      "text": "But notice our for loop."
+    },
+    {
+      "start": 1242.03,
+      "end": 1245.71,
+      "text": "These three operations here, the one for assigning i"
+    },
+    {
+      "start": 1245.71,
+      "end": 1246.71,
+      "text": "to be a value here."
+    },
+    {
+      "start": 1246.71,
+      "end": 1252.07,
+      "text": "And these two operations here repeat x plus one times, right?"
+    },
+    {
+      "start": 1252.07,
+      "end": 1253.71,
+      "text": "Zero all the way up to x."
+    },
+    {
+      "start": 1253.71,
+      "end": 1256.31,
+      "text": "That's x plus one total times."
+    },
+    {
+      "start": 1256.31,
+      "end": 1262.15,
+      "text": "So how long does this program actually take?"
+    },
+    {
+      "start": 1262.15,
+      "end": 1263.35,
+      "text": "Well, we count all that up."
+    },
+    {
+      "start": 1263.35,
+      "end": 1266.99,
+      "text": "So the one for the total equals zero plus."
+    },
+    {
+      "start": 1266.99,
+      "end": 1270.39,
+      "text": "And we're multiplying x plus one times what?"
+    },
+    {
+      "start": 1270.39,
+      "end": 1272.95,
+      "text": "The one plus the two, which gives us"
+    },
+    {
+      "start": 1272.95,
+      "end": 1275.11,
+      "text": "three x plus four total operations."
+    },
+    {
+      "start": 1275.11,
+      "end": 1278.39,
+      "text": "So now we're noting this in terms of the input, which"
+    },
+    {
+      "start": 1278.39,
+      "end": 1280.71,
+      "text": "is kind of cool, right?"
+    },
+    {
+      "start": 1280.71,
+      "end": 1284.23,
+      "text": "So now I have this nice little formula where if I know my input"
+    },
+    {
+      "start": 1284.23,
+      "end": 1288.59,
+      "text": "is 10, I can actually tell you how many units of time"
+    },
+    {
+      "start": 1288.59,
+      "end": 1291.82,
+      "text": "this program will take."
+    },
+    {
+      "start": 1291.82,
+      "end": 1292.94,
+      "text": "All right, how about the square?"
+    },
+    {
+      "start": 1292.94,
+      "end": 1294.14,
+      "text": "It's going to be very similar."
+    },
+    {
+      "start": 1294.14,
+      "end": 1297.18,
+      "text": "So I've got one operation for assignment here."
+    },
+    {
+      "start": 1297.18,
+      "end": 1300.14,
+      "text": "This is one operation for grabbing the i"
+    },
+    {
+      "start": 1300.14,
+      "end": 1302.58,
+      "text": "and making it one of the values in the range."
+    },
+    {
+      "start": 1302.58,
+      "end": 1305.54,
+      "text": "Similarly for the inner loop, one operation there."
+    },
+    {
+      "start": 1305.54,
+      "end": 1308.22,
+      "text": "And then square sum plus equals one for the same reason"
+    },
+    {
+      "start": 1308.22,
+      "end": 1311.22,
+      "text": "as this is two operations, right?"
+    },
+    {
+      "start": 1311.22,
+      "end": 1313.7,
+      "text": "One for the right-hand side, doing the addition,"
+    },
+    {
+      "start": 1313.7,
+      "end": 1316.82,
+      "text": "and two for making the assignment."
+    },
+    {
+      "start": 1316.82,
+      "end": 1318.46,
+      "text": "Let's not forget our four loops, right?"
+    },
+    {
+      "start": 1318.46,
+      "end": 1319.78,
+      "text": "We've got two four loops here."
+    },
+    {
+      "start": 1319.78,
+      "end": 1323.66,
+      "text": "So the inner one will repeat n times."
+    },
+    {
+      "start": 1323.66,
+      "end": 1327.1,
+      "text": "And for each one of those outer n times,"
+    },
+    {
+      "start": 1327.1,
+      "end": 1332.1,
+      "text": "we do the inner n times, this nested four loop situation"
+    },
+    {
+      "start": 1332.1,
+      "end": 1333.06,
+      "text": "here."
+    },
+    {
+      "start": 1333.06,
+      "end": 1336.98,
+      "text": "So the total number of time units that this square will take"
+    },
+    {
+      "start": 1336.98,
+      "end": 1341.82,
+      "text": "is the one over here for this square sum equals zero plus."
+    },
+    {
+      "start": 1341.82,
+      "end": 1343.54,
+      "text": "And then I've got these nested four loops."
+    },
+    {
+      "start": 1343.54,
+      "end": 1348.74,
+      "text": "So the other one goes through n times, sorry, n times,"
+    },
+    {
+      "start": 1348.74,
+      "end": 1352.44,
+      "text": "the one operation multiplied by the inner four loop"
+    },
+    {
+      "start": 1352.44,
+      "end": 1355.78,
+      "text": "also n times times what is the operations done"
+    },
+    {
+      "start": 1355.78,
+      "end": 1356.98,
+      "text": "in the inner four loop?"
+    },
+    {
+      "start": 1356.98,
+      "end": 1358.42,
+      "text": "Well, it's this one."
+    },
+    {
+      "start": 1358.42,
+      "end": 1359.62,
+      "text": "Plus these two."
+    },
+    {
+      "start": 1359.62,
+      "end": 1361.46,
+      "text": "So the one plus the two."
+    },
+    {
+      "start": 1361.46,
+      "end": 1370.78,
+      "text": "So in total, three n squared plus one operations."
+    },
+    {
+      "start": 1370.78,
+      "end": 1373.5,
+      "text": "So let's run this."
+    },
+    {
+      "start": 1373.5,
+      "end": 1375.5,
+      "text": "And now that we're counting operations,"
+    },
+    {
+      "start": 1375.5,
+      "end": 1379.78,
+      "text": "we should be able to see a better pattern."
+    },
+    {
+      "start": 1379.78,
+      "end": 1382.22,
+      "text": "So here's my Celsius to Fahrenheit."
+    },
+    {
+      "start": 1382.22,
+      "end": 1385.22,
+      "text": "My sum and square slightly changed"
+    },
+    {
+      "start": 1385.22,
+      "end": 1388.46,
+      "text": "because I've got this little counter variable within each"
+    },
+    {
+      "start": 1388.46,
+      "end": 1392.06,
+      "text": "function that is going to increment each time"
+    },
+    {
+      "start": 1392.06,
+      "end": 1393.38,
+      "text": "I see an operation."
+    },
+    {
+      "start": 1393.38,
+      "end": 1395.26,
+      "text": "So obviously, for Celsius to Fahrenheit,"
+    },
+    {
+      "start": 1395.26,
+      "end": 1397.78,
+      "text": "it's always three."
+    },
+    {
+      "start": 1397.78,
+      "end": 1399.58,
+      "text": "So when I do my return, I'm just going"
+    },
+    {
+      "start": 1399.58,
+      "end": 1402.3,
+      "text": "to return the counter variable and then the regular thing"
+    },
+    {
+      "start": 1402.3,
+      "end": 1406.23,
+      "text": "that this function should return as a two."
+    },
+    {
+      "start": 1406.23,
+      "end": 1408.67,
+      "text": "For my sum, this counter equals one"
+    },
+    {
+      "start": 1408.67,
+      "end": 1411.79,
+      "text": "is a stands for this assignment statement."
+    },
+    {
+      "start": 1411.79,
+      "end": 1413.87,
+      "text": "And then each time through the loop,"
+    },
+    {
+      "start": 1413.87,
+      "end": 1417.87,
+      "text": "I'm going to increment my counter for the three operations,"
+    },
+    {
+      "start": 1417.87,
+      "end": 1421.23,
+      "text": "assigning the i to be one of the values in the range,"
+    },
+    {
+      "start": 1421.23,
+      "end": 1424.71,
+      "text": "and then two more for this total plus equals i."
+    },
+    {
+      "start": 1424.71,
+      "end": 1428.07,
+      "text": "So that's going to get incremented each time through the loop."
+    },
+    {
+      "start": 1428.07,
+      "end": 1429.91,
+      "text": "And then the square similarly."
+    },
+    {
+      "start": 1429.91,
+      "end": 1433.47,
+      "text": "So here's my counter equals one for this statement here."
+    },
+    {
+      "start": 1433.47,
+      "end": 1436.63,
+      "text": "Counter plus equals one for grabbing the i as one"
+    },
+    {
+      "start": 1436.63,
+      "end": 1439.43,
+      "text": "of these values, and then counter plus equals three"
+    },
+    {
+      "start": 1439.43,
+      "end": 1441.67,
+      "text": "for grabbing the j to be one of these values"
+    },
+    {
+      "start": 1441.67,
+      "end": 1445.77,
+      "text": "and incrementing this my sum."
+    },
+    {
+      "start": 1445.77,
+      "end": 1448.09,
+      "text": "So because of where I place these counters,"
+    },
+    {
+      "start": 1448.09,
+      "end": 1451.81,
+      "text": "Python will automatically count it all up for no matter"
+    },
+    {
+      "start": 1451.81,
+      "end": 1453.61,
+      "text": "how many loops I've got."
+    },
+    {
+      "start": 1453.61,
+      "end": 1457.45,
+      "text": "So here's my wrapper for counting slightly different"
+    },
+    {
+      "start": 1457.45,
+      "end": 1458.41,
+      "text": "than the timing one."
+    },
+    {
+      "start": 1458.41,
+      "end": 1460.13,
+      "text": "Because now I'm actually going to also"
+    },
+    {
+      "start": 1460.13,
+      "end": 1464.81,
+      "text": "keep track of how much, how many more operations"
+    },
+    {
+      "start": 1464.81,
+      "end": 1469.17,
+      "text": "I've done compared to the previous input."
+    },
+    {
+      "start": 1469.17,
+      "end": 1471.01,
+      "text": "So let me show you what that means."
+    },
+    {
+      "start": 1471.01,
+      "end": 1475.57,
+      "text": "Let's run Celsius to Fahrenheit with the following inputs."
+    },
+    {
+      "start": 1475.57,
+      "end": 1479.13,
+      "text": "So I'm, first of all, reporting the total number of operations,"
+    },
+    {
+      "start": 1479.13,
+      "end": 1480.41,
+      "text": "just like I did with timing."
+    },
+    {
+      "start": 1480.41,
+      "end": 1482.69,
+      "text": "So always three operations, no surprise there."
+    },
+    {
+      "start": 1482.73,
+      "end": 1485.25,
+      "text": "That's what we coded up basically."
+    },
+    {
+      "start": 1485.25,
+      "end": 1487.73,
+      "text": "But then I'm also reporting here, and that's"
+    },
+    {
+      "start": 1487.73,
+      "end": 1490.65,
+      "text": "done inside the wrapper function, the count wrapper,"
+    },
+    {
+      "start": 1490.65,
+      "end": 1494.89,
+      "text": "how many more operations is this based on the previous one?"
+    },
+    {
+      "start": 1494.89,
+      "end": 1496.57,
+      "text": "So the first one's a little weird."
+    },
+    {
+      "start": 1496.57,
+      "end": 1499.57,
+      "text": "But when my input is 10 times more,"
+    },
+    {
+      "start": 1499.57,
+      "end": 1501.85,
+      "text": "I went from 100 to 1,000."
+    },
+    {
+      "start": 1501.85,
+      "end": 1504.85,
+      "text": "I've done one more operation."
+    },
+    {
+      "start": 1504.85,
+      "end": 1506.01,
+      "text": "No change, obviously, right?"
+    },
+    {
+      "start": 1506.01,
+      "end": 1510.45,
+      "text": "Because it's always three operations done in total."
+    },
+    {
+      "start": 1510.45,
+      "end": 1513.53,
+      "text": "So just for station sake, right?"
+    },
+    {
+      "start": 1513.57,
+      "end": 1514.69,
+      "text": "This is the slide."
+    },
+    {
+      "start": 1514.69,
+      "end": 1517.73,
+      "text": "So no matter what happens to the input here,"
+    },
+    {
+      "start": 1517.73,
+      "end": 1522.09,
+      "text": "the number of operations in these units of time, which"
+    },
+    {
+      "start": 1522.09,
+      "end": 1526.5,
+      "text": "we're just counting the number of operations is three."
+    },
+    {
+      "start": 1526.5,
+      "end": 1528.22,
+      "text": "What about the sum?"
+    },
+    {
+      "start": 1528.22,
+      "end": 1531.26,
+      "text": "So remember, the sum had that for loop in it."
+    },
+    {
+      "start": 1531.26,
+      "end": 1535.78,
+      "text": "Let's run that and see how many operations are here."
+    },
+    {
+      "start": 1535.78,
+      "end": 1539.46,
+      "text": "So first, I'm going to report the number of operations."
+    },
+    {
+      "start": 1539.46,
+      "end": 1541.78,
+      "text": "So when the input is 100, it's 304."
+    },
+    {
+      "start": 1541.78,
+      "end": 1544.18,
+      "text": "When the input is 1,000, it's 3,000 for."
+    },
+    {
+      "start": 1544.18,
+      "end": 1546.9,
+      "text": "When the input is 10,000, it's 30,000 for."
+    },
+    {
+      "start": 1546.9,
+      "end": 1549.22,
+      "text": "So that matches up the formula we came up with, right?"
+    },
+    {
+      "start": 1549.22,
+      "end": 1550.78,
+      "text": "3x plus 4."
+    },
+    {
+      "start": 1550.78,
+      "end": 1552.26,
+      "text": "That's pretty cool."
+    },
+    {
+      "start": 1552.26,
+      "end": 1554.46,
+      "text": "And then you can see now here, I'm"
+    },
+    {
+      "start": 1554.46,
+      "end": 1558.62,
+      "text": "reporting how many more operations is this line based"
+    },
+    {
+      "start": 1558.62,
+      "end": 1560.38,
+      "text": "on the previous line."
+    },
+    {
+      "start": 1560.38,
+      "end": 1562.5,
+      "text": "So it's about 9.8 times more, right?"
+    },
+    {
+      "start": 1562.5,
+      "end": 1566.46,
+      "text": "So when my input increases by 10 from 100 to 1,000,"
+    },
+    {
+      "start": 1566.46,
+      "end": 1571.34,
+      "text": "I am doing approximately 9.88 times more operations."
+    },
+    {
+      "start": 1571.34,
+      "end": 1575.86,
+      "text": "When my input increases from 1,000 to 10,000, again by 10,"
+    },
+    {
+      "start": 1575.86,
+      "end": 1581.77,
+      "text": "I'm doing 9.98 times more operations."
+    },
+    {
+      "start": 1581.77,
+      "end": 1586.69,
+      "text": "So we see a nice little steady state going on here, right?"
+    },
+    {
+      "start": 1586.69,
+      "end": 1590.41,
+      "text": "Where when my input gets really, really big,"
+    },
+    {
+      "start": 1590.41,
+      "end": 1593.33,
+      "text": "it looks like I'm approaching approximately 10 times"
+    },
+    {
+      "start": 1593.33,
+      "end": 1598.09,
+      "text": "as many operations, right, when my input is 10 times more."
+    },
+    {
+      "start": 1598.09,
+      "end": 1600.97,
+      "text": "This is obviously more apparent when the input is big,"
+    },
+    {
+      "start": 1600.97,
+      "end": 1604.17,
+      "text": "because the tiny variations in my formula,"
+    },
+    {
+      "start": 1604.17,
+      "end": 1608.85,
+      "text": "the plus 4, specifically, makes less of an impact"
+    },
+    {
+      "start": 1608.85,
+      "end": 1611.69,
+      "text": "when my input is really large."
+    },
+    {
+      "start": 1611.69,
+      "end": 1614.49,
+      "text": "And this is kind of going in line with our motivation."
+    },
+    {
+      "start": 1614.49,
+      "end": 1616.61,
+      "text": "When the input data is really, really big,"
+    },
+    {
+      "start": 1616.61,
+      "end": 1618.97,
+      "text": "what I'd like to report is sort of the algorithm"
+    },
+    {
+      "start": 1618.97,
+      "end": 1620.61,
+      "text": "and how long it takes."
+    },
+    {
+      "start": 1620.61,
+      "end": 1623.89,
+      "text": "I don't care that the algorithm takes 3x plus 4"
+    },
+    {
+      "start": 1623.89,
+      "end": 1630.73,
+      "text": "or 3x times 3x as operations, right?"
+    },
+    {
+      "start": 1630.73,
+      "end": 1632.93,
+      "text": "When the input is really big, all I care"
+    },
+    {
+      "start": 1632.93,
+      "end": 1635.37,
+      "text": "is that it's sort of on the order of x, right?"
+    },
+    {
+      "start": 1635.37,
+      "end": 1638.57,
+      "text": "That's something we'll get at next lecture."
+    },
+    {
+      "start": 1638.57,
+      "end": 1640.25,
+      "text": "But this is the big idea here."
+    },
+    {
+      "start": 1640.25,
+      "end": 1645.25,
+      "text": "When the input increases by 10, it seems like at steady state,"
+    },
+    {
+      "start": 1645.25,
+      "end": 1648.17,
+      "text": "our number of operations increases by 10 as well."
+    },
+    {
+      "start": 1648.17,
+      "end": 1652.34,
+      "text": "So it's sort of this linear relationship."
+    },
+    {
+      "start": 1652.34,
+      "end": 1658.62,
+      "text": "All right, what about the last function, the square?"
+    },
+    {
+      "start": 1658.62,
+      "end": 1661.38,
+      "text": "So I'm doing something a little special here."
+    },
+    {
+      "start": 1661.38,
+      "end": 1664.94,
+      "text": "I have two different inputs I'm going to run the square with."
+    },
+    {
+      "start": 1664.94,
+      "end": 1668.78,
+      "text": "So the first one is L2A."
+    },
+    {
+      "start": 1668.78,
+      "end": 1673.7,
+      "text": "So I'm going to run square with input 128, 256, 512, 1024."
+    },
+    {
+      "start": 1673.7,
+      "end": 1677.62,
+      "text": "So I'm basically increasing my input by 2, right?"
+    },
+    {
+      "start": 1677.62,
+      "end": 1682.94,
+      "text": "I'm multiplying my input by 2 each time."
+    },
+    {
+      "start": 1682.94,
+      "end": 1685.5,
+      "text": "And then I'm going to run it with L2B,"
+    },
+    {
+      "start": 1685.5,
+      "end": 1689.46,
+      "text": "where my input increases by 10 each time."
+    },
+    {
+      "start": 1689.46,
+      "end": 1691.54,
+      "text": "So we're going to see if we can figure out a relationship"
+    },
+    {
+      "start": 1691.54,
+      "end": 1693.86,
+      "text": "between these for the square."
+    },
+    {
+      "start": 1693.86,
+      "end": 1695.7,
+      "text": "Because that one was a little hard to figure out"
+    },
+    {
+      "start": 1695.7,
+      "end": 1703.34,
+      "text": "in just pure timing without actually waiting for minutes or days."
+    },
+    {
+      "start": 1703.34,
+      "end": 1706.1,
+      "text": "OK, so we've got something to work with here."
+    },
+    {
+      "start": 1706.1,
+      "end": 1707.46,
+      "text": "So here I've got my square."
+    },
+    {
+      "start": 1707.46,
+      "end": 1712.9,
+      "text": "So this first bit here is when my input increased by 2."
+    },
+    {
+      "start": 1712.9,
+      "end": 1718.14,
+      "text": "And down here, just finished, is when my input increases by 10."
+    },
+    {
+      "start": 1718.14,
+      "end": 1724.1,
+      "text": "So number of operations when my input increases by 2"
+    },
+    {
+      "start": 1724.1,
+      "end": 1725.98,
+      "text": "are not so important."
+    },
+    {
+      "start": 1725.98,
+      "end": 1727.42,
+      "text": "Yes, they're big."
+    },
+    {
+      "start": 1727.42,
+      "end": 1729.54,
+      "text": "But what I'm really interested in, just"
+    },
+    {
+      "start": 1729.54,
+      "end": 1732.18,
+      "text": "like what we saw in the miceome example,"
+    },
+    {
+      "start": 1732.18,
+      "end": 1735.7,
+      "text": "is what happens to the steady state as the input gets really big, right?"
+    },
+    {
+      "start": 1735.7,
+      "end": 1739.06,
+      "text": "How many more operations are we doing?"
+    },
+    {
+      "start": 1739.06,
+      "end": 1742.26,
+      "text": "And what we can see is that the number of operations"
+    },
+    {
+      "start": 1742.26,
+      "end": 1747.66,
+      "text": "as the input gets really big is approximately four times more."
+    },
+    {
+      "start": 1747.66,
+      "end": 1755.29,
+      "text": "In the case where I increase my input by 2 every round."
+    },
+    {
+      "start": 1755.29,
+      "end": 1762.35,
+      "text": "So when I increase my input by 2, the number of operations"
+    },
+    {
+      "start": 1762.35,
+      "end": 1764.35,
+      "text": "are going to be four times more."
+    },
+    {
+      "start": 1764.35,
+      "end": 1767.07,
+      "text": "Well, what about when I increase my input by 10, right?"
+    },
+    {
+      "start": 1767.07,
+      "end": 1769.63,
+      "text": "1, 10, 100, 1,000, and so on?"
+    },
+    {
+      "start": 1769.63,
+      "end": 1773.11,
+      "text": "Again, I'm not so much interested in the number of operations,"
+    },
+    {
+      "start": 1773.11,
+      "end": 1775.31,
+      "text": "but what happens to the steady state?"
+    },
+    {
+      "start": 1775.31,
+      "end": 1777.99,
+      "text": "With very few operations, it's hard to tell."
+    },
+    {
+      "start": 1777.99,
+      "end": 1782.15,
+      "text": "But as we increase it, we see that it goes towards approximately"
+    },
+    {
+      "start": 1782.15,
+      "end": 1783.63,
+      "text": "100, right?"
+    },
+    {
+      "start": 1783.63,
+      "end": 1786.79,
+      "text": "So when my input increases by 10, that"
+    },
+    {
+      "start": 1786.79,
+      "end": 1793.47,
+      "text": "takes me to about 100-fold increase in the number of operations."
+    },
+    {
+      "start": 1793.47,
+      "end": 1797.39,
+      "text": "So now, can you guys see the relationship between the input"
+    },
+    {
+      "start": 1797.39,
+      "end": 1801.03,
+      "text": "for the square and the number of operations?"
+    },
+    {
+      "start": 1801.03,
+      "end": 1801.75,
+      "text": "You can, right?"
+    },
+    {
+      "start": 1801.75,
+      "end": 1806.11,
+      "text": "So it's approximately an n-squared relationship, right?"
+    },
+    {
+      "start": 1806.11,
+      "end": 1812.47,
+      "text": "When my input is n, the number of operations"
+    },
+    {
+      "start": 1812.47,
+      "end": 1819.08,
+      "text": "is going to be on the order of n-squared more."
+    },
+    {
+      "start": 1819.08,
+      "end": 1822.72,
+      "text": "So counting operations is actually a lot better than timing,"
+    },
+    {
+      "start": 1822.72,
+      "end": 1823.68,
+      "text": "as we can see, right?"
+    },
+    {
+      "start": 1823.68,
+      "end": 1826.84,
+      "text": "We've eliminated a bunch of those red x's, right?"
+    },
+    {
+      "start": 1826.84,
+      "end": 1830.76,
+      "text": "We no longer have to deal with variations"
+    },
+    {
+      "start": 1830.76,
+      "end": 1835.2,
+      "text": "between computers because before counting this on the computer,"
+    },
+    {
+      "start": 1835.2,
+      "end": 1836.2,
+      "text": "that's slower fast."
+    },
+    {
+      "start": 1836.2,
+      "end": 1838.96,
+      "text": "We're still counting the same amount of stuff."
+    },
+    {
+      "start": 1838.96,
+      "end": 1841.08,
+      "text": "Languages, again, it's not going to matter"
+    },
+    {
+      "start": 1841.08,
+      "end": 1843.96,
+      "text": "because you'll implement it in a similar way."
+    },
+    {
+      "start": 1843.96,
+      "end": 1846.84,
+      "text": "Small inputs is still sort of iffy, right?"
+    },
+    {
+      "start": 1846.84,
+      "end": 1849.2,
+      "text": "We saw the square was a little bit unpredictable"
+    },
+    {
+      "start": 1849.2,
+      "end": 1853.12,
+      "text": "when the input was pretty small, right down here, 60,"
+    },
+    {
+      "start": 1853.12,
+      "end": 1854.6,
+      "text": "then straight up to 90."
+    },
+    {
+      "start": 1854.6,
+      "end": 1857.64,
+      "text": "But we didn't take long to see the steady state."
+    },
+    {
+      "start": 1857.64,
+      "end": 1860.12,
+      "text": "So it's actually better than before, better than timing."
+    },
+    {
+      "start": 1860.12,
+      "end": 1862.56,
+      "text": "It's not zero at least."
+    },
+    {
+      "start": 1862.56,
+      "end": 1864.72,
+      "text": "But now the problem becomes sort of what's"
+    },
+    {
+      "start": 1864.72,
+      "end": 1867.72,
+      "text": "the definition of which operations to count?"
+    },
+    {
+      "start": 1867.72,
+      "end": 1870.96,
+      "text": "Notice our functions have a return value."
+    },
+    {
+      "start": 1870.96,
+      "end": 1873.64,
+      "text": "Do we count the return as an operation?"
+    },
+    {
+      "start": 1873.64,
+      "end": 1874.72,
+      "text": "Technically, you should, right?"
+    },
+    {
+      "start": 1874.72,
+      "end": 1877.16,
+      "text": "That's a value that's being passed between functions."
+    },
+    {
+      "start": 1877.16,
+      "end": 1879.76,
+      "text": "So that's going to take some time to run."
+    },
+    {
+      "start": 1879.76,
+      "end": 1882.4,
+      "text": "But we didn't actually count it in our example, right?"
+    },
+    {
+      "start": 1882.4,
+      "end": 1884.76,
+      "text": "But you could if you wanted to."
+    },
+    {
+      "start": 1884.76,
+      "end": 1887.52,
+      "text": "So that's where we stand, right?"
+    },
+    {
+      "start": 1887.52,
+      "end": 1894.44,
+      "text": "We've got timing and counting, just as an initial example."
+    },
+    {
+      "start": 1894.44,
+      "end": 1896.84,
+      "text": "Next lecture, we're going to look at a few more examples"
+    },
+    {
+      "start": 1896.84,
+      "end": 1899.4,
+      "text": "with lists and things like that, just again,"
+    },
+    {
+      "start": 1899.4,
+      "end": 1902.04,
+      "text": "timing and counting those functions."
+    },
+    {
+      "start": 1902.04,
+      "end": 1904.28,
+      "text": "But again, the big idea here is that we're"
+    },
+    {
+      "start": 1904.28,
+      "end": 1906.76,
+      "text": "trying to get at evaluating just a handful"
+    },
+    {
+      "start": 1906.76,
+      "end": 1908.28,
+      "text": "of different algorithms, sort of what's"
+    },
+    {
+      "start": 1908.28,
+      "end": 1913.2,
+      "text": "the order of growth as the input becomes really, really big."
+    },
+    {
+      "start": 1913.2,
+      "end": 1915.36,
+      "text": "Because all we're interested in is how scalable"
+    },
+    {
+      "start": 1915.36,
+      "end": 1918.08,
+      "text": "are these programs that we're running when the input is really"
+    },
+    {
+      "start": 1918.08,
+      "end": 1920.36,
+      "text": "big, when we're dealing with big data."
+    },
+    {
+      "start": 1920.36,
+      "end": 1923.44,
+      "text": "And so that's what we're going to start talking about next"
+    },
+    {
+      "start": 1923.44,
+      "end": 1923.92,
+      "text": "lecture."
+    }
+  ]
+}

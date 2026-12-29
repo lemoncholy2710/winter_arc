@@ -1,0 +1,4 @@
+# Libraries the app needs to run (this is the file a deployed app installs, so it stays small).
+streamlit
+rank_bm25
+numpy

@@ -1,0 +1,31 @@
+{
+  "lecture_id": "mitochondria",
+  "title": "Khan Academy - Mitochondria",
+  "settings": {
+    "smooth": 3,
+    "threshold_std": 0.0,
+    "min_chapter": 75.0
+  },
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Mitochondria, membrane-bound nucleus, atp factories",
+      "fallback_title": "Let's delve into the world of mitochondria, which are probably my fav…"
+    },
+    {
+      "start": 231,
+      "title": "Inner membrane, surface area, intermembrane space",
+      "fallback_title": "even at the cellular level, that's kind of mind-boggling."
+    },
+    {
+      "start": 526,
+      "title": "Mitochondrial dna, mitochondria, egg",
+      "fallback_title": "This is the matrix."
+    },
+    {
+      "start": 763,
+      "title": "Christie, inner membrane, space inside",
+      "fallback_title": "a picture of mitochondria, it seems to back up this textbook model of…"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "lecture_id": "trees",
+  "chapters": [
+    {"start": 0, "title": "Introduction and recap"},
+    {"start": 96, "title": "Trees terminology"},
+    {"start": 308, "title": "Levels, height and degree"},
+    {"start": 412, "title": "Real-world examples of trees"},
+    {"start": 513, "title": "Ordered trees and binary trees"},
+    {"start": 731, "title": "Recursive definitions"},
+    {"start": 904, "title": "Decision trees"},
+    {"start": 966, "title": "Complete binary trees"},
+    {"start": 1327, "title": "Minimum and maximum height of a binary tree"},
+    {"start": 1603, "title": "Leaves and internal nodes"},
+    {"start": 1937, "title": "Tree abstract data type and methods"},
+    {"start": 2197, "title": "Binary tree operations and node structure"},
+    {"start": 2355, "title": "Representing general trees"}
+  ]
+}

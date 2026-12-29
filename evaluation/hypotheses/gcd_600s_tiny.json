@@ -1,0 +1,162 @@
+{
+  "clip_id": "gcd_600s",
+  "lecture_id": "gcd",
+  "model": "tiny",
+  "start": 600,
+  "duration": 120,
+  "seconds_to_transcribe": 9.79,
+  "speed_x_realtime": 12.26,
+  "text": "possibilities as factors, we don't have to look at any number because an m because it cannot go into an evening. So all we need to do to compute the factors of m is to test every number in the range 1 to m. And if it divides m without a remainder, then we add it to the list of factors. So we start with an empty list of factors and we consider return 1, 2, 3, 4 up to m. And for each such number, we check whether if we divide m by this number, we get a remainder of 0. We add it to the list. So let us look at a concrete example. Let us try to compute the GCT of 14 and 63. So the first step in our algorithm says to compute the factors of 40. So by our observation above, the factors of 14 must lie between 1 and 14. Nothing bigger than 14 can be a factor. So we start by listing out all the possible factors between 1 and 14 and testing them. So we know of course that 1 will always divide. In this case, 2 divides 14 because 14 divided to 7 with no remainder. Now 3 does not divide. 4 does not divide. 5 does not divide. 6 does not divide. But 7 does because if we divide 14 by 7, we get a remainder of 0. Then again, 8 does not divide. 9 does not divide and so on. And finally we find that the only other factors left is 14 itself. So for every number m, 1 and m will be factors and then there may be factors in between. So having done this, we have now identified the factors of 14 and these factors are precisely 1, 2, 7 and 14. So the next step in computing the GCT of 14 and 63 is to compute the factors of 63. So in the same way, we write on all the numbers from 1 to 63 and we check which one's divide. So again, we'll find that 1 divides. Here 2 does not divide because 63 is not even. 3 does divide. Then we'll find a bunch of.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "possibilities as factors, we don't have to look at any number because an m because it cannot go into an evening."
+    },
+    {
+      "start": 5.0,
+      "end": 12.28,
+      "text": "So all we need to do to compute the factors of m is to test every number in the range 1 to m."
+    },
+    {
+      "start": 12.28,
+      "end": 17.28,
+      "text": "And if it divides m without a remainder, then we add it to the list of factors."
+    },
+    {
+      "start": 17.28,
+      "end": 23.28,
+      "text": "So we start with an empty list of factors and we consider return 1, 2, 3, 4 up to m."
+    },
+    {
+      "start": 23.28,
+      "end": 28.28,
+      "text": "And for each such number, we check whether if we divide m by this number, we get a remainder of 0."
+    },
+    {
+      "start": 28.28,
+      "end": 31.28,
+      "text": "We add it to the list."
+    },
+    {
+      "start": 31.28,
+      "end": 33.28,
+      "text": "So let us look at a concrete example."
+    },
+    {
+      "start": 33.28,
+      "end": 37.28,
+      "text": "Let us try to compute the GCT of 14 and 63."
+    },
+    {
+      "start": 37.28,
+      "end": 42.28,
+      "text": "So the first step in our algorithm says to compute the factors of 40."
+    },
+    {
+      "start": 42.28,
+      "end": 47.28,
+      "text": "So by our observation above, the factors of 14 must lie between 1 and 14."
+    },
+    {
+      "start": 47.28,
+      "end": 49.28,
+      "text": "Nothing bigger than 14 can be a factor."
+    },
+    {
+      "start": 49.28,
+      "end": 54.28,
+      "text": "So we start by listing out all the possible factors between 1 and 14 and testing them."
+    },
+    {
+      "start": 55.28,
+      "end": 58.28,
+      "text": "So we know of course that 1 will always divide."
+    },
+    {
+      "start": 58.28,
+      "end": 63.28,
+      "text": "In this case, 2 divides 14 because 14 divided to 7 with no remainder."
+    },
+    {
+      "start": 63.28,
+      "end": 65.28,
+      "text": "Now 3 does not divide."
+    },
+    {
+      "start": 65.28,
+      "end": 67.28,
+      "text": "4 does not divide."
+    },
+    {
+      "start": 67.28,
+      "end": 68.28,
+      "text": "5 does not divide."
+    },
+    {
+      "start": 68.28,
+      "end": 70.28,
+      "text": "6 does not divide."
+    },
+    {
+      "start": 70.28,
+      "end": 75.28,
+      "text": "But 7 does because if we divide 14 by 7, we get a remainder of 0."
+    },
+    {
+      "start": 75.28,
+      "end": 78.28,
+      "text": "Then again, 8 does not divide."
+    },
+    {
+      "start": 78.28,
+      "end": 80.28,
+      "text": "9 does not divide and so on."
+    },
+    {
+      "start": 80.28,
+      "end": 84.28,
+      "text": "And finally we find that the only other factors left is 14 itself."
+    },
+    {
+      "start": 84.28,
+      "end": 89.28,
+      "text": "So for every number m, 1 and m will be factors and then there may be factors in between."
+    },
+    {
+      "start": 89.28,
+      "end": 97.28,
+      "text": "So having done this, we have now identified the factors of 14 and these factors are precisely 1, 2, 7 and 14."
+    },
+    {
+      "start": 97.28,
+      "end": 106.3,
+      "text": "So the next step in computing the GCT of 14 and 63 is to compute the factors of 63."
+    },
+    {
+      "start": 106.3,
+      "end": 111.3,
+      "text": "So in the same way, we write on all the numbers from 1 to 63 and we check which one's divide."
+    },
+    {
+      "start": 111.3,
+      "end": 113.3,
+      "text": "So again, we'll find that 1 divides."
+    },
+    {
+      "start": 113.3,
+      "end": 116.3,
+      "text": "Here 2 does not divide because 63 is not even."
+    },
+    {
+      "start": 116.3,
+      "end": 118.3,
+      "text": "3 does divide."
+    },
+    {
+      "start": 118.3,
+      "end": 120.3,
+      "text": "Then we'll find a bunch of."
+    }
+  ]
+}

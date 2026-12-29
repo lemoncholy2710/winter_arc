@@ -1,0 +1,5 @@
+[
+  {"clip_id": "trees_1300s", "lecture_id": "trees", "start": 1300, "duration": 120},
+  {"clip_id": "timing_600s", "lecture_id": "timing", "start": 600, "duration": 120},
+  {"clip_id": "gcd_600s", "lecture_id": "gcd", "start": 600, "duration": 120}
+]

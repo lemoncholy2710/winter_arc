@@ -1,0 +1,261 @@
+{
+  "lecture_id": "macroeconomics",
+  "title": "MIT OCW - Lecture 1: Introduction to 14.02 Principles of Macroeconomics",
+  "url": "https://youtu.be/heBErnN3ZPk",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "window_seconds": 45.0,
+  "windows": [
+    {
+      "window_id": 0,
+      "start": 16.3,
+      "end": 63.66,
+      "n_segments": 9,
+      "text": "Okay, let's let's start. So hello everyone and welcome to 1402 Introduction to macroeconomics and I won't teach today. So that's a good news. I will start on Wednesday So what I want to do today is essentially tell you what macro is about macroeconomics is about and Also the rules of of the game So what a difference a single letter makes many of you must have taken 1401 in fact some of you may be taking it concurrently It's a lecture right before mine and You know that's microeconomics 1401. This is macroeconomics and it doesn't take a lot of imagination to"
+    },
+    {
+      "window_id": 1,
+      "start": 64.3,
+      "end": 112.54,
+      "n_segments": 10,
+      "text": "Realize that this course is about big things. No, we don't look at small things That's what micro is about micro looks at a household at a firm at an industry Uh In macroeconomics, we don't do that. We look at the whole economy. We think about the US. We think about China We don't think about an individual price. We think about inflation. So the rate of change of all prices We don't think about whether a particular worker is employed or unemployed We think of whether the rate of unemployment is very high or low. Think so that kind Okay, when we look at two countries. We look at the exchange rate which is a relative price of two currencies Not two individual goods in two different countries, but the whole currency and so on So that's what macro is about now. You could think that macro is nothing else than the sum of lots of micros"
+    },
+    {
+      "window_id": 2,
+      "start": 112.78,
+      "end": 159.18,
+      "n_segments": 11,
+      "text": "No after all that's what the economy is made of population a whole population is made of lots of individuals that can be analyzed with the tools of 1401 and And the sequence that follows the 1401 But that doesn't work and there are parallels in physics about this and so on the way You want to study sort of big bodies is different from the way you want to understand the movements of small Elements and and that's the case in macro macro. There's a big line of research that has to do with the micro foundations of macroeconomics But even in that case, which is very close to micro uh Most of the action ended up happening in the non-micro part in the interactions and in the in the equilibrium aspects of the system"
+    },
+    {
+      "window_id": 3,
+      "start": 159.18,
+      "end": 204.3,
+      "n_segments": 11,
+      "text": "So so it's a much more complicated object and if you were to build it from the micro it would get incredibly complicated object So one of the things we need to do in macroeconomics is take some shortcuts And and and that's what makes macro a lot of an art. It's not the science per say it's some sort of a science It has the tools of a science But it's a lot about shortcuts and tricks and so on to capture the essence of a problem that is very complex If you were to moisten in the all the gory details Okay, and And in this course we're going to exaggerate on that sense We're not going to do anything complicated. I promise you that some actually conceptually think we'll complicate it But the math will not be complicated Okay"
+    },
+    {
+      "window_id": 4,
+      "start": 204.3,
+      "end": 250.3,
+      "n_segments": 9,
+      "text": "So we're going to keep things very very simple. I want to communicate the essence of the big macroeconomic relationships This is not a PhD course if you were to take a PhD course in macro it would be a very mathy type course In fact, most of the people that do applying micro in our PhD program complain against macro because they find it too Matthew and so on okay, but that's not going to be the case here. That's not what this course is about My goal So if this is a successful course is not that you come out being a researcher in macro of this Hopefully you'll have a career eventually and do all the next steps that you need to do that But I want you to be able to do is to read something like this This is a world economic outlook. It's a publication that the MF puts out"
+    },
+    {
+      "window_id": 5,
+      "start": 251.02,
+      "end": 297.34,
+      "n_segments": 10,
+      "text": "Every six months in which it tells you what the how this is the world and where we're heading and so on No equations there lots of tables and stuff like that I like you to be able to read that kind of document very clearly I would like you to be able to read something say the Wall Street Journal and read it even critically Sometimes it's a green wood what is in there financial times the economy That's a goal of this course. It's not a lot more than that. It's just that If you do a summer interest in Wall Street and you're working a macro hedge fund or whatever This is going to be a good course for that. I mean, this is what traders really know A lot more than that many traders should know that they don't but this that's a level of knowledge. I'm not If it gets to be very complicated and failing. It does not what I want to hear"
+    },
+    {
+      "window_id": 6,
+      "start": 299.02,
+      "end": 346.14,
+      "n_segments": 12,
+      "text": "The typical lecture again, this is not a lecture the next the first lecture will be on Wednesday The typical lecture and not in the first part of the course because you're not going to have the tools the definitions and so on to it what I want to do is is Spend five to ten minutes early on again the first part of the course We can do that because you don't have a still the knowledge to that But as as we start building tools I want to be able to sort of Talk about current events something that is happening out there that's fine. I find interesting Or something I receive that morning may even The morning of the lecture in which I could take funny interesting and if I think you already have the tools to begin to understand it I'm going to be repetitive. I'm going to sort of come back to three four times to the same topic"
+    },
+    {
+      "window_id": 7,
+      "start": 346.38,
+      "end": 392.94,
+      "n_segments": 11,
+      "text": "Hopefully you'll be know you'll be more advanced in your knowledge in the later stages So you'll be able to understand it more and more Okay, so the typical lecture will have five to ten minutes in which we'll talk about some facts Something that is going on For example a picture like this. This is I received this morning. I think this came from Goldman. I think Goldman Sachs And when you have in that picture again, don't worry about details today Is you have two lines one of them is a measure of wages wage growth compensation to workers and another one is a measure of inflation again all those definitions will come in the next lecture And inflation so it's a rate that's which you know you must have heard about inflation It's something prices are rising"
+    },
+    {
+      "window_id": 8,
+      "start": 392.94,
+      "end": 443.33,
+      "n_segments": 12,
+      "text": "You know and what that picture shows you is that these two series are very highly correlated Okay, so when wage growth is high inflation tends to be high Okay, and that's a big issue on this day. There's a lot of concern about this stuff So let me let me try to explain a little bit what is a concern on this days again If you don't understand anything that's a matter If you don't understand anything I'm saying right now in the last lecture then it matters But now it doesn't matter, you know, I'm just trying to give you a flavor of the kind of things we'll be talking about That picture there Again a variable that we'll define in the next lecture not now shows you the unemployment rate You don't need any specific definition To know that to feel at least get a sense that well if an employment is high workers aren't very happy"
+    },
+    {
+      "window_id": 9,
+      "start": 443.73,
+      "end": 492.45,
+      "n_segments": 10,
+      "text": "It's not a good thing to have lots of unemployment And what that series shows you the shade areas are recessions in the US What that series shows you is that typical in recessions an employment goes up So that's one of the features one of the main features of our recession is that an employment is high this episode here It's it's called the great recession as a parallel for the great depression the US of the great depression in the 30s This is the great recession the biggest sort of recession outside of the great depression in the US and it's also known As the global financial crisis because this was a recession all around the world and what you can see is that an employment went very high That's a very feature at the hotel sign of a of a big recession And then it took a long time this was in sort of recovering"
+    },
+    {
+      "window_id": 10,
+      "start": 493.17,
+      "end": 538.56,
+      "n_segments": 9,
+      "text": "Covid was a massive shock to the labor market so not surprisingly an employment rate is pike there But they need also recover a lot faster than it recovered from that And today we have an employment rates that are at historically low levels And that's a big issue The rate of unemployment in the US is at historically low levels, okay, way below what is normal Forget recessions obviously way below what is if it happens in recession But even way below what is normal what happens during normal times Okay closely related to that is wage growth I have just one measure of wages there is a wage is a series of wages that is"
+    },
+    {
+      "window_id": 11,
+      "start": 539.12,
+      "end": 587.36,
+      "n_segments": 10,
+      "text": "That is particularly that what I'm about to say is particularly sharp Which is the wages of in the accommodation and food service sectors So wages have been rising very steadily and very fast recently everywhere particularly in sectors like this Where we have some problems what we call labor supply, but we'll I'll get back to that Okay, so those are two facts. We have an employment at extremely low levels And we have wage growth at a very high a fast pace Now that sounds wonderful. No, I mean, what else do you want an economy which is few people and employees And and the wages are growing a lot. I mean, this was micro. This was fantastic Okay, look guys employed and it's getting a high wage. This is great Well, not so fast for macro"
+    },
+    {
+      "window_id": 12,
+      "start": 588.64,
+      "end": 634.48,
+      "n_segments": 9,
+      "text": "Not so fast Because I already showed you in the first picture that I said you to both of you there is a connection between wage growth and inflation And that's what we're experiencing the normal level of inflation for an economy like the US is around 2% That's normal. That's what central banks target in an economy like the US in the euro area A Japan has been dreaming with 2% but he hasn't been able for decades to get it but although Now they are but but they weren't for a couple of decades to get to 2% But that's about and we'll discuss later in the course why 2% is about right for economies of the size of the US and so on Obviously in recessions this things can go low and that's what you know the in the covid recessions inflation went to zero essentially"
+    },
+    {
+      "window_id": 13,
+      "start": 635.04,
+      "end": 680.8,
+      "n_segments": 10,
+      "text": "But then he began to pick up and it's now at levels which are and heard of in the US since the 80s Okay, so depending on the particular measure you use of inflation is around 6.5% to 8% that's a level of inflation We have which is way way above What is considered a normal a reasonable target for the central bank for the inflation? Okay, so that's a problem We have had some good news recently in that inflation clearly picked already Again definition of inflation formal definition inflation happens in the next lecture But it already picked and it's declining but it's still a very very high level and that's a problem That's a big macroconomic problem And one of the things we want to understand in this course is well what to do about it"
+    },
+    {
+      "window_id": 14,
+      "start": 680.88,
+      "end": 727.2,
+      "n_segments": 9,
+      "text": "How do you do how do you deal with that? What do central banks need to do in order to deal with that now? I've been talking about the US, but this is not specific to the US This is episode this recovery from covid is Is incredibly common across different regions of the world? I mean you see it everywhere We have few exceptions and I'm going to talk about one major exception in a minute But but it's it's it's it's why the spread is a great phenomenon that you know we had high unemployment then we had sort of very high Well, I haven't told you that part yet, but then we had sort of low inflation then inflation pick up enormously And now we're worried about this very high levels of inflation in fact"
+    },
+    {
+      "window_id": 15,
+      "start": 728.0,
+      "end": 775.28,
+      "n_segments": 11,
+      "text": "If you look at sort of what happened between the great recession and the covid recession It was pretty normal to have 70 to 80 percent of the economies in the world have an inflation levels at or below 2 percent So that's a norm you if they throw you into a country is a drop you into a country The normal thing would be well, it's about 2 percent that's a level of inflation Obviously if I drop you in Argentina you're going to find a much bigger number 10,000 percent but but but the bulk of the countries were around a 2 percent or so Today you don't find any country with inflation below 2 percent Okay, not even japan that for years wearing deflation and trying to get sort of Above zero that's what they all they want Not even in japan you have inflation below 2 percent today"
+    },
+    {
+      "window_id": 16,
+      "start": 775.52,
+      "end": 823.04,
+      "n_segments": 10,
+      "text": "So this thing I show you and for more or less the same reasons It's happening everywhere Not exactly the same factors is the same episode in for example in And then with differences Depending on the structure of the economy or in additional shocks in Europe for example. They have very high inflation Uh, but the problem is not the origin of the problem the the the the bulk of the or the problem is the same as in the US But the but at the margin they're different in in Europe the big driver of inflation the big recent driver of inflation Is unlike the US in which it's aggregate demand a consequence and later is essentially the war in Ukraine That has increased the price of energy and the price of energy has led to lots of inflation"
+    },
+    {
+      "window_id": 17,
+      "start": 823.12,
+      "end": 869.84,
+      "n_segments": 10,
+      "text": "So there are different reasons but all of them are sort of different reasons that you add on top of what is a common story Which is that we overheated coming out of the covid inflate a covid Episodes and and and now we're We're struggling struggling with that now the main tool and we're going to talk a lot about this in this course The main tool that central banks have to deal with inflation is the interest rate Okay, so for reasons you'll understand later Although you may have intuition about some of those now Obviously when the central bank lowers the interest rates then that helps the economy to expand Eh and will it Chris's interest rate then it does the opposite rice and interest rate makes more Gages more expensive may everything more expensive so people tend to consume less"
+    },
+    {
+      "window_id": 18,
+      "start": 870.4,
+      "end": 918.96,
+      "n_segments": 11,
+      "text": "firms tend to invest less and so on because it's more expensive to Invest to borrow to do something, okay? And the and they are They are you see it. I mean this was the level of the interest rate in the US before covid when covid came They brought it all the way down It happens that you cannot bring the interest rate a lot lower than zero as a reason to stay close to zero there We're going to talk about that later on But then eventually they realized that we're behind the curve inflation had picked up a lot and the central banks were Behind behind the curve so they began to hike rates In hurry, okay, and that's what we have been experiencing for the last Year or so, okay, very fast increase in the interest rate Now this is a course about macro economics, but I happen to do a lot of research between macro and finance"
+    },
+    {
+      "window_id": 19,
+      "start": 919.36,
+      "end": 967.2,
+      "n_segments": 9,
+      "text": "So I'm going to put a little bit more of a component of finance into in the in the I think I'm going to do most of that And the last third of the course But monetary policy has lots of implications for for for for finance for equity values for the stock market and stuff like that So when you see here is the The this line here is the is the s is xpx 500. It's the index the main Index of equity in the US of shares, okay, and there are several indices NASDAQ S&P down and so on. This is the main index the most comprehensive. They want to take the largest The largest companies and so on and so forth And when you can see what happens here is that when covid happened the"
+    },
+    {
+      "window_id": 20,
+      "start": 967.68,
+      "end": 1012.72,
+      "n_segments": 9,
+      "text": "The surprise that we had really a pandemia Then the stock market crash the client like 30% or something like that at the time That's interesting of assets. I mean, that's one of one characteristic of equity that I like a lot Other risky assets as well, but but but they like a lot that they anticipate what happens what happened there is The stock market the shareholders realized that something big was negative and big was happening in front of that So it was time to sell you know, and so the equity market collapse What happens next is even more interesting for a macro economies, which is this This big boom here It's an enormous boom the economy here still was at levels of activity below but it had before covid"
+    },
+    {
+      "window_id": 21,
+      "start": 1013.28,
+      "end": 1060.56,
+      "n_segments": 9,
+      "text": "But the stock market the value in the stock market had way exceeded the level we had before The pandemia, okay? And the main driver of that I've shown that in some papers the main driver of that It's not I mean people tell lots of stories, you know, you know, Amazon and so on taste blah blah if you look at the aggregate the main reason for that rise was monetary policy was you can explain All that increase in the equity value in the US of the index not individual shares of the index by the fact of interest Okay, so monetary policy plays a big role if you care about finance was replace a huge role in the value of assets But monetary policy very loose that tends to increase the the value of assets And that's one of the mechanism the central banks use"
+    },
+    {
+      "window_id": 22,
+      "start": 1061.12,
+      "end": 1107.52,
+      "n_segments": 10,
+      "text": "To expand aggregate demand when they want to expand aggregate demand They want people to feel if you had an arrecession you want people to feel richer so they spend more and so on and so forth What happened here? This decline you can also frame it fully with their hiking interests remember I show you that the industry began to rise very rapidly here Well, last year the equity market in the US and most major equity markets around the world declined by 20% or more You can explain all that decline simply by increasing the interest rate So it's another thing we need to understand is why is that the interest why is the interest matter so much for something like equity So we're going to value assets and want to see what is the effect of the interest rate And then we're going to think about well, why would the central bank worry or not worry about these things and so on so forth"
+    },
+    {
+      "window_id": 23,
+      "start": 1107.76,
+      "end": 1160.0,
+      "n_segments": 11,
+      "text": "But the truth is that financial markets and the central banks Interact all the time. I mean It's a different if you are again in in towards the type thing You're going to be watching every day every time that the monetary minutes the minutes of the central banks are released You're going to be watching because it has a big implication For the value of your equity Actually something very interesting of this nature happened last week on Friday And There was a release of payroll numbers so it's an employment index. Okay, employment numbers and People expected And the payroll to increase so to add non-farm payroll we'll talk about this later by about 190,000 workers"
+    },
+    {
+      "window_id": 24,
+      "start": 1160.96,
+      "end": 1210.08,
+      "n_segments": 13,
+      "text": "At a 30 well and this You're seeing here is the behavior of the same index I show you before but the futures So it's in things you can trade before the market actually opens the market in the US opens at 9 30 a.m But you can trade futures since Asia times, okay Anyway, so this is the path. It's all very quiet and cool. Everyone is waiting the release of this news at 8 30 a.m At 8 30 a.m Great news for the labor market Not only The actual change in the payroll was not 190k it was over a 500,000k so enormous addition of jobs To the economy I look at it happens to equity market boom It imploded immediately. So this is wonderful news. No for the economy lots of jobs"
+    },
+    {
+      "window_id": 25,
+      "start": 1210.64,
+      "end": 1261.02,
+      "n_segments": 11,
+      "text": "The equity market imploded as a result Why do you think that happened? Are you already giving you a little bit of the ingredients for why For an answer in in in in the previous slides The reason I'm showing you this is because it's a in in one in 15 minutes It summarizes all that I was talking about in the previous 30 minutes Why do you think that happened? This is wonderful news Why the so-called market should crash like 2% from top to bottom as a result of that Labor because that gives a lot more supply of On that thing and thus it uses place because I supply"
+    },
+    {
+      "window_id": 26,
+      "start": 1262.46,
+      "end": 1308.86,
+      "n_segments": 8,
+      "text": "No, but uh, okay, that's an interesting Okay, that that's an interesting explanation is not the one I have in mind It's a there's plenty says look that means firms hire lots of people so the price that means they're gonna be lots of Supply of whatever goods they're producing the price of those goods going to decline. That's gonna be about for profits. That's a story you had in mind Maybe they some of that, but I I'm willing to bet that it's not the main thing So the only clue I give you is that I already talk about these things five minutes ago Employment is very Related to"
+    },
+    {
+      "window_id": 27,
+      "start": 1314.78,
+      "end": 1361.42,
+      "n_segments": 10,
+      "text": "Okay, you're very close one step more. Yes That that means that that means that Okay, there you are. So what happens? The bank they said the shareholders wouldn't have done anything if they thought that the Fed would not be able to see this data But they know that the Fed also sees this data. I said whoa These guys are gonna be worried because the economy is gonna keep overheating They're gonna have to hike interest rates even more in order to cool down this economy Okay, I already show you that what happens in the labor market is very connected to what happens in with inflation The central bank knows that and now you get this big surprise and means they're not really being able to they're not being successful and really slowing down one of the main drivers of inflation"
+    },
+    {
+      "window_id": 28,
+      "start": 1362.22,
+      "end": 1407.71,
+      "n_segments": 13,
+      "text": "And so Financial markets are very forward-looking. They're like, oh, this is coming. This is only means that not gonna Financial markets were betting That that the Fed was going to begin to cut interest rate In four months more or so And if you look at what the four words did are there. So the what the market you can extract what the market thinks Right after this is only got immediately push out to the end of of the year, okay? So it's precisely the anticipation that the central bank will have to do something and so I thought it was very interesting for that point Recessions well Look and these are all very good news But Everyone knows that the Fed needs to cool off the economy"
+    },
+    {
+      "window_id": 29,
+      "start": 1408.51,
+      "end": 1455.36,
+      "n_segments": 9,
+      "text": "So despite the fact that we're getting good news now A people expect the majority of people expect a recession in the US for this year I'm not gonna explain this bar graphic here, but these are forecastes. These are professional forecastes and and more than half of them So the median of them thinks that it's a 65% probability that there is a recession in the US this year I'm a leader well, we're gonna talk a lot about this and probably we're gonna be getting news about this while we're taking the course So this is gonna be a sort of picture that we're gonna discuss Extensively And the reason for that recession is nothing else than the reason You ask it is forecasted. Why do you think we may have a recession? Well because the Fed"
+    },
+    {
+      "window_id": 30,
+      "start": 1456.16,
+      "end": 1502.56,
+      "n_segments": 12,
+      "text": "Is trying to fight inflation is gonna keep hiking interest rate and at some point it may break something Okay, and and and that's that's the reason but we're gonna all these things you are gonna be able to understand Very clearly hope through most The last thing I want to say before Uh Telling you a little bit the rules of the game Is that I said before that the story I told you about the US is more or less what it's happened all around, you know, I was in Chile uh A month ago I'm Chilean and they have the same story they start hiking interest rate a little earlier Because they have more inflation than the US, but they're going through the same site uh There's one big economy the second largest economy in the world that has not been part of this"
+    },
+    {
+      "window_id": 31,
+      "start": 1503.2,
+      "end": 1550.56,
+      "n_segments": 12,
+      "text": "Which is China China was very aggressive in the COVID uh policy, you know, so zero COVID policy So they really slow down the economy that's a consequence They didn't want to do that, but as a result of a very strict COVID policy They essentially shut down big parts of the economy for a long time That by the way had big Impact in the rest of the world through the network of production the chains of production and stuff like that That was inflationary in itself that part is dissipating But but for the their own economy for the domestic economy that really slowed down China An economy that you know grew typically at five and a half to six percent a lot higher 15 years ago, but we want to try to understand why later on But last year, I don't know it was three percent or or left"
+    },
+    {
+      "window_id": 32,
+      "start": 1551.36,
+      "end": 1599.2,
+      "n_segments": 13,
+      "text": "Numbers in China are very difficult to To figure out they are not equally transparent to other numbers But but in any event, but it's very clear that China slowed down a lot And that policy recently changed Okay, the zero-covid policy change And so this great expectation that now there's going to be a big boom in China Because they're lagging behind I mean in in the US when COVID began to dissipate We've got a huge boost to growth and that's part of the reason we've got all this inflation is because we had lots of growth Coming out of the recession that will happen in COVID And the more or less the same is expected in China And one of the big reasons behind those big bounce backs is well people are desperate They want to spend on something they want to go to restaurants and cinemas and stuff like that"
+    },
+    {
+      "window_id": 33,
+      "start": 1599.84,
+      "end": 1647.12,
+      "n_segments": 11,
+      "text": "And the other one is they have the means to do it because they couldn't spend on anything for a while No, and so they can travel and And so so people expect and this is a may very large economy that suddenly sort of wakes up No, that's a big thing for China, but it's also a big thing for the world You know what what happens in China doesn't stay in China. It's a big giant So it moves and for some countries is very very important This picture here shows you what is the impact on different regions of the world on the growth rate and different regions of the world Of an increase in by one percent in the rate of growth of China one of the most Obviously all the neighbors are benefit a lot But Latin America benefits even more"
+    },
+    {
+      "window_id": 34,
+      "start": 1647.76,
+      "end": 1693.6,
+      "n_segments": 11,
+      "text": "Why is that well because Latin America produces lots of commodities and China Consume lots of commodity when it's building and and stuff like that And so that's reason big impact on Latin America. So this is a Piece of good news for the world in the sense that activity will go up but It's good news and on average But it may be too much of a good thing as well Why because many economies are going through what we described before they're trying to bring down inflation They don't want more demand they want less for now because we're going to understand the connection later on how demand connects to Inflation but but you want less and now you're going to get this in this impulse from China Which it's going to fuel more inflation. It's okay for China because they don't have an inflation problem"
+    },
+    {
+      "window_id": 35,
+      "start": 1694.08,
+      "end": 1757.2,
+      "n_segments": 16,
+      "text": "But it may be a problem for many of the countries that are trying to And do the inflationary Consequences of the previous expansion the expansion that followed covid Okay, anyways, but this is the kind of things we're going to be talking about The I said the course is not going to be muddy, but it's going to be all about moles The next lecture is the most boring lecture of the course I tell you not once because it's definitions. I need to go through definition at least I get bored But but the rest there's always a little more but simple moles, okay? But the moles are going to try to explain the kind of things I Discuss today. So that's what this course is about is is is Is ideally if we're successful you're going to be able to read something like the war economic outlook Which will have lots of pictures like this And you're going to be able to write a little equation very simple on the side to try to understand what is going on there and to catch the mistakes as well Okay, the wheel has less mistakes than the world's general, but but you will catch mistakes You'll see you'll be proud"
+    }
+  ]
+}

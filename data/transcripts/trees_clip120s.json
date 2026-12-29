@@ -1,0 +1,67 @@
+{
+  "lecture_id": "trees",
+  "title": "Lecture - 6 Trees",
+  "url": "https://youtu.be/tORLeHHtazM",
+  "segments": [
+    {
+      "start": 73.52,
+      "end": 78.4,
+      "text": "In the last class we discussed hashing, we saw a few collision resolution techniques."
+    },
+    {
+      "start": 78.4,
+      "end": 83.04,
+      "text": "So, we first saw chaining, then in the last class we saw double hashing, linear program."
+    },
+    {
+      "start": 83.04,
+      "end": 87.74,
+      "text": "We also did a little bit of analysis of these collision resolution techniques, right."
+    },
+    {
+      "start": 87.74,
+      "end": 92.14,
+      "text": "In today we are going to talk about trees, after we are also going to look at binary trees"
+    },
+    {
+      "start": 92.14,
+      "end": 94.68,
+      "text": "and see some data structures for trees."
+    },
+    {
+      "start": 94.68,
+      "end": 97.78,
+      "text": "So, what is a tree?"
+    },
+    {
+      "start": 97.78,
+      "end": 103.42,
+      "text": "Many of you might have come across a tree before, except that this tree is going to be different"
+    },
+    {
+      "start": 103.42,
+      "end": 106.14,
+      "text": "from the ones that you came across before, right."
+    },
+    {
+      "start": 106.14,
+      "end": 112.62,
+      "text": "So, here the root will be at the top, most trees that you see around you, you do not"
+    },
+    {
+      "start": 112.62,
+      "end": 113.62,
+      "text": "see the root."
+    },
+    {
+      "start": 113.62,
+      "end": 117.26,
+      "text": "So, the root is going to be at the top of the tree."
+    },
+    {
+      "start": 117.26,
+      "end": 123.06,
+      "text": "So, in this tree a is the root."
+    }
+  ]
+}

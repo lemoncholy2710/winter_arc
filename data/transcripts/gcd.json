@@ -1,0 +1,1422 @@
+{
+  "lecture_id": "gcd",
+  "title": "NPTEL - Lecture 1: Algorithms and Programming - Simple GCD",
+  "url": "https://youtu.be/9MmC_uGjBsM",
+  "segments": [
+    {
+      "start": 0.88,
+      "end": 7.38,
+      "text": "Welcome to the first lecture on the course on programming data structures and algorithms in Python."
+    },
+    {
+      "start": 7.38,
+      "end": 15.24,
+      "text": "Let's start with the basic definition of what we mean by an algorithm and what programming is."
+    },
+    {
+      "start": 15.24,
+      "end": 25.18,
+      "text": "As most of you probably know, an algorithm is a description of how to systematically perform some task."
+    },
+    {
+      "start": 25.18,
+      "end": 34.65,
+      "text": "So an algorithm consists of a sequence of steps which we can think of as a recipe in order to achieve something."
+    },
+    {
+      "start": 34.65,
+      "end": 41.65,
+      "text": "So the word recipe of course comes from cooking where we have a list of ingredients and then a sequence of steps to prepare a dish."
+    },
+    {
+      "start": 41.65,
+      "end": 48.65,
+      "text": "So in the same way an algorithm is a way to prepare something or to achieve a given task."
+    },
+    {
+      "start": 48.65,
+      "end": 59.63,
+      "text": "So in the context of our thing a recipe will what we call a program and we write down a program using a programming language."
+    },
+    {
+      "start": 59.63,
+      "end": 73.63,
+      "text": "So the goal of a programming language is to be able to describe the sequence of steps that are required and to also describe how we might pursue different sequences of steps if different things happen in between."
+    },
+    {
+      "start": 73.63,
+      "end": 84.94,
+      "text": "So the notion of a step is something that can be performed by whatever is executing the algorithm."
+    },
+    {
+      "start": 84.94,
+      "end": 93.94,
+      "text": "Now a program need not be executed by a machine although that will be the typical context of computer programming where we expect a computer to execute our steps."
+    },
+    {
+      "start": 93.94,
+      "end": 97.94,
+      "text": "A program could also be executed by a person."
+    },
+    {
+      "start": 97.94,
+      "end": 104.94,
+      "text": "For instance, supposing the task at hand is to prepare a haul for a function."
+    },
+    {
+      "start": 104.94,
+      "end": 115.94,
+      "text": "So this will consist of different steps such as cleaning the room, preparing the stage, making sure the decorations are up, arranging the chairs and so on."
+    },
+    {
+      "start": 115.94,
+      "end": 118.94,
+      "text": "This will be executed by a team of people."
+    },
+    {
+      "start": 118.94,
+      "end": 126.94,
+      "text": "Now depending on the expertise and the experience of this group of people, you can describe this algorithm at different levels of detail."
+    },
+    {
+      "start": 126.94,
+      "end": 135.94,
+      "text": "For instance, an instruction such as arrange the chairs would make sense if the people involved know exactly what is expected."
+    },
+    {
+      "start": 135.94,
+      "end": 141.94,
+      "text": "On the other hand, if this is a new group of people who have never done this before, you might need to describe the step in more detail."
+    },
+    {
+      "start": 141.94,
+      "end": 148.94,
+      "text": "For instance, you might want to say that arrange the chairs in eight rows and put 10 chairs in each row."
+    },
+    {
+      "start": 148.94,
+      "end": 157.94,
+      "text": "So the notion of a step is subjective. It depends on what we expect of the person or the machine which is executing the algorithm."
+    },
+    {
+      "start": 157.94,
+      "end": 165.2,
+      "text": "And in terms of that capability, we describe the algorithm itself."
+    },
+    {
+      "start": 165.2,
+      "end": 173.2,
+      "text": "Our focus in this course is going to be on computer algorithms and typically these algorithms manipulate information."
+    },
+    {
+      "start": 175.54,
+      "end": 184.54,
+      "text": "The most basic kind of algorithm that all of us are familiar with from high school is an algorithm that computes numerical functions."
+    },
+    {
+      "start": 184.54,
+      "end": 191.54,
+      "text": "For instance, we could have an algorithm which takes two numbers x and y and computes x to the power y."
+    },
+    {
+      "start": 191.54,
+      "end": 197.54,
+      "text": "So we have seen any number of such functions in school, for example, to compute square root of x."
+    },
+    {
+      "start": 197.54,
+      "end": 206.54,
+      "text": "What we do in school is we have a complicated way to compute square root of x or we might have x divided by y where we do this long division and so on."
+    },
+    {
+      "start": 206.54,
+      "end": 217.02,
+      "text": "So these are all algorithms which compute values given one or more numbers, they compute the output of this function."
+    },
+    {
+      "start": 217.02,
+      "end": 224.02,
+      "text": "But all of us who have used computers know that many other things also fall within the realm of computation."
+    },
+    {
+      "start": 224.02,
+      "end": 230.02,
+      "text": "Because if we use a spreadsheet to arrange information and then we want to sort a column."
+    },
+    {
+      "start": 230.02,
+      "end": 236.02,
+      "text": "So this involves rearranging the items in the column in some order, either an ascending order or a descending order."
+    },
+    {
+      "start": 236.02,
+      "end": 243.02,
+      "text": "So reorganizing information is also a computational task and we need to know how to do this algorithmically."
+    },
+    {
+      "start": 243.02,
+      "end": 250.19,
+      "text": "We also see computations around us in our day-to-day lives."
+    },
+    {
+      "start": 250.19,
+      "end": 263.19,
+      "text": "For instance, when we go to a travel booking site and we try to book a flight from one city to another city, it will offer to arrange the flights in terms of the minimum time or the minimum cost."
+    },
+    {
+      "start": 263.19,
+      "end": 265.19,
+      "text": "So these are optimization problems."
+    },
+    {
+      "start": 265.19,
+      "end": 271.19,
+      "text": "This involves also arranging information in a particular way and then computing some quantity that we desire."
+    },
+    {
+      "start": 271.19,
+      "end": 278.19,
+      "text": "In this case, we want to know a that we can get from a to b and be among all the different ways we can get from a to b."
+    },
+    {
+      "start": 278.19,
+      "end": 287.5,
+      "text": "We want the optimum one. And of course, there are very, very many more things that we see day-to-day which are executed by computer programs."
+    },
+    {
+      "start": 287.5,
+      "end": 293.5,
+      "text": "We can play games, for instance, we can solve Sudoku or we can play chess against a program."
+    },
+    {
+      "start": 293.5,
+      "end": 303.5,
+      "text": "When we use a word processor to type a document or even when we use our cell phones to type SMS messages, the computer suggests corrections in our spelling."
+    },
+    {
+      "start": 303.5,
+      "end": 315.5,
+      "text": "So we will look at some of these things in this course, but the point is to note that a program in our context is anything that looks at information and manipulates it to a given requirement."
+    },
+    {
+      "start": 315.5,
+      "end": 320.5,
+      "text": "So it's not only a question of taking a number in and putting a number out."
+    },
+    {
+      "start": 320.5,
+      "end": 324.5,
+      "text": "It could involve rearranging things. It could involve computing more complicated things."
+    },
+    {
+      "start": 324.5,
+      "end": 333.5,
+      "text": "It could involve organizing the information in a particular way so these computations become more practical and that is what we call a data structure."
+    },
+    {
+      "start": 333.5,
+      "end": 344.67,
+      "text": "So to illustrate this, let us look at a function which most of us have seen and try to understand it algorithmically."
+    },
+    {
+      "start": 344.67,
+      "end": 351.67,
+      "text": "So the property that I want to compute is the greatest common divisor of two positive integer M and M."
+    },
+    {
+      "start": 351.67,
+      "end": 360.67,
+      "text": "So as we know, a divisor is a number that divides. So K is a divisor of M if I can divide M by K and get no remainder."
+    },
+    {
+      "start": 360.67,
+      "end": 365.67,
+      "text": "So the greatest common divisor of M and M must be something which is a common divisor."
+    },
+    {
+      "start": 365.67,
+      "end": 370.67,
+      "text": "So common means it must divide both and it must be the largest of these."
+    },
+    {
+      "start": 370.67,
+      "end": 374.67,
+      "text": "So the largest K such that K divides M and K also divides M."
+    },
+    {
+      "start": 374.67,
+      "end": 388.82,
+      "text": "For instance, if we look at the numbers 8 and 12, then we can see that 4 is a factor of 8, 4 is a divisor of 8, 4 is also a divisor of 12."
+    },
+    {
+      "start": 388.82,
+      "end": 392.82,
+      "text": "Another divisor of 12 is 6, but 6 is not a divisor of 8."
+    },
+    {
+      "start": 392.82,
+      "end": 399.82,
+      "text": "So if we go through the divisors of 8 and 12, it's easy to check that the largest number that divides both 8 and 12 is 4."
+    },
+    {
+      "start": 399.82,
+      "end": 406.06,
+      "text": "So GCD of 8 and 12 is 4. What about 18 and 25?"
+    },
+    {
+      "start": 406.06,
+      "end": 414.06,
+      "text": "25 is 5 by 5. So it has only one divisor other than 1 and 25, which is 5 and 5 is not a divisor of 18."
+    },
+    {
+      "start": 414.06,
+      "end": 420.06,
+      "text": "But fortunately, one is a divisor of 18. So we can say that GCD of 18 and 25 is 1."
+    },
+    {
+      "start": 420.06,
+      "end": 424.06,
+      "text": "There is no number bigger than 1 that divides both 18 and 25."
+    },
+    {
+      "start": 424.06,
+      "end": 435.46,
+      "text": "Since one divides every number, as we saw in the case of 18 and 25, there will always be at least one common divisor among the two numbers."
+    },
+    {
+      "start": 435.46,
+      "end": 440.46,
+      "text": "So the GCD will always be well defined. It will never be that we cannot find a common divisor."
+    },
+    {
+      "start": 440.46,
+      "end": 450.46,
+      "text": "And because all the common divisors will be numbers, we can arrange them from smallest to largest and pick the largest one as the greatest common divisor."
+    },
+    {
+      "start": 450.46,
+      "end": 459.96,
+      "text": "So given any pair of positive numbers, M and M, we can definitely compute the GCD of these two numbers."
+    },
+    {
+      "start": 459.96,
+      "end": 463.96,
+      "text": "So how would one go about computing GCD of M and M?"
+    },
+    {
+      "start": 463.96,
+      "end": 475.96,
+      "text": "So this is where we come to the algorithmic bit. We want to describe a uniform way of systematically computing GCD of M and M for any M and N."
+    },
+    {
+      "start": 475.96,
+      "end": 483.34,
+      "text": "So here is a very simple procedure. It's not the most efficient. We will see better ones as we go along."
+    },
+    {
+      "start": 483.34,
+      "end": 493.34,
+      "text": "But if we just look at the definition of GCD, it says, look at all the factors of N, look at all the factors of N and find the largest one which is a factor of both."
+    },
+    {
+      "start": 493.34,
+      "end": 502.34,
+      "text": "So the naive way to do this would be to first list out all the factors of the first number N, then list out all the factors of the second number N."
+    },
+    {
+      "start": 502.34,
+      "end": 512.34,
+      "text": "And then among these two lists, report the largest number that appears in both lists. This is almost literally the definition of GCD."
+    },
+    {
+      "start": 512.34,
+      "end": 525.34,
+      "text": "Now, question is, does this constitute an algorithm? Well, at a high level of detail, if we think of list out factors as a single step, what we want from an algorithm are two things."
+    },
+    {
+      "start": 525.34,
+      "end": 531.34,
+      "text": "One is that the description of what to do must be written down in a finite way."
+    },
+    {
+      "start": 531.34,
+      "end": 540.34,
+      "text": "In the sense that I should be able to write down the instructions regardless of the values of M and N in such a way that you can read it and comprehend it once and for all."
+    },
+    {
+      "start": 540.34,
+      "end": 549.34,
+      "text": "And here it's very clear we have exactly three steps. So we have three steps that constitute the algorithm. So it's certainly presented in a finite way."
+    },
+    {
+      "start": 549.34,
+      "end": 561.34,
+      "text": "The other requirement of an algorithm is that we must get the answer after a finite number of steps of this finite number of steps may be different for different values of M and N."
+    },
+    {
+      "start": 561.34,
+      "end": 566.34,
+      "text": "You can imagine that if we have a very small number for N, there are not many factors."
+    },
+    {
+      "start": 566.34,
+      "end": 574.34,
+      "text": "You have a very large number for N. You might have many factors. So the process of listing out the factors of M and N may take a long time."
+    },
+    {
+      "start": 574.34,
+      "end": 587.41,
+      "text": "However, we want to be guaranteed that this process will always end. And then having done this, we will always be able to find the largest number that appears in both lists."
+    },
+    {
+      "start": 587.41,
+      "end": 596.41,
+      "text": "So to argue that this process is well defined, all we need to realize is that the factors of M must be between one and M."
+    },
+    {
+      "start": 596.41,
+      "end": 606.69,
+      "text": "In other words, we, although there are infinitely many different possibilities as factors, we don't have to look at any number bigger than M because it cannot go into M even."
+    },
+    {
+      "start": 606.69,
+      "end": 612.69,
+      "text": "So all we need to do to compute the factors of M is to test every number in the range 1 to M."
+    },
+    {
+      "start": 612.69,
+      "end": 622.69,
+      "text": "And if it divides M without a remainder, then we add it to the list of factors. So we start with an empty list of factors and we consider in turn 1, 2, 3, 4 up to M."
+    },
+    {
+      "start": 622.69,
+      "end": 631.69,
+      "text": "And for each such number, we check whether if we divide M by this number, we get a remainder of 0. We get a remainder of 0. We added to the list."
+    },
+    {
+      "start": 631.69,
+      "end": 637.69,
+      "text": "So let us look at a concrete example. Let us try to compute the GCT of 14 and 63."
+    },
+    {
+      "start": 637.69,
+      "end": 642.69,
+      "text": "So the first step in our algorithm says to compute the factors of 14."
+    },
+    {
+      "start": 643.69,
+      "end": 649.69,
+      "text": "So by our observation above, the factors of 14 must lie between 1 and 14. Nothing bigger than 14 can be a factor."
+    },
+    {
+      "start": 649.69,
+      "end": 654.69,
+      "text": "So we start by listing out all the possible factors between 1 and 14 and testing them."
+    },
+    {
+      "start": 654.69,
+      "end": 662.69,
+      "text": "So we know of course that 1 will always divide. In this case, 2 divides 14 because 14 divided 2 is 7 with no remainder."
+    },
+    {
+      "start": 662.69,
+      "end": 669.69,
+      "text": "Now 3 does not divide. 4 does not divide. 5 does not divide. 6 does not divide."
+    },
+    {
+      "start": 669.69,
+      "end": 680.69,
+      "text": "But 7 does because if we divide 14 by 7, we get a remainder of 0. Then again 8 does not divide. 9 does not divide and so on."
+    },
+    {
+      "start": 680.69,
+      "end": 689.69,
+      "text": "And finally, we find that the only other factors left is 14 itself. So for every number M, 1 and M will be factors and then there may be factors in between."
+    },
+    {
+      "start": 689.69,
+      "end": 699.7,
+      "text": "So having done this, we have now identified the factors of 14 and these factors are precisely 1, 2, 7 and 14."
+    },
+    {
+      "start": 699.7,
+      "end": 705.7,
+      "text": "So the next step in computing the GCT of 14 and 63 is to compute the factors of 63."
+    },
+    {
+      "start": 705.7,
+      "end": 710.7,
+      "text": "So in the same way, we write on all the numbers from 1 to 63 and we check which ones divide."
+    },
+    {
+      "start": 710.7,
+      "end": 718.7,
+      "text": "So again, we will find that 1 divides. Here 2 does not divide because 63 is not even. 3 does divide."
+    },
+    {
+      "start": 718.7,
+      "end": 724.7,
+      "text": "Then we will find a bunch of numbers here which do not divide and then we will find that 7 divides because 7 9 is 63."
+    },
+    {
+      "start": 724.7,
+      "end": 735.7,
+      "text": "Then again 8 does not divide but 9 does. Then again, there are a large gap of numbers which do not divide and then 21 does divide because 21 3 is 63."
+    },
+    {
+      "start": 735.7,
+      "end": 739.7,
+      "text": "And then finally, we find that the last factor that we have is 63."
+    },
+    {
+      "start": 740.7,
+      "end": 751.7,
+      "text": "So if we go through this systematically from 1 to 63 crossing out each number which is not a factor, we end up with the list 1, 3, 7, 9, 21 and 63."
+    },
+    {
+      "start": 751.7,
+      "end": 762.7,
+      "text": "Having computed the factors of the 2 numbers 14 and 63, the next step in our algorithm says that we must find the largest factor that appears in both lists."
+    },
+    {
+      "start": 762.7,
+      "end": 767.7,
+      "text": "So how do we do this? How do we construct a list of common factors?"
+    },
+    {
+      "start": 767.7,
+      "end": 779.7,
+      "text": "Now there are more clever ways to do this but here is a very simple way. We just go through one of the lists, say the list of factors of 14 and for each item in the list, we check if it is a factor of 63."
+    },
+    {
+      "start": 779.7,
+      "end": 787.7,
+      "text": "So we start with 1 and we say does 1 appear as a factor of 63. It does. So we add it to the list of common factors."
+    },
+    {
+      "start": 787.7,
+      "end": 792.7,
+      "text": "Then we look at 2 and then we ask does it appear it does not appear so we skip it."
+    },
+    {
+      "start": 792.7,
+      "end": 800.7,
+      "text": "Then we look at 3 and look at 7 rather and we find that 7 does appear so we add 7."
+    },
+    {
+      "start": 800.7,
+      "end": 804.7,
+      "text": "Then finally we look at 14 and find that 14 does not appear so we skip it."
+    },
+    {
+      "start": 804.7,
+      "end": 816.7,
+      "text": "So in this way we have systematically gone through 1, 2, 7 and 14 and concluded that of these only 1 and 7 appear in both lists."
+    },
+    {
+      "start": 816.7,
+      "end": 821.7,
+      "text": "And now having done this we have a list of all the common factors."
+    },
+    {
+      "start": 821.7,
+      "end": 827.7,
+      "text": "We computed them from smallest to biggest because we went through the factors of 14 in ascending order."
+    },
+    {
+      "start": 827.7,
+      "end": 836.7,
+      "text": "So this list will also be in ascending order. So returning the largest factor just returns the right most factor in this list namely 7."
+    },
+    {
+      "start": 836.7,
+      "end": 840.7,
+      "text": "So this is the output of our function. So we have computed the factors of 14."
+    },
+    {
+      "start": 840.7,
+      "end": 848.7,
+      "text": "Computed the factors of 63 systematically checked for every factor of 14 whether it's also a factor of 63 and computed this list of common factors here."
+    },
+    {
+      "start": 848.7,
+      "end": 854.7,
+      "text": "And then from this list we have extracted the largest one and this in fact is our GCT."
+    },
+    {
+      "start": 854.7,
+      "end": 858.7,
+      "text": "So this is an example of how this algorithm would execute."
+    },
+    {
+      "start": 861.34,
+      "end": 874.34,
+      "text": "So if you were to write it down in little more detail then we could say that we need to notice that we need to remember these lists and then come back to them."
+    },
+    {
+      "start": 874.34,
+      "end": 878.34,
+      "text": "So we need to compute the factors of 14 keep it aside. We need to write it down somewhere."
+    },
+    {
+      "start": 878.34,
+      "end": 882.34,
+      "text": "We need to compute the factors of 63 write it down somewhere and then compare these 2 lists."
+    },
+    {
+      "start": 882.34,
+      "end": 887.34,
+      "text": "So in other words we need to assign some names to store these."
+    },
+    {
+      "start": 887.34,
+      "end": 893.34,
+      "text": "So let us call fm for factors of n and fn for factors of n as the names of these lists."
+    },
+    {
+      "start": 893.34,
+      "end": 907.34,
+      "text": "So what we do is that we run through the numbers 1 to m and for each i in this list 1 to m we check whether i divides n, whether m divided by i as remainder 0."
+    },
+    {
+      "start": 907.34,
+      "end": 918.34,
+      "text": "And if so we added to the list factors of n or fm. Similarly for each j from 1 to n we check whether j divides n and if so we added to the list fm."
+    },
+    {
+      "start": 918.34,
+      "end": 924.34,
+      "text": "Now we have 2 lists fm and fm which are the factors of n and the factors of n."
+    },
+    {
+      "start": 924.34,
+      "end": 930.34,
+      "text": "Now we want to compute the list of common factors which we will call cf."
+    },
+    {
+      "start": 930.34,
+      "end": 937.34,
+      "text": "So what we do is for every f that is a factor of the first number remember in our case it was 14 for each f."
+    },
+    {
+      "start": 937.34,
+      "end": 941.34,
+      "text": "So we ran through 1 to 7 and 14 in our case."
+    },
+    {
+      "start": 941.34,
+      "end": 947.34,
+      "text": "So for each f in this list we add f to the list of common factors if it also appears in the other list."
+    },
+    {
+      "start": 947.34,
+      "end": 953.34,
+      "text": "So in the other list if you remember it was 1, 3, 7, 9, 21 and 63."
+    },
+    {
+      "start": 953.34,
+      "end": 958.34,
+      "text": "So we compare f with this list and if we find it we add it to cf."
+    },
+    {
+      "start": 958.34,
+      "end": 964.34,
+      "text": "And having done this now we want to return the largest value of in this list of common factors."
+    },
+    {
+      "start": 964.34,
+      "end": 968.34,
+      "text": "Remember that one will always be a common factor so the list cf will not be empty."
+    },
+    {
+      "start": 968.34,
+      "end": 978.34,
+      "text": "So there will be at least one value but since we add them in ascending order since the list fm and fn were constructed from 1 to m and 1 to n."
+    },
+    {
+      "start": 978.34,
+      "end": 981.34,
+      "text": "The largest value will also be the rightmost value."
+    },
+    {
+      "start": 981.34,
+      "end": 986.34,
+      "text": "So this gives us a slightly more detailed algorithm for gcd."
+    },
+    {
+      "start": 986.34,
+      "end": 998.34,
+      "text": "It is more or less the same as the previous one except it spells out a little more detail how to compute the list of factors of fm, how to compute the list of factors of n and how to compute the largest common factor between these two lists."
+    },
+    {
+      "start": 998.34,
+      "end": 1007.6,
+      "text": "So earlier we add 3 abstract statements now we are expanding it out into 6 slightly more detailed statements."
+    },
+    {
+      "start": 1007.6,
+      "end": 1013.6,
+      "text": "So this already gives us enough information to write our first python program."
+    },
+    {
+      "start": 1013.6,
+      "end": 1019.6,
+      "text": "Of course we will need to learn a little more before we know how to write it but we can certainly figure out how to read it."
+    },
+    {
+      "start": 1019.6,
+      "end": 1025.6,
+      "text": "So what this python program is doing is exactly what we described in formerly in the previous step."
+    },
+    {
+      "start": 1025.6,
+      "end": 1030.6,
+      "text": "So the first thing in the python program is a line which defines the function."
+    },
+    {
+      "start": 1030.6,
+      "end": 1034.6,
+      "text": "So we are defining a function gcd of m comma n."
+    },
+    {
+      "start": 1034.6,
+      "end": 1038.6,
+      "text": "So m and n are the two arguments which could be any number like any function."
+    },
+    {
+      "start": 1038.6,
+      "end": 1041.6,
+      "text": "It's like you write f of x, y in mathematics."
+    },
+    {
+      "start": 1041.6,
+      "end": 1048.6,
+      "text": "It means x and y are arbitrary values and for every x and y do something depending on the values that you call the function with."
+    },
+    {
+      "start": 1048.6,
+      "end": 1051.6,
+      "text": "So this says that this is a definition."
+    },
+    {
+      "start": 1051.6,
+      "end": 1058.03,
+      "text": "So death for definition of a function gcd mn."
+    },
+    {
+      "start": 1058.03,
+      "end": 1067.28,
+      "text": "So now the first step is to compute the list of factors of m."
+    },
+    {
+      "start": 1067.28,
+      "end": 1071.28,
+      "text": "In python we write a list using square brackets."
+    },
+    {
+      "start": 1071.28,
+      "end": 1075.28,
+      "text": "So this is written as x, y, z and so on."
+    },
+    {
+      "start": 1075.28,
+      "end": 1079.28,
+      "text": "So the empty list is just an open bracket and a square close bracket."
+    },
+    {
+      "start": 1079.28,
+      "end": 1082.28,
+      "text": "So we start off with an empty list of factors."
+    },
+    {
+      "start": 1082.28,
+      "end": 1089.48,
+      "text": "So this equality means assign a value."
+    },
+    {
+      "start": 1089.48,
+      "end": 1094.48,
+      "text": "So we assign fm the list of factors of m to be the empty list."
+    },
+    {
+      "start": 1094.48,
+      "end": 1099.48,
+      "text": "Now we need to test every value in the range 1 to n."
+    },
+    {
+      "start": 1099.48,
+      "end": 1103.48,
+      "text": "Now python has a built in function called range."
+    },
+    {
+      "start": 1103.48,
+      "end": 1109.48,
+      "text": "But because of we shall see it because of a peculiarity of python this returns not."
+    },
+    {
+      "start": 1109.48,
+      "end": 1111.48,
+      "text": "The range you expect but one less."
+    },
+    {
+      "start": 1111.48,
+      "end": 1114.48,
+      "text": "So if I say give me the numbers in the range 1 to n plus 1."
+    },
+    {
+      "start": 1114.48,
+      "end": 1120.48,
+      "text": "It gives me numbers in the range 1 to m 1 up to the upper limit but not including the upper limit."
+    },
+    {
+      "start": 1120.48,
+      "end": 1127.48,
+      "text": "So this will say that if takes the values 1, 2, 3 up to m for each of these values of i."
+    },
+    {
+      "start": 1127.48,
+      "end": 1130.48,
+      "text": "We check whether this is true."
+    },
+    {
+      "start": 1130.48,
+      "end": 1133.48,
+      "text": "Now percentage is the remainder operation."
+    },
+    {
+      "start": 1133.48,
+      "end": 1140.72,
+      "text": "So it checks whether remainder of m divided by i is 0."
+    },
+    {
+      "start": 1140.72,
+      "end": 1145.72,
+      "text": "If the remainder of m divided by 0 then we will append i to the list fm."
+    },
+    {
+      "start": 1145.72,
+      "end": 1147.72,
+      "text": "We will add it to the right."
+    },
+    {
+      "start": 1147.72,
+      "end": 1151.72,
+      "text": "Append is the English word which just means add to the end of the list."
+    },
+    {
+      "start": 1151.72,
+      "end": 1152.72,
+      "text": "So we append i to m."
+    },
+    {
+      "start": 1152.72,
+      "end": 1155.72,
+      "text": "So in this step we have computed fm."
+    },
+    {
+      "start": 1155.72,
+      "end": 1159.72,
+      "text": "This is exactly what we wrote informally in the previous example."
+    },
+    {
+      "start": 1159.72,
+      "end": 1165.72,
+      "text": "We just said that for each i from 1 to m add i to fm if i divide n."
+    },
+    {
+      "start": 1165.72,
+      "end": 1168.72,
+      "text": "And now we have done it in python syntax."
+    },
+    {
+      "start": 1168.72,
+      "end": 1174.72,
+      "text": "So we have defined an empty list of factors and for each number in that range we have checked if it is a divisor and then added it."
+    },
+    {
+      "start": 1174.72,
+      "end": 1177.72,
+      "text": "And now here we do the exactly the same thing for m."
+    },
+    {
+      "start": 1177.72,
+      "end": 1183.72,
+      "text": "So we start with the empty list of factors of n for every j in this range."
+    },
+    {
+      "start": 1183.72,
+      "end": 1185.72,
+      "text": "If it divides we append it."
+    },
+    {
+      "start": 1185.72,
+      "end": 1190.72,
+      "text": "And now at this point we have two lists fm and fm."
+    },
+    {
+      "start": 1190.72,
+      "end": 1194.72,
+      "text": "And now we want to compute the list of common factors."
+    },
+    {
+      "start": 1194.72,
+      "end": 1198.72,
+      "text": "So we use cf to denote the list of common factors."
+    },
+    {
+      "start": 1198.72,
+      "end": 1200.72,
+      "text": "Initially there are no common factors."
+    },
+    {
+      "start": 1200.72,
+      "end": 1203.72,
+      "text": "Now for every factor in the first list."
+    },
+    {
+      "start": 1203.72,
+      "end": 1207.72,
+      "text": "If the factor appears in the second list then we append it to cf."
+    },
+    {
+      "start": 1207.72,
+      "end": 1210.72,
+      "text": "So the same function append is being used throughout."
+    },
+    {
+      "start": 1210.72,
+      "end": 1213.72,
+      "text": "It says take a list and add a value."
+    },
+    {
+      "start": 1213.72,
+      "end": 1217.72,
+      "text": "Which value we add the value that we are looking at now provided it satisfies a condition."
+    },
+    {
+      "start": 1217.72,
+      "end": 1220.72,
+      "text": "So earlier we were adding it provided the divisor was 0."
+    },
+    {
+      "start": 1220.72,
+      "end": 1222.72,
+      "text": "The remainder was 0."
+    },
+    {
+      "start": 1222.72,
+      "end": 1224.72,
+      "text": "Now we are adding it provided appears in both lists."
+    },
+    {
+      "start": 1224.72,
+      "end": 1227.72,
+      "text": "For every f in the first list if it appears in the second list added."
+    },
+    {
+      "start": 1228.72,
+      "end": 1230.72,
+      "text": "So after this we have computed fm."
+    },
+    {
+      "start": 1230.72,
+      "end": 1237.56,
+      "text": "And now we want the rightmost element."
+    },
+    {
+      "start": 1237.56,
+      "end": 1242.56,
+      "text": "So this is just some python syntax if you will see."
+    },
+    {
+      "start": 1242.56,
+      "end": 1250.56,
+      "text": "Which says that instead of if we start counting from the left then the numbers the positions in the list are numbered 0, 1, 2, 3, 4."
+    },
+    {
+      "start": 1250.56,
+      "end": 1256.56,
+      "text": "But python has a shortcut which says if we want to count from the right then we count the numbers as minus 1 minus 2 and so on."
+    },
+    {
+      "start": 1256.56,
+      "end": 1262.56,
+      "text": "So it says return the minus 1 element of cf which in python jargon means return the rightmost element."
+    },
+    {
+      "start": 1262.56,
+      "end": 1264.56,
+      "text": "So this is the rightmost element."
+    },
+    {
+      "start": 1264.56,
+      "end": 1279.9,
+      "text": "So at this point it is enough to understand that we can actually try and decode this code this program."
+    },
+    {
+      "start": 1279.9,
+      "end": 1285.9,
+      "text": "Even though we may not understand exactly why we are using colons in some places and why we are pushing some things."
+    },
+    {
+      "start": 1285.9,
+      "end": 1288.9,
+      "text": "You notice that there are other syntactic things here."
+    },
+    {
+      "start": 1288.9,
+      "end": 1293.9,
+      "text": "So there are for example you have these punctuation marks which are a bit odd like these colons."
+    },
+    {
+      "start": 1293.9,
+      "end": 1298.9,
+      "text": "Then you have the fact that this line is indented with respect to this line."
+    },
+    {
+      "start": 1298.9,
+      "end": 1300.9,
+      "text": "This line is indented to respect to this line."
+    },
+    {
+      "start": 1300.9,
+      "end": 1308.9,
+      "text": "So these are all features that make python programs a little easier to read and write than programs and other languages."
+    },
+    {
+      "start": 1308.9,
+      "end": 1311.9,
+      "text": "So we will come to these when we learn python syntax more formally."
+    },
+    {
+      "start": 1311.9,
+      "end": 1325.9,
+      "text": "But at this point you should be able to convince yourself that this set of python steps is a very faithful rendering of the informal algorithm that we wrote in the previous slide."
+    },
+    {
+      "start": 1325.9,
+      "end": 1336.42,
+      "text": "So let's note some points that we can already deduce from this particular example."
+    },
+    {
+      "start": 1336.42,
+      "end": 1341.42,
+      "text": "So the first important point is that we need a way to keep track of intermediate values."
+    },
+    {
+      "start": 1341.42,
+      "end": 1346.42,
+      "text": "So we have two names to begin with the names of our arguments n and n."
+    },
+    {
+      "start": 1346.42,
+      "end": 1351.42,
+      "text": "Then we use these three names to compute these lists of factors and common factors."
+    },
+    {
+      "start": 1351.42,
+      "end": 1356.42,
+      "text": "And we use other names like i, j and f in order to run through these."
+    },
+    {
+      "start": 1356.42,
+      "end": 1358.42,
+      "text": "We need i to run from one to n."
+    },
+    {
+      "start": 1358.42,
+      "end": 1360.42,
+      "text": "We need j to run from one to n."
+    },
+    {
+      "start": 1360.42,
+      "end": 1362.42,
+      "text": "Of course we could reuse i but it's okay."
+    },
+    {
+      "start": 1362.42,
+      "end": 1365.42,
+      "text": "We use f to run through all the factors in cn."
+    },
+    {
+      "start": 1365.42,
+      "end": 1369.42,
+      "text": "So these are all ways of keeping track of intermediate values."
+    },
+    {
+      "start": 1370.42,
+      "end": 1374.42,
+      "text": "The second point to note is that a value can be a single item."
+    },
+    {
+      "start": 1374.42,
+      "end": 1376.42,
+      "text": "For example, n n are numbers."
+    },
+    {
+      "start": 1376.42,
+      "end": 1380.42,
+      "text": "Similarly, i, j and f at each step are numbers."
+    },
+    {
+      "start": 1380.42,
+      "end": 1383.42,
+      "text": "So these could be single values or there could be collections."
+    },
+    {
+      "start": 1383.42,
+      "end": 1385.42,
+      "text": "So there are lists."
+    },
+    {
+      "start": 1385.42,
+      "end": 1387.42,
+      "text": "So FM is a list."
+    },
+    {
+      "start": 1387.42,
+      "end": 1390.42,
+      "text": "So it's a single name denoting a collection of values."
+    },
+    {
+      "start": 1390.42,
+      "end": 1392.42,
+      "text": "In this case a list a sequence."
+    },
+    {
+      "start": 1392.42,
+      "end": 1395.42,
+      "text": "It has a first position, an exposition and a last position."
+    },
+    {
+      "start": 1395.42,
+      "end": 1397.42,
+      "text": "So these are lists of numbers."
+    },
+    {
+      "start": 1397.42,
+      "end": 1400.42,
+      "text": "One can imagine other collections and we will see them as we go along."
+    },
+    {
+      "start": 1400.42,
+      "end": 1405.42,
+      "text": "So collections are important because it would be very difficult to write a program"
+    },
+    {
+      "start": 1405.42,
+      "end": 1408.42,
+      "text": "if we had to keep producing a name for every factor of m separately."
+    },
+    {
+      "start": 1408.42,
+      "end": 1413.42,
+      "text": "We need a name collectively for all the factors of m regardless of how big m is."
+    },
+    {
+      "start": 1413.42,
+      "end": 1419.42,
+      "text": "So these names can denote single values or collections of values."
+    },
+    {
+      "start": 1419.42,
+      "end": 1424.42,
+      "text": "And a collection of values with a particular structure is precisely what we call a data structure."
+    },
+    {
+      "start": 1425.42,
+      "end": 1429.42,
+      "text": "So these are more generally called data structures."
+    },
+    {
+      "start": 1429.42,
+      "end": 1432.42,
+      "text": "So in this case, the data structure that we have is a list."
+    },
+    {
+      "start": 1432.42,
+      "end": 1438.62,
+      "text": "So what can we do with these names and values?"
+    },
+    {
+      "start": 1438.62,
+      "end": 1441.62,
+      "text": "Well, one thing is we can assign a value to a name."
+    },
+    {
+      "start": 1441.62,
+      "end": 1445.62,
+      "text": "So for instance, when we write FM is equal to the empty list,"
+    },
+    {
+      "start": 1445.62,
+      "end": 1449.62,
+      "text": "we are explicitly setting the value of fn to be the empty list."
+    },
+    {
+      "start": 1449.62,
+      "end": 1450.62,
+      "text": "This tells two things."
+    },
+    {
+      "start": 1450.62,
+      "end": 1452.62,
+      "text": "It says the value is an empty list."
+    },
+    {
+      "start": 1452.62,
+      "end": 1454.62,
+      "text": "It also tells Python that fn denotes a list."
+    },
+    {
+      "start": 1454.62,
+      "end": 1457.62,
+      "text": "But there are two steps going on here as we will see."
+    },
+    {
+      "start": 1457.62,
+      "end": 1463.62,
+      "text": "And the other part is that when we write something like for each f in the list cf,"
+    },
+    {
+      "start": 1463.62,
+      "end": 1469.62,
+      "text": "this is implicitly saying that take every value in cf and assign it one by one to the value f to the name f."
+    },
+    {
+      "start": 1469.62,
+      "end": 1472.62,
+      "text": "So though we don't have this equality sign explicitly,"
+    },
+    {
+      "start": 1472.62,
+      "end": 1477.62,
+      "text": "implicitly this is assigning a new value for f as we step through the list cf."
+    },
+    {
+      "start": 1477.62,
+      "end": 1485.34,
+      "text": "So the main thing that we do in a Python program is to assign values to names."
+    },
+    {
+      "start": 1485.34,
+      "end": 1488.34,
+      "text": "And having assigned a value, we can then modify the value."
+    },
+    {
+      "start": 1488.34,
+      "end": 1492.34,
+      "text": "For instance, every time we find a new factor of n,"
+    },
+    {
+      "start": 1492.34,
+      "end": 1494.34,
+      "text": "we don't want to throw away the old factor."
+    },
+    {
+      "start": 1494.34,
+      "end": 1497.34,
+      "text": "We want to take the existing list fn and we want to add it."
+    },
+    {
+      "start": 1497.34,
+      "end": 1499.34,
+      "text": "So this function append, for instance,"
+    },
+    {
+      "start": 1499.34,
+      "end": 1503.34,
+      "text": "modifies the value of the name fn to a new name,"
+    },
+    {
+      "start": 1503.34,
+      "end": 1506.34,
+      "text": "which takes the old name and sticks an eye at the end of it."
+    },
+    {
+      "start": 1506.34,
+      "end": 1511.34,
+      "text": "So more generally, we could have a number and we could want to replace it by two times the number."
+    },
+    {
+      "start": 1511.34,
+      "end": 1516.34,
+      "text": "So we might have something like i is equal to two times i."
+    },
+    {
+      "start": 1516.34,
+      "end": 1518.34,
+      "text": "So star stands for multiplication."
+    },
+    {
+      "start": 1518.34,
+      "end": 1522.34,
+      "text": "This does not mean that i is equal to two times i arithmetically,"
+    },
+    {
+      "start": 1522.34,
+      "end": 1524.34,
+      "text": "because obviously unless i is zero,"
+    },
+    {
+      "start": 1524.34,
+      "end": 1526.34,
+      "text": "i cannot be equal to two times itself."
+    },
+    {
+      "start": 1526.34,
+      "end": 1528.34,
+      "text": "What this means is take the current value of i,"
+    },
+    {
+      "start": 1528.34,
+      "end": 1530.34,
+      "text": "multiply it by two and assign it by two."
+    },
+    {
+      "start": 1530.34,
+      "end": 1532.34,
+      "text": "So we will see this as we go along,"
+    },
+    {
+      "start": 1532.34,
+      "end": 1536.34,
+      "text": "but assignment can either assign a completely new value,"
+    },
+    {
+      "start": 1536.34,
+      "end": 1539.34,
+      "text": "or it could update the value using the old value."
+    },
+    {
+      "start": 1539.34,
+      "end": 1543.34,
+      "text": "So here we are taking the old value of the function of the list fn,"
+    },
+    {
+      "start": 1543.34,
+      "end": 1549.19,
+      "text": "and we are appending a value to it and getting a new value over that."
+    },
+    {
+      "start": 1549.19,
+      "end": 1553.19,
+      "text": "The other part that we need to note is how we execute steps."
+    },
+    {
+      "start": 1553.19,
+      "end": 1556.19,
+      "text": "So as we set up the beginning of today's lecture,"
+    },
+    {
+      "start": 1556.19,
+      "end": 1558.19,
+      "text": "a program is a sequence of steps,"
+    },
+    {
+      "start": 1558.19,
+      "end": 1562.19,
+      "text": "but we don't just execute a sequence of steps from beginning to end blindly."
+    },
+    {
+      "start": 1562.19,
+      "end": 1565.19,
+      "text": "Sometimes we have to do the same thing again and again."
+    },
+    {
+      "start": 1565.19,
+      "end": 1570.19,
+      "text": "For instance, we have to check for every possible factor from one to m"
+    },
+    {
+      "start": 1570.19,
+      "end": 1573.19,
+      "text": "if it divides m and then put it in the list."
+    },
+    {
+      "start": 1573.19,
+      "end": 1575.19,
+      "text": "So some steps are repeated."
+    },
+    {
+      "start": 1575.19,
+      "end": 1579.19,
+      "text": "We do something for example here for each item in a list."
+    },
+    {
+      "start": 1579.19,
+      "end": 1583.19,
+      "text": "And some steps are executed only if the value that we are looking at"
+    },
+    {
+      "start": 1583.19,
+      "end": 1585.19,
+      "text": "meets a particular condition."
+    },
+    {
+      "start": 1585.19,
+      "end": 1591.19,
+      "text": "So when we say something like if m%i is zero,"
+    },
+    {
+      "start": 1591.19,
+      "end": 1596.19,
+      "text": "if the remainder of m divided by zero then append."
+    },
+    {
+      "start": 1596.19,
+      "end": 1602.14,
+      "text": "So the step append i to fm, the factors of m."
+    },
+    {
+      "start": 1602.14,
+      "end": 1607.14,
+      "text": "This happens only if i matches the condition that it's a factor of m."
+    },
+    {
+      "start": 1607.14,
+      "end": 1612.14,
+      "text": "So we have repeated steps, they are same thing done again and again."
+    },
+    {
+      "start": 1612.14,
+      "end": 1617.14,
+      "text": "And we have conditional steps, something which is done only if a particular condition holds."
+    },
+    {
+      "start": 1617.14,
+      "end": 1619.14,
+      "text": "So we will stop here."
+    },
+    {
+      "start": 1619.14,
+      "end": 1625.14,
+      "text": "So this example should show you that programs are not very different from what we know intuitively."
+    },
+    {
+      "start": 1625.14,
+      "end": 1628.14,
+      "text": "It's only a question of writing them down correctly."
+    },
+    {
+      "start": 1628.14,
+      "end": 1633.14,
+      "text": "And making sure that we keep track of all the intermediate values and steps that we need as we go along."
+    },
+    {
+      "start": 1633.14,
+      "end": 1635.14,
+      "text": "So that we don't lose things."
+    },
+    {
+      "start": 1635.14,
+      "end": 1641.14,
+      "text": "We will look at this example in more detail as we go along and try to find other ways of writing it and examine other features."
+    },
+    {
+      "start": 1641.14,
+      "end": 1645.14,
+      "text": "But essentially this is a good way of illustrating programs."
+    }
+  ]
+}
