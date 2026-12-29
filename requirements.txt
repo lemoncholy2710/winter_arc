@@ -1,7 +1,4 @@
+# Libraries the app needs to run (this is the file a deployed app installs, so it stays small).
 streamlit
-faster-whisper
-av>=15,<19
-yt-dlp
-jiwer
-imageio-ffmpeg
 rank_bm25
+numpy

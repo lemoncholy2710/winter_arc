@@ -1,6 +1,19 @@
+# environments and secrets
 .venv/
-lectures.db
-data/audio/
+.env
+
+# Python and test caches
 __pycache__/
 *.pyc
-.env
+.pytest_cache/
+
+# big or rebuildable files
+data/audio/
+data/browse/
+lectures.db
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
