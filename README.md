@@ -16,27 +16,26 @@ A lecture-video navigator that auto-generates chapters and searchable transcript
 - Deployment on Streamlit Community Cloud
 
 ## How to run
-1. Install the libraries:
-   ```
-   pip install -r requirements.txt
-   ```
-2. Build the database from the transcripts in `data/transcripts/`:
-   ```
-   python create_db.py
-   python load_json.py data/transcripts/trees.json
-   python load_json.py data/transcripts/mitochondria.json
-   python load_json.py data/transcripts/dna.json
-   python load_json.py data/transcripts/gcd.json
-   python load_json.py data/transcripts/timing.json
-   python load_json.py data/transcripts/macroeconomics.json
-   ```
-3. Start the app (chapters are read from `data/chapters/`):
-   ```
-   python -m streamlit run app.py
-   ```
-4. Search for something like `binary tree` and click a result, or pick a lecture in the sidebar and click a chapter.
 
-To transcribe the lectures again from scratch, run `python process_all.py`.
+**The app** (needs only streamlit and rank_bm25):
+```
+pip install -r requirements.txt
+python -m streamlit run app.py
+```
+On first start the app builds `lectures.db` from `data/transcripts/`, and reads chapters from `data/chapters/`. Search for something like `binary tree` and click a result, or pick a lecture in the sidebar and click a chapter.
+
+**The pipeline** (transcription, embeddings, chapters, evaluation):
+```
+pip install -r requirements-pipeline.txt
+python lecture_to_chapters.py "<youtube url>" --lecture-id <id>
+```
+To transcribe all lectures again from scratch, run `python process_all.py`.
+
+**The tests:**
+```
+pip install -r requirements-dev.txt
+python -m pytest
+```
 
 ## Project structure
 - `pipeline/`: audio download, transcription, chapter detection and titles
@@ -48,6 +47,8 @@ To transcribe the lectures again from scratch, run `python process_all.py`.
 - `reference/`: hand-written reference texts and hand-labelled chapter boundaries
 - `semantic.py`: semantic search (embeddings and cosine similarity)
 - `evaluation/search_eval.py`: top-3 hit rate for keyword, semantic and hybrid search
+- `tests/`: pytest tests for the pipeline, scoring and committed data
+- `requirements.txt` (app), `requirements-pipeline.txt` (offline pipeline), `requirements-dev.txt` (tests)
 
 ## Results
 Chapter detection against hand-labelled boundaries. A detected boundary counts if it is within 60 s of a real one. Settings were tuned on trees and gcd only; timing was held out and scored once.
