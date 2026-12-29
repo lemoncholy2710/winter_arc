@@ -1,0 +1,10 @@
+# Everything for the offline pipeline: download, transcribe, embed, chapters, evaluation.
+#     pip install -r requirements-pipeline.txt
+-r requirements.txt
+faster-whisper
+av>=15,<19          # av 19 breaks faster-whisper
+yt-dlp
+imageio-ffmpeg      # ffmpeg without installing it separately
+sentence-transformers
+jiwer
+# anthropic         # optional: only for LLM chapter titles (python -m pipeline.titles without --keywords)
