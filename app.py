@@ -1,3 +1,4 @@
+import sqlite3
 import json
 from pathlib import Path
 
@@ -6,8 +7,32 @@ import streamlit.components.v1 as components
 
 from search import build_index, load_segments, mmss, search
 
-
 @st.cache_resource
+def ensure_db():
+    if Path("lectures.db").exists():
+        conn = sqlite3.connect("lectures.db")
+        has_table = conn.execute(
+            "SELECT COUNT(*) FROM sqlite_master WHERE name='segments'").fetchone()[0]
+        conn.close()
+        if has_table:
+            return
+        Path("lectures.db").unlink()
+    conn = sqlite3.connect("lectures.db")
+    conn.executescript("""
+        CREATE TABLE lectures (id TEXT PRIMARY KEY, title TEXT, url TEXT);
+        CREATE TABLE segments (id INTEGER PRIMARY KEY AUTOINCREMENT,
+            lecture_id TEXT REFERENCES lectures(id), start_sec REAL, end_sec REAL, text TEXT);
+    """)
+    for f in sorted(Path("data/transcripts").glob("*.json")):
+        if "clip" in f.stem:  # skip the old 2-minute test clip
+            continue
+        d = json.loads(f.read_text(encoding="utf-8"))
+        conn.execute("INSERT INTO lectures VALUES (?,?,?)", (d["lecture_id"], d["title"], d["url"]))
+        conn.executemany(
+            "INSERT INTO segments (lecture_id, start_sec, end_sec, text) VALUES (?,?,?,?)",
+            [(d["lecture_id"], s["start"], s["end"], s["text"]) for s in d["segments"]])
+    conn.commit()
+    conn.close()
 def get_data():
     rows = load_segments()
     lectures, segs = {}, {}
@@ -43,6 +68,7 @@ def play(lecture_id, start):
 
 st.title("Lecture Navigator")
 try:
+    ensure_db()
     with st.spinner("Loading lectures and building the search index..."):
         rows, index, lectures, segs = get_data()
 except Exception as exc:
