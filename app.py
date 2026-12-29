@@ -42,7 +42,13 @@ def play(lecture_id, start):
 
 
 st.title("Lecture Navigator")
-rows, index, lectures, segs = get_data()
+try:
+    with st.spinner("Loading lectures and building the search index..."):
+        rows, index, lectures, segs = get_data()
+except Exception as exc:
+    st.error("Could not load lectures.db. Build it first: run create_db.py, then "
+             f"load_json.py for each file in data/transcripts/ (see the README). Details: {exc}")
+    st.stop()
 st.session_state.setdefault("now", None)
 
 with st.sidebar:
@@ -60,7 +66,8 @@ query = st.text_input("Search the lectures", placeholder="e.g. binary tree")
 player = st.container()
 
 if query:
-    results = search(query, rows, index, k=10)
+    with st.spinner("Searching..."):
+        results = search(query, rows, index, k=10)
     if not results:
         st.info("No matches.")
     for n, (score, (lid, title, url, start, text)) in enumerate(results):
